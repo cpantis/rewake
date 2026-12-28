@@ -1,7 +1,7 @@
 [
   {
     "id": "2.6-ce",
-    "text": "Tranzistorul (transistor) lasă un curent mic să controleze un curent mai mare.",
+    "text": "Tranzistorul bipolar (bipolar transistor) lasă un curent mic să controleze un curent mai mare.",
     "sourceId": "LIEC",
     "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
     "section": "Bipolar junction transistors",

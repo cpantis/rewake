@@ -74,7 +74,7 @@
   },
   {
     "id": "1.6-semn",
-    "text": "Un semn minus arată doar că un curent iese, iar ceilalți intră. Exemplul din manual: 2 mA și 3 mA intră, 5 mA ies.",
+    "text": "În exemplul din manual, semnul minus arată că un curent iese, iar ceilalți intră: 2 mA și 3 mA intră, 5 mA ies.",
     "sourceId": "LIEC",
     "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
     "section": "Divider circuits and Kirchhoff's Laws",

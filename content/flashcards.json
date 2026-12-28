@@ -54,7 +54,7 @@
   {"claimId": "3.3-cont", "kind": "term", "hide": "continuity"},
   {"claimId": "3.4-x10", "kind": "value", "hide": "la 10"},
   {"claimId": "3.4-ce", "kind": "term", "hide": "cum se schimbă o tensiune în timp"},
-  {"claimId": "3.4-banda", "kind": "term", "hide": "bandwidth"},
+  {"claimId": "3.4-banda", "kind": "value", "hide": "10 ori"},
   {"claimId": "3.5-cv", "kind": "term", "hide": "constant voltage"},
   {"claimId": "3.5-cc", "kind": "term", "hide": "constant current"},
   {"claimId": "3.5-ocp", "kind": "term", "hide": "overcurrent protection"},

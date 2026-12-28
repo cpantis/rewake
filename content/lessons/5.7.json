@@ -6,11 +6,15 @@
     {
       "id": "5.7-k-ref",
       "kind": "learn",
-      "title": "O placă în care ai încredere",
+      "title": "O unitate de referință",
       "teaser": [
         {
           "type": "claim",
           "claimId": "5.7-ref"
+        },
+        {
+          "type": "gap",
+          "topic": "dacă Golden Sample înseamnă același lucru cu golden unit"
         }
       ],
       "more": [

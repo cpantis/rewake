@@ -1,7 +1,7 @@
 [
   {
     "id": "5.7-ref",
-    "text": "Un Golden Sample (golden unit) este o placă de referință pentru dezvoltarea și depanarea testelor.",
+    "text": "Un golden unit este o unitate de referință pentru dezvoltarea și depanarea testelor.",
     "sourceId": "KEY-GOLD",
     "url": "https://www.keysight.com/dk/en/assets/3121-1439/white-papers/Identify-Potential-Golden-Units-using-Part-Average-Testing-and-Process-Capability-Index-Technique.pdf",
     "section": "Prezentarea documentului",

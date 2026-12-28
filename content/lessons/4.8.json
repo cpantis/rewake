@@ -6,7 +6,7 @@
     {
       "id": "4.8-k-fail",
       "kind": "learn",
-      "title": "Un singur FAIL ajunge",
+      "title": "În OpenHTF, un singur FAIL ajunge",
       "teaser": [
         {
           "type": "claim",
@@ -17,6 +17,10 @@
         {
           "type": "analogy",
           "text": "Un pipeline este roșu chiar dacă pică un singur test."
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: la standul vostru, ce rezultat are testul dacă pică o singură măsurătoare?"
         }
       ]
     },
@@ -44,7 +48,7 @@
     {
       "id": "4.8-q-fail",
       "kind": "question",
-      "prompt": "Placa fictivă trece la toate măsurătorile, mai puțin una. Care este rezultatul testului?",
+      "prompt": "În OpenHTF, placa fictivă trece la toate măsurătorile, mai puțin una. Care este rezultatul testului?",
       "options": [
         "PASS, pentru că majoritatea au trecut",
         "FAIL",

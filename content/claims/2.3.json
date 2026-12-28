@@ -37,7 +37,7 @@
   },
   {
     "id": "2.3-leak",
-    "text": "Un condensator își pierde sarcina doar treptat, prin scurgeri interne.",
+    "text": "Un condensator lăsat neatins își pierde sarcina, până la urmă, prin scurgeri interne.",
     "sourceId": "LIEC",
     "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_13.html",
     "section": "Capacitors",

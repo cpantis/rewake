@@ -82,7 +82,7 @@
   },
   {
     "id": "2.7-castig",
-    "text": "Rezistoarele dau câștigul în tensiune (voltage gain).",
+    "text": "La amplificatorul neinversor, câștigul în tensiune (voltage gain) se calculează din rezistoarele divizorului.",
     "sourceId": "LIEC",
     "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_8.html",
     "section": "Operational amplifiers",

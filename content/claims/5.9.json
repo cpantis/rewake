@@ -28,20 +28,20 @@
   },
   {
     "id": "5.9-cheie",
-    "text": "Exemplu: piese cu cheie, care se montează doar într-o anumită poziție.",
+    "text": "Ghidul DoD recomandă piese cu cheie, care se montează doar într-o anumită poziție, ca asamblarea să fie mai ușoară.",
     "sourceId": "DOD-PM",
     "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
     "section": "pagina 50",
-    "quote": "using keyed parts or components that can go together only in a certain orientation",
+    "quote": "Increase the ease of assembly by using keyed parts or components that can go together only in a certain orientation",
     "checkedAt": "2026-12-28"
   },
   {
     "id": "5.9-simetrie",
-    "text": "Alt exemplu: componentele electronice au pinul 1 sau polaritatea în aceeași direcție, ca inspecția să fie mai ușoară.",
+    "text": "Unde se poate, componentele electronice se orientează cu pinul 1 sau polaritatea în aceeași direcție, ca inspecția să fie mai ușoară.",
     "sourceId": "DOD-PM",
     "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
     "section": "pagina 50",
-    "quote": "orient electronic components with pin 1 or polarity in the same direction to make the component or assembly inspection easier",
+    "quote": "Where possible, orient electronic components with pin 1 or polarity in the same direction to make the component or assembly inspection easier",
     "checkedAt": "2026-12-28"
   },
   {

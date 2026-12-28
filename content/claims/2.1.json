@@ -19,7 +19,7 @@
   },
   {
     "id": "2.1-litere",
-    "text": "Fiecare tip de componentă are o literă: R pentru rezistor, C pentru condensator, Q pentru tranzistor.",
+    "text": "Literele standard din scheme: R pentru rezistor, C pentru condensator, Q pentru tranzistor.",
     "sourceId": "LIEC",
     "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
     "section": "Bipolar junction transistors",
@@ -28,7 +28,7 @@
   },
   {
     "id": "2.1-bobine",
-    "text": "Bobinele se notează cu L. Pe o placă din manual apar L1 și L2.",
+    "text": "Pe o placă din manual, două bobine sunt marcate L1 și L2.",
     "sourceId": "LIEC",
     "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_15.html",
     "section": "Inductors",

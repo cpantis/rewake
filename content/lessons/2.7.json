@@ -112,14 +112,14 @@
         },
         {
           "type": "claim",
+          "claimId": "2.7-neinversor"
+        },
+        {
+          "type": "claim",
           "claimId": "2.7-castig"
         }
       ],
       "more": [
-        {
-          "type": "claim",
-          "claimId": "2.7-neinversor"
-        },
         {
           "type": "example",
           "text": "Cu R1 de {R1} Ω și R2 de {R2} Ω, câștigul este {=}.",

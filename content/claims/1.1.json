@@ -19,11 +19,11 @@
   },
   {
     "id": "1.1-un-fir",
-    "text": "Când circuitul este legat la pământ, cine atinge un singur fir face contact între două puncte.",
+    "text": "Un om stă de obicei pe pământ. Când și circuitul este legat la pământ, atingerea unui singur fir face contact între două puncte: firul și pământul.",
     "sourceId": "LIEC",
     "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
     "section": "Vol. I, cap. 3, Shock current path",
-    "quote": "connected to earth ground, and so the person touching a single wire is actually making contact between two points in the circuit",
+    "quote": "earth ground, and so the person touching a single wire is actually making contact between two points in the circuit (the wire and earth ground",
     "checkedAt": "2026-12-28"
   },
   {

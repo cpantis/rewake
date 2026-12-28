@@ -1,7 +1,7 @@
 [
   {
     "id": "4.8-fail",
-    "text": "Dacă o singură măsurătoare iese din specificație, tot testul este FAIL.",
+    "text": "În OpenHTF, o bibliotecă Python pentru teste, dacă o singură măsurătoare iese din specificație, tot testul este FAIL.",
     "sourceId": "OHTF",
     "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
     "section": "cod și documentație",

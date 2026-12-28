@@ -73,7 +73,7 @@
   },
   {
     "id": "1.2-coulomb",
-    "text": "Coulombul este unitatea pentru sarcina electrică, proporțională cu numărul de electroni.",
+    "text": "Coulombul este unitatea pentru sarcina electrică, proporțională cu numărul de electroni aflați în dezechilibru.",
     "sourceId": "LIEC",
     "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
     "section": "Vol. I, cap. 2, How voltage, current, and resistance relate",
@@ -101,7 +101,7 @@
   },
   {
     "id": "1.2-la-fel",
-    "text": "Într-un singur circuit, curentul este același în orice punct.",
+    "text": "Într-un circuit cu o singură buclă, curentul este același în orice punct.",
     "sourceId": "LIEC",
     "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
     "section": "Vol. I, cap. 1, Voltage and current",

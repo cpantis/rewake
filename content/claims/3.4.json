@@ -154,11 +154,11 @@
   },
   {
     "id": "3.4-banda",
-    "text": "Banda (bandwidth) osciloscopului și a sondelor trebuie să fie cel puțin cât a semnalului.",
+    "text": "În specificație nu apare de obicei banda reală (true bandwidth). De aceea alegi un osciloscop și sonde cu banda de cel puțin 10 ori cât a semnalului.",
     "sourceId": "TI-SCOPE",
     "url": "https://www.ti.com/lit/an/sbva094a/sbva094a.pdf",
     "section": "3.1 Choosing an Oscilloscope Probe, pagina 4",
-    "quote": "The true bandwidth of the oscilloscope and the probes must be at least the bandwidth of the signal to be measured",
+    "quote": "not specified as true bandwidth but as -3dB bandwidth, using an oscilloscope and probes with at least 10 times the bandwidth of the signal",
     "checkedAt": "2026-12-28"
   }
 ]

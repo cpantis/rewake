@@ -11,6 +11,7 @@ Fiecare rând care începe cu „- ” apare în aplicație, pe ecranul Surse.
 - scalele de notare din PFMEA
 - formula numărului de categorii distincte
 - cât de des se verifică un Golden Sample
+- dacă Golden Sample înseamnă același lucru cu golden unit
 - tabelul complet al codului culorilor pentru rezistoare
 - cum verifici un condensator cu un aparat
 - cum verifici o bobină cu un aparat

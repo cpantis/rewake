@@ -64,7 +64,7 @@
   },
   {
     "id": "4.1-optional",
-    "text": "Inspecția pastei, curățarea și inspecția cu raze X sunt opționale. Depind de materiale și de proces.",
+    "text": "Pentru capsulele flip chip BGA, Texas Instruments consideră opționale inspecția pastei, curățarea și inspecția cu raze X. Depind de materiale și de proces.",
     "sourceId": "TI-BGA",
     "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
     "section": "pagina 35",

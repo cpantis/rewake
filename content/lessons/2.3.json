@@ -91,6 +91,10 @@
         {
           "type": "claim",
           "claimId": "2.3-leak"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.3-ani"
         }
       ]
     },
