@@ -1,0 +1,128 @@
+[
+  {
+    "id": "3.1-ce",
+    "text": "Multimetrul (multimeter) măsoară tensiune, curent și rezistență.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Basic concepts and test equipment",
+    "quote": "A multimeter is an electrical instrument capable of measuring voltage, current, and resistance.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.1-paralel",
+    "text": "Pentru tensiune, voltmetrul se leagă mereu în paralel cu componenta măsurată.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_8.html",
+    "section": "DC metering circuits",
+    "quote": "voltmeters are always connected in parallel with the component or components under test",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.1-com",
+    "text": "Firul negru stă mereu în mufa COM.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "The black test lead always plugs into the black socket on the multimeter: the one marked \"COM\" for \"common.\"",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.1-rosu",
+    "text": "Firul roșu are mufe diferite: una pentru tensiune și rezistență, alta pentru curent.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "The red test lead plugs into either the red socket marked for voltage and resistance, or the red socket marked for current",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.1-mod",
+    "text": "Alegi din selector și felul tensiunii. Pe AC, aparatul nu arată tensiunea DC, și invers.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "a multimeter will not register DC voltage when its in the AC voltage mode and vice versa",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.1-sus",
+    "text": "Începi cu scala cea mai mare.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Basic concepts and test equipment",
+    "quote": "Set your multimeter's selector switch to the highest-value \"DC volt\" position available.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.1-jos",
+    "text": "Apoi cobori la cea mai mică scală care nu este depășită.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Basic concepts and test equipment",
+    "quote": "move the selector switch to the lowest-range setting that does not \"over-range\" the meter",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.1-ol",
+    "text": "La depășirea scalei, unele aparate digitale arată „OL” sau linii.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Basic concepts and test equipment",
+    "quote": "An over-ranged digital meter sometimes displays the letters \"OL\", or a series of dashed lines.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.1-auto",
+    "text": "Un multimetru autoranging își alege singur scala.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Basic concepts and test equipment",
+    "quote": "An autoranging meter \"shifts gears\" automatically to find the best measurement range",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.1-semn",
+    "text": "Semnul afișat îți arată polaritatea.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Basic concepts and test equipment",
+    "quote": "The voltmeter indicates polarity by direction of needle direction (analog) or sign of numerical indication (digital).",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.1-varfuri",
+    "text": "Nu atinge vârfurile sondelor între ele cât măsori tensiunea: faci un scurtcircuit.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "Be careful not to touch the bare probe tips together while measuring voltage, as this will create a short-circuit!",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.1-izolatie",
+    "text": "Dacă izolația sondelor este uzată sau crăpată, degetele pot ajunge la metal.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "the protective insulation on the probes is worn or cracked, it is possible for the user's fingers to come into contact with the probe conductors",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.1-loading",
+    "text": "Voltmetrul încarcă puțin circuitul, așa că arată mai puțin decât tensiunea adevărată. Efectul se numește loading.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_8.html",
+    "section": "DC metering circuits",
+    "quote": "there always will be some degree of loading, causing the meter to indicate less than the true voltage with no meter connected",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.1-mare",
+    "text": "Cu cât rezistența voltmetrului este mai mare, cu atât îl influențează mai puțin.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_8.html",
+    "section": "DC metering circuits",
+    "quote": "the higher the voltmeter resistance, the less loading of the circuit under test",
+    "checkedAt": "2026-12-28"
+  }
+]

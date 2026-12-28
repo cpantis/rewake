@@ -1,0 +1,208 @@
+{
+  "id": "3.3",
+  "status": "draft",
+  "goal": "cum verifici o rezistență și o legătură și de ce oprești alimentarea înainte.",
+  "cards": [
+    {
+      "id": "3.3-k-oprit",
+      "kind": "learn",
+      "title": "Întâi fără alimentare",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.2-oprit"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.3-fals"
+        },
+        {
+          "type": "safety",
+          "text": "La locul de muncă urmezi instruirea și procedurile angajatorului. Nu lucrezi pe un stand fără instruire și autorizare."
+        }
+      ]
+    },
+    {
+      "id": "3.3-k-baterie",
+      "kind": "learn",
+      "title": "Aparatul își aduce energia",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.3-baterie"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.3-mufa"
+        }
+      ]
+    },
+    {
+      "id": "3.3-k-cont",
+      "kind": "learn",
+      "title": "Este legat sau nu?",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.3-cont"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/3.3-continuitate.svg",
+        "alt": "Sus, sondele pe un fir întreg: aproape zero ohmi. Jos, sondele pe un fir rupt: OL.",
+        "claimIds": [
+          "3.3-atinge",
+          "3.3-rupt",
+          "3.3-ol"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.3-atinge"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.3-rupt"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.3-ol"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca un ping: întrebi doar dacă există drum până la capăt."
+        }
+      ]
+    },
+    {
+      "id": "3.3-q-rupt",
+      "kind": "question",
+      "prompt": "Verifici un fir scos din circuit și aparatul arată „OL”. Ce înseamnă?",
+      "options": [
+        "Firul este întrerupt",
+        "Firul este bun",
+        "Firul are tensiune"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.3-rupt"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.3-ol"
+        }
+      ]
+    },
+    {
+      "id": "3.3-k-fuse",
+      "kind": "learn",
+      "title": "Verifici o siguranță",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.3-fuse"
+        }
+      ]
+    },
+    {
+      "id": "3.3-k-placa",
+      "kind": "learn",
+      "title": "Pe placă, atenție la vecini",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.2-placa"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.2-degete"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce verificări de continuitate face standul înainte să alimenteze placa?"
+        }
+      ]
+    },
+    {
+      "id": "3.3-q-baterie",
+      "kind": "question",
+      "prompt": "De ce greșește ohmmetrul pe un circuit alimentat?",
+      "options": [
+        "Are ecranul prea mic",
+        "Tensiunea din circuit se amestecă în măsurare",
+        "Firele sunt prea lungi"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.3-baterie"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.3-fals"
+        }
+      ]
+    },
+    {
+      "id": "3.3-k-comune",
+      "kind": "learn",
+      "title": "Aceeași legătură, altă dovadă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.3-comune"
+        }
+      ]
+    },
+    {
+      "id": "3.3-e-ordine",
+      "kind": "exercise",
+      "title": "Pune pașii în ordine",
+      "prompt": "Pe hârtie: vrei să afli dacă o siguranță scoasă dintr-o placă fictivă este bună. Scrie pașii, de la oprirea alimentării până la concluzie, și ce citire aștepți în fiecare caz.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "2.2-oprit"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.3-mufa"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.3-atinge"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.3-fuse"
+        }
+      ]
+    },
+    {
+      "id": "3.3-q-comune",
+      "kind": "question",
+      "prompt": "Măsori tensiunea dintre capetele aceluiași fir bun. Ce aștepți?",
+      "options": [
+        "Tensiunea sursei",
+        "Jumătate din tensiunea sursei",
+        "Aproape zero"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.3-comune"
+        }
+      ]
+    }
+  ]
+}

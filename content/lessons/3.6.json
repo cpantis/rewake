@@ -1,0 +1,210 @@
+{
+  "id": "3.6",
+  "status": "draft",
+  "goal": "cum restrângi pas cu pas zona în care este un defect.",
+  "cards": [
+    {
+      "id": "3.6-k-mers",
+      "kind": "learn",
+      "title": "Întâi întrebi",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.6-mers"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.6-siguranta"
+        },
+        {
+          "type": "safety",
+          "text": "La locul de muncă urmezi instruirea și procedurile angajatorului. Nu lucrezi pe un stand fără instruire și autorizare."
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.6-schimbari"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca la un bug nou: te uiți întâi la ultimul commit."
+        }
+      ]
+    },
+    {
+      "id": "3.6-k-merge",
+      "kind": "learn",
+      "title": "Ce merge te ajută",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.6-merge"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.6-ipoteze"
+        }
+      ]
+    },
+    {
+      "id": "3.6-k-sectiuni",
+      "kind": "learn",
+      "title": "Taie problema în bucăți",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.6-sectiuni"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/3.6-sectiuni.svg",
+        "alt": "Etape legate în lanț. Între ele sunt valorile măsurate. Etapa defectă are intrarea bună și ieșirea greșită.",
+        "claimIds": [
+          "3.6-sectiuni"
+        ]
+      },
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Ca un git bisect: fiecare măsurare bine aleasă elimină o parte din drum."
+        }
+      ]
+    },
+    {
+      "id": "3.6-q-sectiuni",
+      "kind": "question",
+      "prompt": "La o etapă, intrarea este bună, iar ieșirea este greșită. Unde cauți?",
+      "options": [
+        "În etapa aceea",
+        "În toate etapele dinainte",
+        "Nicăieri"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.6-sectiuni"
+        }
+      ]
+    },
+    {
+      "id": "3.6-k-conexiuni",
+      "kind": "learn",
+      "title": "Suspectul simplu: legăturile",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.6-conexiuni"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.6-noi"
+        }
+      ]
+    },
+    {
+      "id": "3.6-k-capcane",
+      "kind": "learn",
+      "title": "Capcane",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.6-piesa"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.6-multe"
+        }
+      ]
+    },
+    {
+      "id": "3.6-k-swap",
+      "kind": "learn",
+      "title": "Schimbi piesele între ele",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.6-swap"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.6-risc"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce pași urmați când pică o placă și ce am voie să schimb singur?"
+        }
+      ]
+    },
+    {
+      "id": "3.6-q-swap",
+      "kind": "question",
+      "prompt": "Muți un modul pe un sistem identic, iar problema se mută cu el. Ce arată asta?",
+      "options": [
+        "Al doilea sistem este vechi",
+        "Modulul mutat este defect",
+        "Problema a dispărut"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.6-swap"
+        }
+      ]
+    },
+    {
+      "id": "3.6-e-intrerupere",
+      "kind": "exercise",
+      "title": "Găsește întreruperea",
+      "prompt": "Pe o placă fictivă simulată, alegi punctul de măsură, vezi valoarea și restrângi zona. Găsește piesa întreruptă din cât mai puține măsurări.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "3.6-sectiuni"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-intrerupere"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-ruptura"
+        }
+      ],
+      "link": {
+        "href": "#/calculator/depanare",
+        "label": "Deschide exercițiul interactiv"
+      }
+    },
+    {
+      "id": "3.6-q-mers",
+      "kind": "question",
+      "prompt": "Placa mergea până la o modificare făcută ieri. Ce verifici printre primele?",
+      "options": [
+        "Culoarea plăcii",
+        "Prețul componentelor",
+        "Ce s-a schimbat ieri"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.6-schimbari"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.6-mers"
+        }
+      ]
+    }
+  ]
+}

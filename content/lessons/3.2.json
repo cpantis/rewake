@@ -1,0 +1,215 @@
+{
+  "id": "3.2",
+  "status": "draft",
+  "goal": "cum se leagă un ampermetru, de ce este mai riscant și ce verifici înainte.",
+  "cards": [
+    {
+      "id": "3.2-k-serie",
+      "kind": "learn",
+      "title": "Curentul trece prin aparat",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.2-serie"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/3.2-serie.svg",
+        "alt": "Baterie și rezistor într-o buclă întreruptă. Ampermetrul, cercul cu A, închide bucla.",
+        "claimIds": [
+          "3.2-serie",
+          "3.2-rupi"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.2-rupi"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca un contor de apă: tai țeava și îl montezi pe traseu."
+        }
+      ]
+    },
+    {
+      "id": "3.2-k-pericol",
+      "kind": "learn",
+      "title": "Cea mai riscantă măsurare",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.2-pericol"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.2-zero"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.2-scurt"
+        },
+        {
+          "type": "safety",
+          "text": "La locul de muncă urmezi instruirea și procedurile angajatorului. Nu lucrezi pe un stand fără instruire și autorizare."
+        }
+      ]
+    },
+    {
+      "id": "3.2-k-uita",
+      "kind": "learn",
+      "title": "Greșeala cu firul roșu",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.2-uita"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.2-rezultat"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.2-mufa"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.2-bip"
+        }
+      ]
+    },
+    {
+      "id": "3.2-q-serie",
+      "kind": "question",
+      "prompt": "Cum legi un ampermetru?",
+      "options": [
+        "În paralel cu sursa",
+        "Între plus și ground",
+        "În serie, cu circuitul întrerupt"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.2-serie"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.2-rupi"
+        }
+      ]
+    },
+    {
+      "id": "3.2-k-fuse",
+      "kind": "learn",
+      "title": "Siguranța din aparat",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.2-fuse"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.2-protejeaza"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.2-nimic"
+        }
+      ]
+    },
+    {
+      "id": "3.2-q-uita",
+      "kind": "question",
+      "prompt": "Ai terminat de măsurat curentul și treci la tensiune. Ce verifici?",
+      "options": [
+        "Că firul roșu nu a rămas în mufa „A”",
+        "Culoarea sondelor",
+        "Greutatea aparatului"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.2-uita"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.2-rezultat"
+        }
+      ]
+    },
+    {
+      "id": "3.2-k-shunt",
+      "kind": "learn",
+      "title": "Fără să tai mereu circuitul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.2-shunt"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.2-clamp"
+        },
+        {
+          "type": "example",
+          "text": "Un shunt de {R} Ω are pe el {E} V. Curentul este {=} A.",
+          "claimId": "1.3-curent",
+          "inputs": {
+            "E": 0.25,
+            "R": 0.5
+          }
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: cum măsoară standul curentul consumat de placă și cine are voie să întrerupă un circuit?"
+        }
+      ]
+    },
+    {
+      "id": "3.2-e-greseli",
+      "kind": "exercise",
+      "title": "Găsește greșelile",
+      "prompt": "Pe hârtie: un coleg fictiv vrea curentul unei sarcini. Pune firul roșu în mufa „A” și atinge sondele de bornele sursei. Scrie ce se întâmplă și cum trebuia legat aparatul.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "3.2-scurt"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.2-zero"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.2-rupi"
+        }
+      ]
+    },
+    {
+      "id": "3.2-q-nimic",
+      "kind": "question",
+      "prompt": "Circuitul mergea. Cu ampermetrul în serie, becul nu mai luminează, iar aparatul arată zero. Care este cauza probabilă?",
+      "options": [
+        "Bateria s-a încărcat",
+        "Siguranța din aparat este arsă",
+        "Scala este prea mică"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.2-nimic"
+        }
+      ]
+    }
+  ]
+}

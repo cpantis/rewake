@@ -1,0 +1,74 @@
+[
+  {
+    "id": "3.4-ce",
+    "text": "Osciloscopul (oscilloscope) arată pe ecran cum se schimbă o tensiune în timp.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "section": "Basic AC theory",
+    "quote": "is used to display a changing voltage over time on a graphical screen",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-axe",
+    "text": "Pe verticală este amplitudinea, pe orizontală timpul.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_4.html",
+    "section": "AC circuits",
+    "quote": "An oscilloscope's \"time-domain\" display plots amplitude (vertical) over time (horizontal)",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-perioada",
+    "text": "Citești perioada pe axa orizontală, apoi afli frecvența ca invers al ei.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "section": "Basic AC theory",
+    "quote": "reciprocating that time value (in seconds), you can determine the frequency in Hertz",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-varf",
+    "text": "Vârful și valoarea vârf la vârf se măsoară cel mai bine cu osciloscopul.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "section": "Basic AC theory",
+    "quote": "Peak and peak-to-peak measurements are best performed with an oscilloscope",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-ac",
+    "text": "Pe „AC coupling”, un condensator scoate partea continuă a semnalului.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "section": "Bipolar junction transistors",
+    "quote": "eliminate any vertical offset of the displayed waveform due to DC voltage combined with the signal",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-distors",
+    "text": "Pe „AC coupling”, un semnal dreptunghiular lent apare deformat.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "section": "Bipolar junction transistors",
+    "quote": "Low frequency: With AC coupling, the high-pass filtering of the coupling capacitor distorts the square wave's shape",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-dc",
+    "text": "Semnalele lente se văd cu „DC coupling”.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "section": "Bipolar junction transistors",
+    "quote": "Low frequency signals may be viewed by setting the oscilloscope to “DC coupling”",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-spectru",
+    "text": "Afișarea în frecvență arată amplitudinea pentru fiecare frecvență.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_4.html",
+    "section": "AC circuits",
+    "quote": "\"frequency-domain\" display, which plots amplitude (vertical) over frequency (horizontal)",
+    "checkedAt": "2026-12-28"
+  }
+]

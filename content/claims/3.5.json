@@ -1,0 +1,74 @@
+[
+  {
+    "id": "3.5-regla",
+    "text": "Înainte să alimentezi ceva, verifici că sursa ține tensiunea corectă.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "make sure the power supply is regulating voltage adequately before trying to power anything with it",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.5-scurt",
+    "text": "Exemplu din manual: o baterie de 10 V cu rezistență internă de 0,2 Ω dă 50 A într-un scurtcircuit.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_11.html",
+    "section": "Batteries and power systems",
+    "quote": "can only supply 50 amps (10 volts / 0.2 Ω) to a short circuit of 0 Ω resistance, due to its internal resistance",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.5-scanteie",
+    "text": "Și la tensiune mică, un curent mare poate produce o scânteie care rănește.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "Even if the circuit voltage was low, the normal current could be high enough that an injurious spark would result",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.5-constant",
+    "text": "Unele surse se pot regla să dea un curent constant.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_8.html",
+    "section": "DC metering circuits",
+    "quote": "adjust the power supply so that it supplies a constant current to the circuit",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.5-maxim",
+    "text": "Ideea de limitare se vede la dioda de curent constant: ține curentul sub un maxim.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "it regulates current through it to some maximum level",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.5-scade",
+    "text": "Când circuitul cere mai mult curent, ea ia pe ea mai multă tensiune.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "than its current-regulation point, it simply “fights back” by dropping more voltage",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.5-sarcina",
+    "text": "La montaje noi, sarcina poate fi mai mare decât te aștepți și sursa se poate defecta.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "Loads may be larger than expected, resulting in overloading and subsequent failure of power supplies.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.5-fuse",
+    "text": "O siguranță în serie protejează: orice întrerupere oprește curentul în tot circuitul serie.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_11.html",
+    "section": "Batteries and power systems",
+    "quote": "any break in a series circuit stops current through all parts of the circuit",
+    "checkedAt": "2026-12-28"
+  }
+]

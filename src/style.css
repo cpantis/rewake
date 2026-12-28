@@ -165,3 +165,10 @@ input[type='file']::file-selector-button { margin-right: 12px; }
 .stack { display: grid; gap: inherit; }
 .checklist li { color: var(--copper); }
 .checklist li.ok { color: var(--board); }
+
+.chain { padding: 0; margin: 0; list-style: none; }
+.chain li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 12px; border-left: 4px solid var(--board); }
+.chain .part { background: #e3efe8; border-left-color: var(--copper); }
+.chain .out { background: none; border-left-style: dotted; }
+.chain .out .name { text-decoration: line-through; text-decoration-color: var(--muted); }
+.chain button { min-height: 44px; }

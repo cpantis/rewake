@@ -2,6 +2,7 @@ import { gageStudy, nestedStudy, parseDays, parseList, parseNumber, type Outcome
 import { GAGE_SAMPLE, NIST_SAMPLE } from '../sample-data.ts';
 import { SPEC_FIELDS, checkSpec, type Spec } from '../spec-check.ts';
 import { h } from './dom.ts';
+import { faultFinder } from './fault-finder.ts';
 
 type ShowClaim = (claimId: string) => HTMLElement;
 type Row = [label: string, value: string, main?: boolean];
@@ -70,6 +71,16 @@ function specSheet(): HTMLElement {
 }
 
 export const calculators = {
+  depanare: {
+    title: 'Depanare: găsește întreruperea',
+    tag: 'exercițiu',
+    body: (claim: ShowClaim) => [
+      h('section', { class: 'panel' }, h('h2', {}, 'Placă fictivă, simulată'),
+        h('p', {}, 'Nu lucrezi pe un circuit real. Valorile sunt calculate de aplicație pentru un circuit ideal, cu valori alese.')),
+      faultFinder(),
+      panel('Pe ce te sprijini', ...['3.6-sectiuni', '1.2-intrerupere', '1.2-ruptura'].map(claim)),
+    ],
+  },
   specificatie: {
     title: 'Foaie de lucru: specificația de test',
     tag: 'exercițiu',

@@ -1,0 +1,202 @@
+{
+  "id": "3.4",
+  "status": "draft",
+  "goal": "ce vezi pe ecranul unui osciloscop și cum afli frecvența unui semnal.",
+  "cards": [
+    {
+      "id": "3.4-k-ce",
+      "kind": "learn",
+      "title": "Tensiunea ca grafic",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.4-ce"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Multimetrul este o valoare din log. Osciloscopul este graficul întreg din monitorizare."
+        }
+      ]
+    },
+    {
+      "id": "3.4-k-axe",
+      "kind": "learn",
+      "title": "Cum citești ecranul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.4-axe"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/3.4-ecran.svg",
+        "alt": "Ecran cu o undă. Pe verticală amplitudinea, pe orizontală timpul. O săgeată arată perioada.",
+        "claimIds": [
+          "3.4-axe"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.4-varf"
+        }
+      ]
+    },
+    {
+      "id": "3.4-k-perioada",
+      "kind": "learn",
+      "title": "Din perioadă la frecvență",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.4-perioada"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.8-perioada"
+        }
+      ],
+      "more": [
+        {
+          "type": "example",
+          "text": "Un ciclu durează {T} s. Frecvența este {=} Hz.",
+          "claimId": "1.8-invers",
+          "inputs": {
+            "T": 0.002
+          }
+        }
+      ]
+    },
+    {
+      "id": "3.4-q-axe",
+      "kind": "question",
+      "prompt": "Ce arată axa orizontală a ecranului?",
+      "options": [
+        "Tensiunea",
+        "Timpul",
+        "Rezistența"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.4-axe"
+        }
+      ]
+    },
+    {
+      "id": "3.4-k-ac",
+      "kind": "learn",
+      "title": "AC coupling: scoate partea continuă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.4-ac"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.4-distors"
+        }
+      ]
+    },
+    {
+      "id": "3.4-k-dc",
+      "kind": "learn",
+      "title": "DC coupling pentru semnale lente",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.4-dc"
+        }
+      ]
+    },
+    {
+      "id": "3.4-q-distors",
+      "kind": "question",
+      "prompt": "Un semnal dreptunghiular lent apare deformat pe „AC coupling”. Ce încerci?",
+      "options": [
+        "DC coupling",
+        "Alt cablu de alimentare",
+        "Oprești generatorul"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.4-distors"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.4-dc"
+        }
+      ]
+    },
+    {
+      "id": "3.4-k-reglaje",
+      "kind": "learn",
+      "title": "Reglajele aparatului",
+      "teaser": [
+        {
+          "type": "gap",
+          "topic": "reglajele osciloscopului: trigger, scale și sondă"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.4-spectru"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce semnale urmăriți cu osciloscopul, cum legați sonda și cine îmi arată reglajele aparatului?"
+        }
+      ]
+    },
+    {
+      "id": "3.4-e-deseneaza",
+      "kind": "exercise",
+      "title": "Desenează ecranul",
+      "prompt": "Pe hârtie, desenează mai multe cicluri ale unei unde. Numește axele, marchează perioada și vârful. Scrie cum afli frecvența.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "3.4-axe"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.8-perioada"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.8-varf"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.4-perioada"
+        }
+      ]
+    },
+    {
+      "id": "3.4-q-perioada",
+      "kind": "question",
+      "prompt": "Știi perioada unui semnal. Cum afli frecvența?",
+      "options": [
+        "O înmulțești cu tensiunea",
+        "O măsori pe verticală",
+        "Calculezi inversul perioadei"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.4-perioada"
+        }
+      ]
+    }
+  ]
+}

@@ -42,7 +42,7 @@ async function open(options, url = main.url) {
   return { context, page, errors, done: async () => { assert.deepEqual(errors, []); await context.close(); } };
 }
 const go = async (page, hash) => { await page.evaluate((h) => { location.hash = h; }, hash); };
-const lessons = [...Array.from({ length: 9 }, (_, i) => `1.${i + 1}`), ...Array.from({ length: 9 }, (_, i) => `2.${i + 1}`), '4.1', '4.2', '4.3', '4.5', '4.6', ...Array.from({ length: 6 }, (_, i) => `4.${i + 7}`), ...Array.from({ length: 12 }, (_, i) => `5.${i + 1}`)].map((id) => JSON.parse(readFileSync(`content/lessons/${id}.json`, 'utf8')));
+const lessons = [...Array.from({ length: 9 }, (_, i) => `1.${i + 1}`), ...Array.from({ length: 9 }, (_, i) => `2.${i + 1}`), ...Array.from({ length: 7 }, (_, i) => `3.${i + 1}`), '4.1', '4.2', '4.3', '4.5', '4.6', ...Array.from({ length: 6 }, (_, i) => `4.${i + 7}`), ...Array.from({ length: 12 }, (_, i) => `5.${i + 1}`)].map((id) => JSON.parse(readFileSync(`content/lessons/${id}.json`, 'utf8')));
 const allCards = lessons.flatMap((l) => l.cards);
 /** Prima întrebare din feed și textele ei, citite din conținut. */
 const Q = allCards.find((c) => c.kind === 'question');
@@ -52,12 +52,16 @@ const option = (page, name) => page.locator('.card-question').first().getByRole(
 const saved = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('rewake.progress.v1')));
 /** Citește feedul ca un om: fiecare final de card stă pe ecran până e numărat. */
 async function readAll(page) {
-  for (const id of await page.locator('.card:not(.card-question)').evaluateAll((els) => els.map((e) => e.dataset.card))) {
+  // Cardurile citite în sesiunile dinainte rămân pe ecran; le parcurgi doar pe cele noi.
+  for (const id of await page.locator('.card:not(.card-question)').evaluateAll((els) => {
+    const { seen } = JSON.parse(localStorage.getItem('rewake.progress.v1') ?? '{"seen":{}}');
+    return els.map((e) => e.dataset.card).filter((k) => !seen[k]);
+  })) {
     await page.locator(`[data-end="${id}"]`).evaluate((e) => e.scrollIntoView({ block: 'center' }));
     await page.waitForFunction((k) => JSON.parse(localStorage.getItem('rewake.progress.v1') ?? '{"seen":{}}').seen[k], id);
   }
 }
-const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/exercitii', '#/calculator/specificatie', '#/calculator/cg', '#/calculator/grr', '#/recapitulare', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/progres', '#/nu-exista'];
+const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/exercitii', '#/calculator/specificatie', '#/calculator/depanare', '#/calculator/cg', '#/calculator/grr', '#/recapitulare', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/progres', '#/nu-exista'];
 
 const tests = {
   async 'toate ecranele, fără depășire la 360 px și pe desktop'() {
@@ -245,6 +249,25 @@ const tests = {
     assert.ok(!(await page.evaluate(() => JSON.stringify({ ...localStorage }))).includes('TP_5V'));
     await page.reload();
     await page.getByText('0 din 8 puncte').waitFor();
+    await done();
+  },
+
+  async 'depanare: măsoară, restrânge zona, găsește defectul'() {
+    const { page, done } = await open(phone, `${main.url}#/calculator/depanare`);
+    const status = page.locator('.calc [role=status]');
+    await page.getByRole('button', { name: 'Aici este defectul: Siguranța F1' }).click();
+    assert.match(await status.textContent(), /Încă sunt 5 piese/);
+    await page.getByRole('button', { name: 'Măsoară în TP2' }).click();
+    assert.match(await status.textContent(), /TP2: 0\sV, față de 12\sV/);
+    assert.equal(await page.locator('.part.out').count(), 3);
+    await page.getByRole('button', { name: 'Măsoară în TP1' }).click();
+    await page.getByRole('button', { name: 'Aici este defectul: Conectorul J1' }).click();
+    assert.match(await status.textContent(), /nu se potrivește/);
+    await page.getByRole('button', { name: 'Aici este defectul: Siguranța F1' }).click();
+    assert.match(await status.textContent(), /Corect.*2 măsurări/);
+    await page.screenshot({ path: `${OUT}/360-depanare.png`, fullPage: true });
+    await page.getByRole('button', { name: 'Următorul defect' }).click();
+    assert.equal(await page.locator('.part.out').count(), 0);
     await done();
   },
 

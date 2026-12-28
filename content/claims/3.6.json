@@ -1,0 +1,110 @@
+[
+  {
+    "id": "3.6-mers",
+    "text": "Prima întrebare: a funcționat vreodată? Dacă da, ce s-a întâmplat de atunci?",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "Has the system ever worked before? If yes, has anything happened to it since then that could cause the problem?",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.6-siguranta",
+    "text": "Înainte să începi, întrebi ce riscuri de siguranță există.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "What are the safety concerns, before I start troubleshooting?",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.6-schimbari",
+    "text": "Dacă problema a apărut imediat după o modificare, poate fi legată de ea.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "having problems immediately after some kind of maintenance or other change, the problems might be linked to those changes",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.6-merge",
+    "text": "Caută și ce merge bine: afli unde nu este problema.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "identify where the problem is not, and focus your efforts elsewhere",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.6-ipoteze",
+    "text": "Faci o listă de cauze posibile și începi cu cea mai probabilă.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "check for those failures (starting with the most likely based on circumstances, history, or knowledge of component weaknesses)",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.6-sectiuni",
+    "text": "Împarți sistemul în etape și măsori ce intră și ce iese din fiecare, până găsești etapa cu valori greșite.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "carefully measure the variables going in and out of each stage until you find a stage where things don't look right",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.6-conexiuni",
+    "text": "Multe defecte au o cauză simplă: legături proaste, întrerupte sau în scurtcircuit.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "a high percentage of electrical and electronic system problems are caused by a very simple source of trouble: poor (i.e. open or shorted) wire connections",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.6-noi",
+    "text": "La montaje noi, legăturile proaste vin de obicei din greșeli de asamblare.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "bad connections are usually due to assembly error, such as connection to the wrong point or poor connector fabrication",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.6-piesa",
+    "text": "Și o componentă nefolosită poate fi defectă.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "While it is generally true that a new component will be in good condition, it is not always true.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.6-multe",
+    "text": "Uneori sunt mai multe defecte deodată.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "Single-failure system problems are ideal for troubleshooting, but sometimes failures come in multiple numbers.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.6-swap",
+    "text": "Între subsisteme identice poți schimba o componentă și vezi dacă problema se mută cu ea.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "swap components between those subsystems and see whether or not the problem moves with the swapped component",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.6-risc",
+    "text": "Faci schimbul doar dacă riscul de alte defecte este minim.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "swapping identical components should be used only when there is minimal chance of causing additional damage",
+    "checkedAt": "2026-12-28"
+  }
+]

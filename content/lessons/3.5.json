@@ -1,0 +1,209 @@
+{
+  "id": "3.5",
+  "status": "draft",
+  "goal": "de ce limitezi curentul și ce calculezi înainte să alimentezi o placă.",
+  "cards": [
+    {
+      "id": "3.5-k-ce",
+      "kind": "learn",
+      "title": "Sursa de pe masa de lucru",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.9-ce"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.5-constant"
+        }
+      ]
+    },
+    {
+      "id": "3.5-k-scurt",
+      "kind": "learn",
+      "title": "Tensiune mică, curent mare",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.5-scurt"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.5-scanteie"
+        },
+        {
+          "type": "safety",
+          "text": "La locul de muncă urmezi instruirea și procedurile angajatorului. Nu lucrezi pe un stand fără instruire și autorizare."
+        }
+      ]
+    },
+    {
+      "id": "3.5-k-limita",
+      "kind": "learn",
+      "title": "Ce înseamnă o limită de curent",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.5-maxim"
+        },
+        {
+          "type": "gap",
+          "topic": "limitarea curentului la o sursă de laborator"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/3.5-limita.svg",
+        "alt": "Grafic: curentul crește odată cu cererea, apoi rămâne la valoarea limitei.",
+        "claimIds": [
+          "3.5-maxim"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.5-scade"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca un rate limit la un API: peste prag, nu mai primești, oricât ceri."
+        }
+      ]
+    },
+    {
+      "id": "3.5-q-scurt",
+      "kind": "question",
+      "prompt": "De ce poate fi periculos un scurtcircuit la o sursă de tensiune mică?",
+      "options": [
+        "Tensiunea crește mult",
+        "Curentul poate fi foarte mare",
+        "Sursa se răcește"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.5-scurt"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.5-scanteie"
+        }
+      ]
+    },
+    {
+      "id": "3.5-k-calcul",
+      "kind": "learn",
+      "title": "Știi curentul înainte de pornire",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.3-curent"
+        }
+      ],
+      "more": [
+        {
+          "type": "example",
+          "text": "Placa fictivă merge la {E} V și are rezistența de {R} Ω. Aștepți {=} A.",
+          "claimId": "1.3-curent",
+          "inputs": {
+            "E": 5,
+            "R": 50
+          }
+        },
+        {
+          "type": "claim",
+          "claimId": "3.5-sarcina"
+        }
+      ]
+    },
+    {
+      "id": "3.5-k-regla",
+      "kind": "learn",
+      "title": "Verifici sursa, apoi legi placa",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.5-regla"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce limită de curent folosește standul la prima alimentare a plăcii și cine o poate schimba?"
+        }
+      ]
+    },
+    {
+      "id": "3.5-q-regla",
+      "kind": "question",
+      "prompt": "Ce verifici înainte să alimentezi un circuit?",
+      "options": [
+        "Că sursa ține tensiunea corectă",
+        "Că sursa este caldă",
+        "Că placa este deja pornită"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.5-regla"
+        }
+      ]
+    },
+    {
+      "id": "3.5-k-fuse",
+      "kind": "learn",
+      "title": "A doua plasă: siguranța",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.5-fuse"
+        }
+      ]
+    },
+    {
+      "id": "3.5-e-fisa",
+      "kind": "exercise",
+      "title": "Fișa de pornire",
+      "prompt": "Pe hârtie: alege o tensiune și o rezistență pentru o placă fictivă alimentată de la o sursă de tensiune mică. Calculează curentul așteptat. Scrie ce verifici înainte să o legi și ce ai crede dacă ar cere mult mai mult curent.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "1.3-curent"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.5-regla"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-short"
+        }
+      ]
+    },
+    {
+      "id": "3.5-q-limita",
+      "kind": "question",
+      "prompt": "O diodă de curent constant ajunge la valoarea ei maximă. Ce face?",
+      "options": [
+        "Crește curentul",
+        "Scade tensiunea sursei la zero",
+        "Ține curentul la acel nivel"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.5-maxim"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.5-scade"
+        }
+      ]
+    }
+  ]
+}

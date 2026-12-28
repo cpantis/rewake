@@ -1,0 +1,232 @@
+{
+  "id": "3.7",
+  "status": "draft",
+  "goal": "ce întrebări pui înainte să spui că placa este defectă.",
+  "cards": [
+    {
+      "id": "3.7-k-intrebare",
+      "kind": "learn",
+      "title": "Placa sau măsurarea?",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.1-variatie"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.1-reject"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.1-accept"
+        },
+        {
+          "type": "analogy",
+          "text": "Un test roșu poate însemna un bug în produs sau o greșeală în test."
+        }
+      ]
+    },
+    {
+      "id": "3.7-k-bias",
+      "kind": "learn",
+      "title": "Mereu la fel de departe",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.7-bias"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/3.7-tinte.svg",
+        "alt": "Ținte: puncte strânse în centru, puncte strânse lângă centru, puncte împrăștiate.",
+        "claimIds": [
+          "3.7-bias",
+          "3.7-repet"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.7-factori"
+        },
+        {
+          "type": "example",
+          "text": "Etalonul are {ref} V, iar aparatul arată {m} V. Diferența este {=} V.",
+          "claimId": "3.7-bias",
+          "inputs": {
+            "m": 5.03,
+            "ref": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "3.7-k-calibrare",
+      "kind": "learn",
+      "title": "Calibrat nu înseamnă tot",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.7-calibrare"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.7-mediu"
+        }
+      ]
+    },
+    {
+      "id": "3.7-q-bias",
+      "kind": "question",
+      "prompt": "Pe un etalon, aparatul arată mereu aproape aceeași valoare, dar departe de cea cunoscută. Ce bănuiești?",
+      "options": [
+        "Repetabilitate slabă",
+        "O placă defectă",
+        "Bias"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.7-bias"
+        }
+      ]
+    },
+    {
+      "id": "3.7-k-repet",
+      "kind": "learn",
+      "title": "De fiecare dată alt rezultat",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.7-repet"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.7-scurt"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.7-cauze"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.7-medie"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca un test flaky: același cod, rezultate diferite."
+        }
+      ]
+    },
+    {
+      "id": "3.7-k-stabil",
+      "kind": "learn",
+      "title": "Azi da, peste o lună nu",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.7-stabil"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.7-aparate"
+        }
+      ]
+    },
+    {
+      "id": "3.7-k-baterie",
+      "kind": "learn",
+      "title": "Verifică și aparatul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.7-baterie"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-aparat"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce faceți când o placă pică o dată și apoi trece? Aveți o placă de verificare pentru stand?"
+        }
+      ]
+    },
+    {
+      "id": "3.7-q-repet",
+      "kind": "question",
+      "prompt": "Aceeași placă, măsurată de mai multe ori la rând, dă valori foarte diferite. Ce verifici întâi?",
+      "options": [
+        "Repetabilitatea măsurării",
+        "Culoarea cablurilor",
+        "Prețul plăcii"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.7-repet"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.7-scurt"
+        }
+      ]
+    },
+    {
+      "id": "3.7-e-plan",
+      "kind": "exercise",
+      "title": "Placa sau standul?",
+      "prompt": "Pe hârtie: o placă fictivă pică la măsurarea unei tensiuni. Scrie ce măsori ca să separi un defect al plăcii de bias, de repetabilitate slabă și de o schimbare în timp.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "3.7-bias"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.7-calibrare"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.7-scurt"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.7-stabil"
+        }
+      ]
+    },
+    {
+      "id": "3.7-q-mediu",
+      "kind": "question",
+      "prompt": "Aparatul a fost calibrat. Mai poate greși la locul de lucru?",
+      "options": [
+        "Nu, niciodată",
+        "Da, mediul poate introduce bias",
+        "Doar dacă este un aparat scump"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.7-mediu"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.7-factori"
+        }
+      ]
+    }
+  ]
+}

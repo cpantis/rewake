@@ -1,0 +1,237 @@
+{
+  "id": "3.1",
+  "status": "draft",
+  "goal": "cum pregătești multimetrul și cum măsori o tensiune fără să faci un scurtcircuit.",
+  "cards": [
+    {
+      "id": "3.1-k-ce",
+      "kind": "learn",
+      "title": "Un aparat, mai multe roluri",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.1-ce"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.1-rosu"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.1-com"
+        }
+      ]
+    },
+    {
+      "id": "3.1-k-paralel",
+      "kind": "learn",
+      "title": "Pui sondele pe lângă componentă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.1-paralel"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-relativa"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/3.1-paralel.svg",
+        "alt": "Baterie și rezistor într-o buclă. Voltmetrul, cercul cu V, este legat la capetele rezistorului.",
+        "claimIds": [
+          "3.1-paralel"
+        ]
+      },
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Ca un termometru lipit de țeavă: citești fără să tai țeava."
+        }
+      ]
+    },
+    {
+      "id": "3.1-k-siguranta",
+      "kind": "learn",
+      "title": "Vârfurile nu se ating",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.1-varfuri"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.1-izolatie"
+        },
+        {
+          "type": "safety",
+          "text": "La locul de muncă urmezi instruirea și procedurile angajatorului. Nu lucrezi pe un stand fără instruire și autorizare."
+        }
+      ]
+    },
+    {
+      "id": "3.1-q-com",
+      "kind": "question",
+      "prompt": "Unde pui firul negru al multimetrului?",
+      "options": [
+        "În mufa COM",
+        "În mufa de curent",
+        "Oriunde"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.1-com"
+        }
+      ]
+    },
+    {
+      "id": "3.1-k-scala",
+      "kind": "learn",
+      "title": "De la mare la mic",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.1-sus"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.1-jos"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.1-ol"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.1-auto"
+        }
+      ]
+    },
+    {
+      "id": "3.1-k-mod",
+      "kind": "learn",
+      "title": "AC sau DC?",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.1-mod"
+        }
+      ]
+    },
+    {
+      "id": "3.1-k-semn",
+      "kind": "learn",
+      "title": "Ce spune minusul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.1-semn"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce tensiuni verificați manual cu multimetrul și între ce puncte?"
+        }
+      ]
+    },
+    {
+      "id": "3.1-q-semn",
+      "kind": "question",
+      "prompt": "Multimetrul digital arată o tensiune continuă cu semnul minus. Ce înseamnă?",
+      "options": [
+        "Aparatul este defect",
+        "Sondele sunt puse invers față de polaritate",
+        "Tensiunea este zero"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.1-semn"
+        }
+      ]
+    },
+    {
+      "id": "3.1-k-loading",
+      "kind": "learn",
+      "title": "Aparatul schimbă ce măsoară",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.1-loading"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.1-mare"
+        },
+        {
+          "type": "analogy",
+          "text": "Când pui un breakpoint, programul nu mai rulează exact la fel."
+        }
+      ]
+    },
+    {
+      "id": "3.1-e-plan",
+      "kind": "exercise",
+      "title": "Pregătește aparatul",
+      "prompt": "Pe hârtie: vrei tensiunea unei baterii mici, cu un multimetru cu scale manuale. Scrie, în ordine: mufele, poziția selectorului, scala de început și unde pui sondele.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "3.1-com"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.1-rosu"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.1-mod"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.1-sus"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.1-jos"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.1-paralel"
+        }
+      ]
+    },
+    {
+      "id": "3.1-q-ol",
+      "kind": "question",
+      "prompt": "Multimetrul digital arată „OL” când măsori o tensiune. Ce încerci?",
+      "options": [
+        "Atingi sondele între ele",
+        "Scoți firul negru",
+        "O scală mai mare"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "3.1-ol"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.1-jos"
+        }
+      ]
+    }
+  ]
+}

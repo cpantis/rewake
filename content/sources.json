@@ -445,5 +445,35 @@
     ],
     "status": "acceptată",
     "reason": "Descrie pasta, plasarea, reflow, inspecția și defectele frecvente. Se concentrează pe capsule BGA."
+  },
+  {
+    "id": "TEK-2260B",
+    "title": "Series 2260B Programmable DC Power Supplies: User's Manual (077104603)",
+    "author": "Keithley / Tektronix",
+    "url": "https://download.tek.com/manual/077104603_Oct2024_2260B_User.pdf",
+    "accessedAt": "2026-12-28",
+    "license": "Copyright Keithley Instruments; doar citate scurte",
+    "topics": [
+      "Sursă de laborator",
+      "Limitarea curentului",
+      "CV și CC"
+    ],
+    "status": "propusă",
+    "reason": "Explică trecerea dintre tensiune constantă și curent constant și setarea limitei de curent. Este manualul unei singure familii de surse."
+  },
+  {
+    "id": "TI-SCOPE",
+    "title": "High Quality Low-Dropout Regulator Measurement Techniques (SBVA094A)",
+    "author": "Texas Instruments",
+    "url": "https://www.ti.com/lit/an/sbva094a/sbva094a.pdf",
+    "accessedAt": "2026-12-28",
+    "license": "Copyright Texas Instruments; doar citate scurte",
+    "topics": [
+      "Osciloscop",
+      "Trigger",
+      "Sondă"
+    ],
+    "status": "propusă",
+    "reason": "Pași de pornire și reglare a osciloscopului, alegerea sondei și a scării de timp. Scris pentru măsurarea regulatoarelor LDO, nu ca ghid general."
   }
 ]

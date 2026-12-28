@@ -1,0 +1,102 @@
+[
+  {
+    "id": "3.7-bias",
+    "text": "Bias este diferența dintre rezultatul măsurării și valoarea adevărată, care nu este cunoscută.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc45.htm",
+    "section": "2.4.5",
+    "quote": "Bias is defined (VIM) as the difference between the measurement result and its unknown 'true value'.",
+    "checkedAt": "2026-12-28",
+    "formula": "the difference between the measurement result and its unknown 'true value'"
+  },
+  {
+    "id": "3.7-calibrare",
+    "text": "Bias-ul se poate estima sau elimina, de multe ori, prin calibrare față de un etalon.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc45.htm",
+    "section": "2.4.5",
+    "quote": "It can often be estimated and/or eliminated by calibration to a reference standard.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.7-mediu",
+    "text": "Calibrarea nu garantează că aparatul se comportă corect la locul de lucru.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc45.htm",
+    "section": "2.4.5",
+    "quote": "it may not assure that the gauge reacts properly in its working environment",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.7-factori",
+    "text": "Temperatura, umiditatea, operatorul și uzura pot introduce bias.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc45.htm",
+    "section": "2.4.5",
+    "quote": "Temperature, humidity, operator, wear, and other factors can introduce bias into the measurements.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.7-repet",
+    "text": "Repetabilitatea arată precizia de bază a aparatului.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc441.htm",
+    "section": "2.4.4.1",
+    "quote": "The repeatability quantifies the basic precision for the gauge.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.7-scurt",
+    "text": "O vezi din măsurători făcute într-un timp scurt.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc43.htm",
+    "section": "2.4.3",
+    "quote": "Measurements taken over a short time to capture the precision of the gauge",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.7-cauze",
+    "text": "La variație prea mare, verifici: uzura, mediul, temperatura, tehnica operatorului.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc456.htm",
+    "section": "2.4.5.6",
+    "quote": "Causes of variability which should be examined are: Wear Environmental effects such as humidity Temperature excursions Operator technique",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.7-medie",
+    "text": "Dacă repeți măsurarea și folosești media, incertitudinea scade.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc456.htm",
+    "section": "2.4.5.6",
+    "quote": "the uncertainty can be reduced by making repeated measurements and taking advantage of the standard deviation of the average",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.7-stabil",
+    "text": "Pentru stabilitate, pui pe un grafic în timp valorile etalonului de verificare (check standard).",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc443.htm",
+    "section": "2.4.4.3",
+    "quote": "Run-to-run variability can be assessed graphically by a plot of check standard values (averaged over J repetitions) versus time",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.7-aparate",
+    "text": "Un studiu verifică și dacă aparatele dau același rezultat între ele.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc454.htm",
+    "section": "2.4.5.4",
+    "quote": "A gauge study should address whether gauges agree with one another",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.7-baterie",
+    "text": "Un aparat cu baterie slabă poate da citiri false.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "weak batteries may give spurious readings",
+    "checkedAt": "2026-12-28"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "3.2-serie",
+    "text": "Ampermetrul (ammeter) se leagă în circuit, ca tot curentul să treacă prin el.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "Current measuring meters (\"ammeters\") are always connected in a circuit so the electrons have to flow through the meter.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.2-rupi",
+    "text": "Întrerupi circuitul și legi aparatul între capetele întreruperii.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "the original circuit must be \"broken\" and the meter connected across the two points of the open break",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.2-pericol",
+    "text": "Este cea mai periculoasă și mai complicată măsurare cu multimetrul.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "By far the most hazardous and complex application of the multimeter is in the measurement of current.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.2-mufa",
+    "text": "Muți firul roșu în mufa roșie marcată „A”.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "the red test lead must be plugged in the red socket marked \"A\"",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.2-zero",
+    "text": "În modul de curent, multimetrul nu are aproape deloc rezistență între sonde.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "When in the current-measuring (\"ammeter\") mode, multimeters have practically no resistance between their leads.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.2-scurt",
+    "text": "Dacă îl pui în paralel cu o sursă, ampermetrul se comportă ca un scurtcircuit.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Basic concepts and test equipment",
+    "quote": "an ammeter will act as a short circuit if placed in parallel (across the terminals of) a substantial source of voltage",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.2-uita",
+    "text": "Este ușor să muți selectorul înapoi pe „V” și să uiți firul roșu în mufa „A”.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "easy to spin the selector switch from the \"A\" to the \"V\" position and forget to correspondingly switch the position of the red test lead",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.2-rezultat",
+    "text": "Dacă apoi măsori o tensiune, faci scurtcircuit prin aparat.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "if the meter is then connected across a source of substantial voltage -- will be a short-circuit through the meter!",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.2-bip",
+    "text": "Multe multimetre te avertizează cu un bip.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "most multimeters have a warning feature by which they beep",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.2-fuse",
+    "text": "Multimetrele bune au siguranțe care se ard la un curent prea mare.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "All good-quality multimeters contain fuses inside that are engineered to \"blow\" in the event of excessive current through them",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.2-protejeaza",
+    "text": "Siguranța protejează întâi aparatul și abia apoi pe tine.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "primarily designed to protect the equipment (in this case, the meter itself) from excessive damage, and only secondarily to protect the user from harm",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.2-nimic",
+    "text": "Dacă becul nu mai luminează cu aparatul legat, iar curentul citit este zero, probabil siguranța aparatului este arsă.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Basic concepts and test equipment",
+    "quote": "the meter registers zero current, you've probably blown the fuse inside the meter",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.2-shunt",
+    "text": "Altă cale: un rezistor shunt. La 1 Ω, dă 1 V pentru fiecare amper.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_8.html",
+    "section": "DC metering circuits",
+    "quote": "sized at precisely 1 Ω, there would be 1 volt dropped across it for every amp of current through it",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.2-clamp",
+    "text": "Un clește ampermetric (clamp-on) măsoară câmpul magnetic din jurul firului.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_8.html",
+    "section": "DC metering circuits",
+    "quote": "A \"clamp-on\" ammeter measures current through a wire by measuring the strength of the magnetic field around it",
+    "checkedAt": "2026-12-28"
+  }
+]

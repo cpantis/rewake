@@ -1,0 +1,83 @@
+[
+  {
+    "id": "3.3-baterie",
+    "text": "Ohmmetrul are o baterie internă și trimite un curent foarte mic prin componentă.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "it uses a small internal battery to generate a tiny current through the component to be measured",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.3-fals",
+    "text": "Pe un circuit alimentat, citirea este greșită. În cel mai rău caz, strici aparatul și te rănești.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "the resistance readings you obtain from the meter will be inaccurate, and at worst the meter may be damaged and you may be injured",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.3-mufa",
+    "text": "Firele rămân în mufele de la tensiune.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "The test leads will be kept plugged in the same sockets as for the voltage checks",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.3-cont",
+    "text": "Continuitate (continuity): există sau nu o legătură electrică neîntreruptă între puncte.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Basic concepts and test equipment",
+    "quote": "whether or not there is a continuous electrical connection from one point to another",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.3-atinge",
+    "text": "Cu sondele atinse între ele, aparatul arată aproape zero.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "When there is a good, solid connection between the probe tips (simulated by touching them together), the meter shows almost zero Ω.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.3-rupt",
+    "text": "Pe un fir rupt, aparatul arată rezistență infinită.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "touching opposite ends of a broken wire, the meter will indicate infinite resistance",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.3-ol",
+    "text": "Unele modele afișează „OL”, altele linii.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Basic concepts and test equipment",
+    "quote": "Some models say \"OL\" (Open-Loop), while others display dashed lines.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.3-fuse",
+    "text": "O siguranță bună arată o rezistență foarte mică. Una arsă arată „O.L.”.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "A good fuse will indicate very little resistance while a blown fuse will always show \"O.L.\"",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.3-comune",
+    "text": "Între puncte legate direct nu apare o tensiune importantă.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Basic concepts and test equipment",
+    "quote": "there will never be substantial voltage dropped between points that are electrically common to each other",
+    "checkedAt": "2026-12-28"
+  }
+]
