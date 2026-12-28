@@ -154,7 +154,7 @@
     {
       "id": "2.5-q-test",
       "kind": "question",
-      "prompt": "Ohmmetrul arată rezistență mică și într-un sens, și în celălalt. Ce crezi despre diodă?",
+      "prompt": "Măsori o diodă scoasă din circuit. Ohmmetrul arată rezistență mică și într-un sens, și în celălalt. Ce crezi despre ea?",
       "options": [
         "Nu mai blochează, deci pare defectă",
         "Este perfectă",

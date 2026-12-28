@@ -128,7 +128,8 @@
           "type": "claim",
           "claimId": "5.2-reprod"
         }
-      ]
+      ],
+      "doubt": "Răspunsul urmează ghidul DoD. NIST folosește același cuvânt pentru variația de la o zi la alta."
     },
     {
       "id": "5.2-e-mic",

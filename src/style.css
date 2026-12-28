@@ -208,3 +208,29 @@ input[type='file']::file-selector-button { margin-right: 12px; }
 .swatch.band { background: var(--board-soft); border: 1px solid var(--line); }
 .swatch.lim, .swatch.tol { height: 0; border-radius: 0; border-top: 2px solid var(--ink); }
 .swatch.tol { border-top: 2px dashed var(--muted); }
+
+h3 { margin: 0; font-size: 1.0625rem; line-height: 1.35; }
+.card-flash .badge { background: var(--ink); }
+.gap { display: inline-block; min-width: 5ch; border-bottom: 2px solid var(--copper); }
+.pair { display: flex; flex-wrap: wrap; gap: 12px; }
+.option[aria-pressed='true'] { background: var(--copper-soft); border-color: var(--copper); font-weight: 650; }
+button[aria-disabled='true']:not(.option) { color: var(--muted); border-color: var(--line); cursor: default; }
+.test-bar { position: sticky; top: 0; z-index: 1; background: var(--ink); color: #fff; padding: 10px 16px; }
+.clock { font-weight: 700; font-variant-numeric: tabular-nums; }
+.mark-ok { color: var(--board); font-weight: 700; }
+.mark-bad { color: var(--bad); font-weight: 700; }
+.sheet ul { display: grid; gap: 16px; }
+.sheet .formula { margin-top: 4px; }
+@media (min-width: 900px) { .test-bar { top: 54px; } }
+@media print {
+  @page { size: A4; margin: 12mm; }
+  :root { background: #fff; font-size: 10pt; }
+  #top, #nav, #toasts, #skip, .no-print { display: none !important; }
+  main { max-width: none; margin: 0; padding: 0; gap: 4mm; display: block; }
+  h1 { padding: 0; font-size: 15pt; margin-bottom: 4mm; }
+  .panel { padding: 0; border-radius: 0; display: block; }
+  .sheet ul { display: block; columns: 2; column-gap: 8mm; }
+  .sheet li { break-inside: avoid; padding-bottom: 3mm; line-height: 1.35; }
+  .sheet .formula { font-size: 10.5pt; margin-top: 1mm; }
+  .sheet .meta { font-size: 7.5pt; margin-top: 1mm; }
+}

@@ -62,7 +62,7 @@ async function readAll(page) {
     await page.waitForFunction((k) => JSON.parse(localStorage.getItem('rewake.progress.v1') ?? '{"seen":{}}').seen[k], id);
   }
 }
-const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/lectie/6.4', '#/exercitii', '#/calculator/specificatie', '#/calculator/depanare', '#/calculator/circuit', '#/calculator/stand', '#/calculator/limite', '#/calculator/masurare', '#/calculator/cg', '#/calculator/grr', '#/recapitulare', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/progres', '#/nu-exista'];
+const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/lectie/6.4', '#/exercitii', '#/calculator/specificatie', '#/calculator/depanare', '#/calculator/circuit', '#/calculator/stand', '#/calculator/limite', '#/calculator/masurare', '#/calculator/cg', '#/calculator/grr', '#/recapitulare', '#/test', '#/test/5', '#/fisa', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/progres', '#/nu-exista'];
 
 const tests = {
   async 'toate ecranele, fără depășire la 360 px și pe desktop'() {
@@ -320,6 +320,83 @@ const tests = {
     await page.locator('.chart').screenshot({ path: `${OUT}/360-grafic-masurare.png` });
     await slide('spread', 0);
     await out.getByText('împrăștierea este zero').waitFor();
+    await done();
+  },
+
+  async 'recapitulare: cartonaș, test pe modul, fișa pe o pagină'() {
+    const cards = JSON.parse(readFileSync('content/flashcards.json', 'utf8'));
+    const { page, context, done } = await open(phone);
+    // De pe Acasă, un card văzut ar salva progresul peste datele de probă.
+    await go(page, '#/fisa');
+    await page.getByRole('button', { name: 'OK' }).click();
+    // Cele mai lungi formule și praguri sunt greșite: fișa trebuie să încapă și atunci pe o pagină.
+    await page.evaluate(({ ids, seen }) => {
+      const day = '2020-01-01';
+      localStorage.setItem('rewake.progress.v1', JSON.stringify({ version: 1, seen: Object.fromEntries(seen.map((s) => [s, day])),
+        reviews: Object.fromEntries(ids.map((id) => [`f.${id}`, { level: 0, due: '2999-01-01', last: /^(5|4.10)/.test(id) ? '2020-01-02' : day, correct: false, missed: true }])), day: { date: day, seen: 0, budget: 8 } }));
+    }, { ids: cards.filter((c) => c.kind !== 'term').map((c) => c.claimId), seen: allCards.filter((c) => c.kind === 'learn').map((c) => c.id) });
+    await page.reload();
+    await page.locator('.sheet li').first().waitFor();
+    assert.equal(await page.locator('.sheet li').count(), 18);
+    await page.screenshot({ path: `${OUT}/360-fisa.png`, fullPage: true });
+    // Cea mai defavorabilă alegere: înlocuim lista cu cele mai înalte 18 rânduri posibile.
+    const pages = async (name) => ((await page.pdf({ path: `${OUT}/${name}.pdf`, preferCSSPageSize: true })).toString('latin1').match(/\/Type\s*\/Page\b/g) ?? []).length;
+    assert.equal(await pages('fisa'), 1);
+    await page.locator('.sheet').evaluate((s) => {
+      const tall = [...s.querySelectorAll('li')].sort((a, b) => b.offsetHeight - a.offsetHeight)[0];
+      s.querySelectorAll('li').forEach((li) => { if (li !== tall) li.replaceWith(tall.cloneNode(true)); });
+    });
+    assert.equal(await pages('fisa-plina'), 1);
+
+    await go(page, '#/recapitulare');
+    const flash = page.locator('.card-flash').first();
+    await flash.waitFor();
+    assert.equal(await page.locator('.card-flash').count(), 5);
+    const id = await flash.getAttribute('data-flash');
+    await page.screenshot({ path: `${OUT}/360-cartonas.png` });
+    await flash.getByRole('button', { name: 'Arată răspunsul' }).click();
+    await flash.getByRole('button', { name: 'Sursă' }).click();
+    await flash.getByText(`Afirmația ${id}`).waitFor();
+    await flash.screenshot({ path: `${OUT}/360-cartonas-raspuns.png` });
+    await flash.getByRole('button', { name: 'Nu am știut' }).click();
+    assert.equal((await saved(page)).reviews[`f.${id}`].missed, true);
+
+    await go(page, '#/test/1');
+    await page.getByRole('button', { name: 'Începe testul' }).click();
+    const byPrompt = new Map(allCards.filter((c) => c.kind === 'question').map((c) => [c.prompt.replaceAll('\u00a0', ' '), c]));
+    const wrong = [];
+    for (let i = 0; i < 15; i++) {
+      const q = byPrompt.get((await page.locator('#test-q').textContent()).replaceAll('\u00a0', ' '));
+      if (i < 2) wrong.push(q.id);
+      const pick = i < 2 ? q.options[(q.answer + 1) % q.options.length] : q.options[q.answer];
+      if (i !== 2) await page.locator('.option').getByText(pick, { exact: true }).click();
+      if (i === 3) await page.screenshot({ path: `${OUT}/360-test-intrebare.png` });
+      if (i < 14) await page.getByRole('button', { name: 'Următoarea' }).click();
+    }
+    page.once('dialog', (d) => d.accept());
+    await page.getByRole('button', { name: 'Termină testul' }).click();
+    await page.getByRole('heading', { name: '12 din 15 corecte' }).waitFor();
+    await page.screenshot({ path: `${OUT}/360-test-rezultat.png` });
+    const after = await saved(page);
+    for (const w of wrong) assert.equal(after.reviews[w].correct, false);
+    assert.equal(await page.getByText('Fără răspuns', { exact: true }).count(), 1);
+    await go(page, '#/recapitulare');
+    await page.getByRole('heading', { name: 'Lecții de reluat' }).waitFor();
+    await done();
+    void context;
+  },
+
+  async 'testul pe modul se încheie când expiră timpul'() {
+    const { page, done } = await open(phone);
+    await page.clock.install();
+    await go(page, '#/test/3');
+    await page.getByRole('button', { name: 'Începe testul' }).click();
+    await page.clock.fastForward('14:30');
+    await page.getByText('Mai ai un minut.').waitFor();
+    await page.clock.fastForward('00:31');
+    await page.getByText('Timpul a expirat.').waitFor();
+    await page.getByRole('heading', { name: '0 din 15 corecte' }).waitFor();
+    assert.equal(Object.keys((await saved(page))?.reviews ?? {}).length, 0);
     await done();
   },
 

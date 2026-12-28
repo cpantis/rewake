@@ -38,7 +38,7 @@
   },
   {
     "id": "4.10-produs",
-    "text": "Îl obții înmulțind randamentele tuturor pașilor.",
+    "text": "Rolled throughput yield se obține înmulțind randamentele tuturor pașilor.",
     "sourceId": "MT-YIELD",
     "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/six-sigma/supporting-topics/what-are-throughput-yield-ytp-and-rolled-throughput-yield-yrt/",
     "section": "Throughput yield (YTP); Rolled throughput yield (YRT)",

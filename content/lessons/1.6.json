@@ -178,7 +178,7 @@
       "prompt": "Știi toate tensiunile dintr-o buclă, în afară de una. Ce poți face?",
       "options": [
         "Nimic fără osciloscop",
-        "Măsori doar curentul",
+        "Presupui că este zero",
         "O calculezi cu KVL"
       ],
       "answer": 2,

@@ -144,7 +144,7 @@
     {
       "id": "5.6-q-lant",
       "kind": "question",
-      "prompt": "Ce înseamnă trasabilitate?",
+      "prompt": "Ce înseamnă trasabilitatea unei măsurători?",
       "options": [
         "Aparatul are un număr de serie",
         "Rezultatul se leagă de o referință printr-un lanț de calibrări",

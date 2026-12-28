@@ -3,7 +3,7 @@ export const SESSION_CARDS = 8;
 /** Zile până la următoarea revenire. Greșit = nivelul 0; fiecare răspuns corect urcă un nivel. */
 export const REVIEW_DAYS = [1, 3, 7, 14, 30] as const;
 
-export interface Review { level: number; due: string; last: string; correct: boolean }
+export interface Review { level: number; due: string; last: string; correct: boolean; missed?: true }
 export interface Progress {
   version: 1;
   seen: Record<string, string>;
@@ -37,15 +37,21 @@ export function markSeen(p: Progress, cardId: string, today: string): Progress {
   return { ...q, seen: { ...q.seen, [cardId]: today }, day: { ...q.day, seen: q.day.seen + 1 } };
 }
 
-/** Un răspuns repetat înainte de termen este exercițiu liber și nu schimbă programarea. */
+/** După o greșeală, un element rămâne în „Fișa mea” până la acest nivel, adică două răspunsuri corecte la rând, la termen. */
+const LEARNED_LEVEL = 2;
+
+/** Un răspuns corect înainte de termen nu schimbă programarea. Unul greșit o ia mereu de la capăt. */
 export function recordAnswer(p: Progress, questionId: string, correct: boolean, today: string): Progress {
   const q = forDay(p, today);
   const old = Object.hasOwn(q.reviews, questionId) ? q.reviews[questionId] : undefined;
-  if (old && old.due > today) return q;
+  if (old && old.due > today && correct) return q;
   const level = correct ? Math.min((old?.level ?? 0) + 1, REVIEW_DAYS.length - 1) : 0;
-  const review: Review = { level, due: addDays(today, REVIEW_DAYS[level] ?? 1), last: today, correct };
+  const review: Review = { level, due: addDays(today, REVIEW_DAYS[level] ?? 1), last: today, correct, ...((!correct || (isMissed(old) && level < LEARNED_LEVEL)) && { missed: true as const }) };
   return { ...q, reviews: { ...q.reviews, [questionId]: review } };
 }
+
+/** `correct: false` acoperă și progresul salvat înainte de câmpul `missed`. */
+export const isMissed = (r: Review | undefined): boolean => r !== undefined && (r.missed === true || !r.correct);
 
 export function extendSession(p: Progress, today: string): Progress {
   const q = forDay(p, today);
@@ -66,8 +72,8 @@ export function parseProgress(json: string): Progress | null {
   if (!Object.values(v.seen).every(isDay)) return null;
   const reviews: [string, Review][] = [];
   for (const [id, r] of Object.entries(v.reviews)) {
-    if (!isObject(r) || !isCount(r.level) || r.level >= REVIEW_DAYS.length || !isDay(r.due) || !isDay(r.last) || typeof r.correct !== 'boolean') return null;
-    reviews.push([id, { level: r.level, due: r.due, last: r.last, correct: r.correct }]);
+    if (!isObject(r) || !isCount(r.level) || r.level >= REVIEW_DAYS.length || !isDay(r.due) || !isDay(r.last) || typeof r.correct !== 'boolean' || (r.missed !== undefined && r.missed !== true)) return null;
+    reviews.push([id, { level: r.level, due: r.due, last: r.last, correct: r.correct, ...(r.missed === true && { missed: true as const }) }]);
   }
   return { version: 1, seen: v.seen as Record<string, string>, reviews: Object.fromEntries(reviews), day: { date, seen, budget } };
 }

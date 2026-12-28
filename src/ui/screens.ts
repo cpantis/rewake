@@ -1,6 +1,6 @@
 import { content, gaps, lessonTitle } from '../content/index.ts';
 import type { Card, Lesson } from '../content/schema.ts';
-import { buildFeed, dueQuestions, isDone, lessonProgress, nextLesson } from '../feed.ts';
+import { buildFeed, lessonProgress, nextLesson } from '../feed.ts';
 import { emptyProgress, extendSession, forDay, markSeen, parseProgress, recordAnswer } from '../progress.ts';
 import { getProgress, setProgress, storageFailed, today, update } from '../store.ts';
 import { canInstall, install } from '../pwa.ts';
@@ -11,10 +11,10 @@ import { h, icon, type IconName } from './dom.ts';
 
 export interface Screen { title: string; body: HTMLElement[]; mounted?: () => (() => void) }
 
-const claims = new Map(content.claims.map((c) => [c.id, c]));
-const sources = new Map(content.sources.map((s) => [s.id, s]));
+export const claims = new Map(content.claims.map((c) => [c.id, c]));
+export const sources = new Map(content.sources.map((s) => [s.id, s]));
 
-const card = (c: Card, lessonId: string, review = false): HTMLElement =>
+export const card = (c: Card, lessonId: string, review = false): HTMLElement =>
   renderCard(c, {
     lessonId, review, claims, sources, lessonTitle: lessonTitle(lessonId),
     onAnswer: (id, correct) => update((p, d) => recordAnswer(p, id, correct, d)),
@@ -22,7 +22,7 @@ const card = (c: Card, lessonId: string, review = false): HTMLElement =>
 
 const goal = (l: Lesson | undefined): HTMLElement | null => (l?.goal ? h('p', { class: 'goal' }, h('strong', {}, 'La final vei ști: '), l.goal) : null);
 
-const empty = (text: string): HTMLElement => h('p', { class: 'panel empty' }, text);
+export const empty = (text: string): HTMLElement => h('p', { class: 'panel empty' }, text);
 const meter = (done: number, total: number, label: string): HTMLElement =>
   h('progress', { value: String(done), max: String(Math.max(total, 1)), 'aria-label': label });
 
@@ -137,20 +137,6 @@ export function calculator(id: string): Screen | null {
   if (!Object.hasOwn(calculators, id)) return null;
   const c = calculators[id]!;
   return { title: c.title, body: c.body((claimId) => renderBlock({ type: 'claim', claimId }, { claims, sources })) };
-}
-
-export function review(): Screen {
-  const p = getProgress();
-  const answered = content.lessons.flatMap((l) => l.cards).filter((c) => c.kind === 'question' && isDone(c, p)).length;
-  const due = dueQuestions(content.lessons, p, today());
-  const list = h('div', { class: 'feed' }, ...due.map((d) => card(d.card, d.lessonId, true)));
-  return {
-    title: 'Recapitulare',
-    body: [
-      h('p', { class: 'meta' }, `${answered} întrebări la care ai răspuns, ${due.length} de reluat azi.`),
-      due.length ? list : empty('Nimic de reluat azi.'),
-    ],
-  };
 }
 
 export const glossary = (): Screen => ({

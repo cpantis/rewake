@@ -2,6 +2,7 @@ import '@fontsource-variable/atkinson-hyperlegible-next/wght.css';
 import './style.css';
 import { startPwa } from './pwa.ts';
 import { h, icon, type IconName } from './ui/dom.ts';
+import * as r from './ui/review.ts';
 import * as s from './ui/screens.ts';
 
 const TABS: { path: string; label: string; icon: IconName }[] = [
@@ -13,7 +14,7 @@ const TABS: { path: string; label: string; icon: IconName }[] = [
 ];
 
 const ROUTES: Record<string, () => s.Screen> = {
-  '': s.home, module: s.modules, exercitii: s.practice, recapitulare: s.review, meniu: s.menu,
+  fisa: r.sheet, '': s.home, module: s.modules, exercitii: s.practice, recapitulare: r.review, meniu: s.menu,
   glosar: s.glossary, surse: s.sourcesScreen, '90-zile': s.plan, progres: s.progressScreen,
 };
 
@@ -28,7 +29,7 @@ let unmount: (() => void) | undefined;
 function render(moveFocus: boolean): void {
   unmount?.();
   const [path = '', param = ''] = location.hash.replace(/^#\/?/, '').split('/');
-  const screen = (path === 'lectie' ? s.lesson(param) : path === 'calculator' ? s.calculator(param) : Object.hasOwn(ROUTES, path) ? ROUTES[path]!() : null)
+  const screen = (path === 'lectie' ? s.lesson(param) : path === 'calculator' ? s.calculator(param) : path === 'test' ? r.moduleTest(param) : Object.hasOwn(ROUTES, path) ? ROUTES[path]!() : null)
     ?? { title: 'Pagina nu există', body: [h('a', { class: 'button', href: '#/' }, 'Mergi la Acasă')] };
   const title = h('h1', { tabindex: '-1' }, screen.title);
   main.replaceChildren(title, ...screen.body);
@@ -37,7 +38,7 @@ function render(moveFocus: boolean): void {
   const inMenu = s.MORE.some((m) => m.path === path);
   nav.querySelectorAll<HTMLElement>('[data-path]').forEach((a) => {
     const p = a.dataset.path;
-    if (p === path || (path === 'lectie' && p === 'module') || (path === 'calculator' && p === 'exercitii')) a.setAttribute('aria-current', 'page');
+    if (p === path || (path === 'lectie' && p === 'module') || (path === 'calculator' && p === 'exercitii') || ((path === 'test' || path === 'fisa') && p === 'recapitulare')) a.setAttribute('aria-current', 'page');
     else if (inMenu && p === 'meniu') a.setAttribute('aria-current', 'true');
     else a.removeAttribute('aria-current');
   });

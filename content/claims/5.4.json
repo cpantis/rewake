@@ -37,7 +37,7 @@
   },
   {
     "id": "5.4-svpeste",
-    "text": "Peste 30%: nu este acceptabil și trebuie îmbunătățit.",
+    "text": "%StudyVar peste 30%: nu este acceptabil și trebuie îmbunătățit.",
     "sourceId": "MT-GRR",
     "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/gage-r-r-and-wheeler-s-emp-studies/is-my-measurement-system-acceptable/",
     "section": "Gage R&R criteria",
@@ -73,7 +73,7 @@
   },
   {
     "id": "5.4-cpeste",
-    "text": "Peste 9%: nu este acceptabil.",
+    "text": "%Contribution peste 9%: nu este acceptabil.",
     "sourceId": "MT-GRR",
     "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/gage-r-r-and-wheeler-s-emp-studies/is-my-measurement-system-acceptable/",
     "section": "Gage R&R criteria",

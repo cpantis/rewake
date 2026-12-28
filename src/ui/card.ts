@@ -48,7 +48,7 @@ export function renderBlock(block: Block, ctx: Pick<CardContext, 'claims' | 'sou
       const proof = h('div', { class: 'proof' },
         h('blockquote', { lang: 'en' }, claim.quote),
         h('p', {}, h('a', { href: claim.url, target: '_blank', rel: 'noopener noreferrer' }, source.title), `, ${claim.section}`),
-        h('p', { class: 'meta' }, `Verificat la ${claim.checkedAt.split('-').reverse().join('.')}`));
+        h('p', { class: 'meta' }, `Afirmația ${claim.id}, verificată la ${claim.checkedAt.split('-').reverse().join('.')}`));
       return h('div', { class: 'claim' },
         h('p', {}, keepUnits(claim.text)),
         // O formulă spusă doar în cuvinte se vede în citat; aici ar repeta textul în engleză.
@@ -58,6 +58,8 @@ export function renderBlock(block: Block, ctx: Pick<CardContext, 'claims' | 'sou
     }
   }
 }
+
+export const doubt = (q: Question): HTMLElement[] => (q.doubt ? [h('p', { class: 'marked' }, h('strong', {}, 'Întrebare de verificat. '), q.doubt)] : []);
 
 function renderQuestion(card: Question, ctx: CardContext, titleId: string): HTMLElement[] {
   const result = h('div', { class: 'result', role: 'status' });
@@ -74,7 +76,7 @@ function renderQuestion(card: Question, ctx: CardContext, titleId: string): HTML
     });
     result.append(
       h('p', {}, h('strong', {}, correct ? 'Răspuns corect.' : `Nu e corect. Răspunsul este: ${card.options[card.answer]}.`)),
-      ...card.explanation.map((b) => renderBlock(b, ctx)));
+      ...card.explanation.map((b) => renderBlock(b, ctx)), ...doubt(card));
     ctx.onAnswer(card.id, correct);
   };
   return [h('div', { class: 'options', role: 'group', 'aria-labelledby': titleId }, ...buttons), result];

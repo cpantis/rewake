@@ -1,8 +1,9 @@
 import type { FormulaCase } from '../../tests/formula-cases.ts';
 import type { Formula } from '../formulas.ts';
 import type { Block, Card, Claim, Content } from './schema.ts';
+import { cardBlocks } from './blocks.ts';
 import { normalize, numbersNotInQuote } from './text-match.ts';
-import { cardBlocks, validateContent } from './validate.ts';
+import { validateContent } from './validate.ts';
 
 export const MAX_QUOTE_WORDS = 25;
 /** Un citat de unul-două cuvinte s-ar găsi în orice pagină și n-ar dovedi nimic. */
@@ -155,6 +156,9 @@ export function verifyContent(raw: unknown, ctx: VerifyContext): Result {
     }
   }
   for (const l of c.lessons) {
+    for (const card of l.cards) {
+      if (card.kind === 'question' && card.doubt) (l.status === 'published' ? issues : warnings).push({ rule: '8 verificare umană', where: card.id, message: `întrebare posibil ambiguă: ${card.doubt}` });
+    }
     if (l.goal && numbersNotInQuote(l.goal, []).length) issues.push({ rule: '7 text legat', where: `lecția ${l.id}`, message: '„La final vei ști” conține numere' });
     for (const card of l.cards) for (const message of checkCard(card, claims, ctx)) issues.push({ rule: '7 text legat', where: card.id, message });
   }

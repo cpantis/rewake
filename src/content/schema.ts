@@ -80,6 +80,8 @@ export const cardSchema = z.discriminatedUnion('kind', [
     options: z.array(text).min(2).max(5),
     answer: z.int().nonnegative(),
     explanation: blocks,
+    /** De ce ar putea fi ambiguă. Cât timp există, întrebarea nu intră în testul pe modul, iar lecția nu se publică. */
+    doubt: text.optional(),
   }),
 ]);
 
@@ -99,6 +101,12 @@ export const modulesSchema = z.array(
   }),
 );
 
+/** Un cartonaș este o afirmație cu o parte ascunsă: textul din `hide` sau, la `formula`, chiar formula. */
+export const flashcardsSchema = z.array(z.discriminatedUnion('kind', [
+  z.strictObject({ claimId: id, kind: z.literal('formula') }),
+  z.strictObject({ claimId: id, kind: z.enum(['value', 'term']), hide: text }),
+]));
+
 export const glossarySchema = z.array(z.strictObject({ en: text, ro: text, claimId: id }));
 
 export type Claim = z.infer<typeof claimSchema>;
@@ -108,6 +116,7 @@ export type Card = z.infer<typeof cardSchema>;
 export type Question = Extract<Card, { kind: 'question' }>;
 export type Lesson = z.infer<typeof lessonSchema>;
 export type Module = z.infer<typeof modulesSchema>[number];
+export type Flashcard = z.infer<typeof flashcardsSchema>[number];
 export type GlossaryEntry = z.infer<typeof glossarySchema>[number];
 
 export interface Content {
@@ -116,6 +125,7 @@ export interface Content {
   claims: Claim[];
   sources: Source[];
   glossary: GlossaryEntry[];
+  flashcards?: Flashcard[];
   /** Fișierele din lab/, doar la validare; în aplicație vin din index.ts. */
   lab?: Record<string, string>;
 }

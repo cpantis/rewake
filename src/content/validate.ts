@@ -1,8 +1,9 @@
 import { z } from 'zod';
+import { cardBlocks } from './blocks.ts';
 import { codeRegion } from './code.ts';
 import {
-  claimSchema, glossarySchema, lessonSchema, modulesSchema, sourceSchema,
-  type Block, type Card, type Content,
+  claimSchema, flashcardsSchema, glossarySchema, lessonSchema, modulesSchema, sourceSchema,
+  type Content,
 } from './schema.ts';
 
 export const MAX_CARDS_WITHOUT_QUESTION = 4;
@@ -13,20 +14,12 @@ const contentSchema = z.strictObject({
   claims: z.array(claimSchema),
   sources: z.array(sourceSchema),
   glossary: glossarySchema,
+  flashcards: flashcardsSchema.optional(),
   lab: z.record(z.string(), z.string()).optional(),
 });
 
 function duplicates(ids: string[]): string[] {
   return [...new Set(ids.filter((id, i) => ids.indexOf(id) !== i))];
-}
-
-export function cardBlocks(card: Card): Block[] {
-  switch (card.kind) {
-    case 'learn': return [...card.teaser, ...(card.more ?? [])];
-    case 'safety': return card.body;
-    case 'exercise': return card.solution;
-    case 'question': return card.explanation;
-  }
 }
 
 /** Întoarce lista problemelor; listă goală = conținut valid. */
@@ -61,6 +54,17 @@ export function validateContent(raw: unknown): string[] {
     else if (st !== 'acceptată') errors.push(`afirmația ${k.id}: sursa ${k.sourceId} este ${st}, nu acceptată`);
   }
   for (const g of c.glossary) if (!claims.has(g.claimId)) errors.push(`glosar „${g.en}”: afirmația ${g.claimId} nu există`);
+
+  const byId = new Map(c.claims.map((k) => [k.id, k]));
+  const taught = new Set(c.lessons.flatMap((l) => l.cards.flatMap((card) => (card.kind === 'learn' ? cardBlocks(card) : []))).flatMap((b) => (b.type === 'claim' ? [b.claimId] : [])));
+  for (const d of duplicates((c.flashcards ?? []).map((f) => f.claimId))) errors.push(`cartonaș dublat: ${d}`);
+  for (const f of c.flashcards ?? []) {
+    const claim = byId.get(f.claimId);
+    if (!claim) errors.push(`cartonașul ${f.claimId}: afirmația nu există`);
+    else if (!taught.has(f.claimId)) errors.push(`cartonașul ${f.claimId}: afirmația nu apare în nicio lecție`);
+    else if (f.kind === 'formula') { if (!claim.formula?.includes('=')) errors.push(`cartonașul ${f.claimId}: afirmația nu are formulă`); }
+    else if (claim.text.split(f.hide).length !== 2) errors.push(`cartonașul ${f.claimId}: „${f.hide}” trebuie să apară exact o dată în text`);
+  }
 
   for (const lesson of c.lessons) {
     if (!known.includes(lesson.id)) errors.push(`lecția ${lesson.id} nu apare în modules.json`);

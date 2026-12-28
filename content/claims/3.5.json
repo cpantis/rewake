@@ -110,7 +110,7 @@
   },
   {
     "id": "3.5-ovp",
-    "text": "OVP (overvoltage protection) o ferește de o tensiune prea mare.",
+    "text": "OVP (overvoltage protection) ferește sarcina de o tensiune prea mare.",
     "sourceId": "TEK-2260B",
     "url": "https://download.tek.com/manual/077104603_Oct2024_2260B_User.pdf",
     "section": "Setting protection mode levels, pagina 57",

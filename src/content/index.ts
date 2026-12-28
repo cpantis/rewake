@@ -1,8 +1,9 @@
-import type { Claim, Content, GlossaryEntry, Lesson, Module, Source } from './schema.ts';
+import type { Claim, Content, Flashcard, GlossaryEntry, Lesson, Module, Source } from './schema.ts';
 import { codeRegion } from './code.ts';
 import modules from '../../content/modules.json';
 import sources from '../../content/sources.json';
 import glossary from '../../content/glossary.json';
+import flashcards from '../../content/flashcards.json';
 import gapsText from '../../content/gaps.md?raw';
 
 // Schema a fost verificată la build (vezi vite.config.ts), deci conversiile de tip sunt sigure.
@@ -19,6 +20,7 @@ export const content: Content = {
   claims: Object.values(claimFiles).flat(),
   sources: sources as Source[],
   glossary: glossary as GlossaryEntry[],
+  flashcards: flashcards as Flashcard[],
 };
 
 /** Fragmentul există: a fost verificat la build. */

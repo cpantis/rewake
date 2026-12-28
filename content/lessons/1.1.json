@@ -82,7 +82,7 @@
       "options": [
         "Este prea mică pentru a conduce curentul",
         "Atinge circuitul într-un singur punct",
-        "Firul nu are tensiune acolo unde stă ea"
+        "Prin fir nu trece curent"
       ],
       "answer": 1,
       "explanation": [
