@@ -1,0 +1,74 @@
+[
+  {
+    "id": "5.9-def",
+    "text": "Poka-Yoke înseamnă să proiectezi procesul, echipamentul și sculele astfel încât operația să nu poată fi făcută greșit.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 154",
+    "quote": "preventing mistakes by designing the manufacturing process, equipment, and tools so an operation literally cannot be performed incorrectly",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.9-semnal",
+    "text": "De obicei dă și un semnal când ceva este făcut greșit.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 154",
+    "quote": "the technique usually provides a warning signal of some sort for incorrect performance",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.9-epa",
+    "text": "Se mai numește mistake proofing și previne defectele și funcționarea greșită a echipamentelor.",
+    "sourceId": "EPA-LEAN",
+    "url": "https://www.epa.gov/sustainability/environmental-professionals-guide-lean-and-six-sigma-appendix-c",
+    "section": "Appendix C",
+    "quote": "Technology and procedures designed to prevent defects and equipment malfunction during manufacturing processes.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.9-cheie",
+    "text": "Exemplu: piese cu cheie, care se montează doar într-o anumită poziție.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 50",
+    "quote": "using keyed parts or components that can go together only in a certain orientation",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.9-simetrie",
+    "text": "Alt exemplu: componentele electronice au pinul 1 sau polaritatea în aceeași direcție, ca inspecția să fie mai ușoară.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 50",
+    "quote": "orient electronic components with pin 1 or polarity in the same direction to make the component or assembly inspection easier",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.9-error",
+    "text": "Error proofing îmbunătățește proiectul produsului.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 152",
+    "quote": "Error proofing: Improving designs to prevent mistakes from being made.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.9-mistake",
+    "text": "Mistake proofing îmbunătățește procesul, ca greșelile să nu apară sau să nu treacă mai departe.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 152",
+    "quote": "mistake proofing, which is improving processes to prevent mistakes from being made or passed downstream",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.9-sinonime",
+    "text": "Unii le consideră sinonime.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 152",
+    "quote": "Some consider the terms to be synonymous and applicable to both products and processes.",
+    "checkedAt": "2026-12-28"
+  }
+]

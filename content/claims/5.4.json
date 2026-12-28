@@ -1,0 +1,157 @@
+[
+  {
+    "id": "5.4-ce",
+    "text": "GR&R adună repetabilitatea și reproductibilitatea.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 118",
+    "quote": "The combined repeatability and reproducibility make up the Gage R&R variability.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.4-compara",
+    "text": "Compară variația sistemului de măsurare cu variația procesului.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 118",
+    "quote": "The amount of measurement system variation compared with the process variation.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.4-sv10",
+    "text": "%StudyVar sub 10%: sistemul de măsurare este acceptabil.",
+    "sourceId": "MT-GRR",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/gage-r-r-and-wheeler-s-emp-studies/is-my-measurement-system-acceptable/",
+    "section": "Gage R&R criteria",
+    "quote": "Less than 10% The measurement system is acceptable.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.4-sv30",
+    "text": "Între 10% și 30%: depinde de aplicație, de costul aparatului, de costul reparației sau de alți factori.",
+    "sourceId": "MT-GRR",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/gage-r-r-and-wheeler-s-emp-studies/is-my-measurement-system-acceptable/",
+    "section": "Gage R&R criteria",
+    "quote": "Between 10% and 30% The measurement system is acceptable depending on the application, the cost of the measurement device, cost of repair, or other factors.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.4-svpeste",
+    "text": "Peste 30%: nu este acceptabil și trebuie îmbunătățit.",
+    "sourceId": "MT-GRR",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/gage-r-r-and-wheeler-s-emp-studies/is-my-measurement-system-acceptable/",
+    "section": "Gage R&R criteria",
+    "quote": "Greater than 30% The measurement system is not acceptable and should be improved.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.4-aiag",
+    "text": "Pragurile sunt din ghidul AIAG, așa cum îl redă Minitab.",
+    "sourceId": "MT-GRR",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/gage-r-r-and-wheeler-s-emp-studies/is-my-measurement-system-acceptable/",
+    "section": "Gage R&R criteria",
+    "quote": "According to AIAG1 guidelines, if your measurement system's variation is less than 10% of process's variation, then it is acceptable.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.4-c1",
+    "text": "%Contribution sub 1%: acceptabil.",
+    "sourceId": "MT-GRR",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/gage-r-r-and-wheeler-s-emp-studies/is-my-measurement-system-acceptable/",
+    "section": "Gage R&R criteria",
+    "quote": "Less than 1% The measurement system is acceptable.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.4-c9",
+    "text": "Între 1% și 9%: depinde de aplicație și de costuri.",
+    "sourceId": "MT-GRR",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/gage-r-r-and-wheeler-s-emp-studies/is-my-measurement-system-acceptable/",
+    "section": "Gage R&R criteria",
+    "quote": "Between 1% and 9% The measurement system is acceptable depending on the application, the cost of the measurement device, cost of repair, or other factors.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.4-cpeste",
+    "text": "Peste 9%: nu este acceptabil.",
+    "sourceId": "MT-GRR",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/gage-r-r-and-wheeler-s-emp-studies/is-my-measurement-system-acceptable/",
+    "section": "Gage R&R criteria",
+    "quote": "Greater than 9% The measurement system is not acceptable and should be improved.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.4-coloana",
+    "text": "Pentru varianțe te uiți la coloana %Contribution, nu la %StudyVar.",
+    "sourceId": "MT-GRR",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/gage-r-r-and-wheeler-s-emp-studies/is-my-measurement-system-acceptable/",
+    "section": "Gage R&R criteria",
+    "quote": "To evaluate your variance components, compare the %Contribution column in your output with the values in the table.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.4-varianta",
+    "text": "Contribuția unei surse este procentul ei din varianța totală, nu din abaterea standard.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 120",
+    "quote": "one determines the percent of the total variance (not standard deviation) due to each source",
+    "checkedAt": "2026-12-28",
+    "formula": "percent of the total variance (not standard deviation) due to each source"
+  },
+  {
+    "id": "5.4-random",
+    "text": "Piesele se măsoară în ordine aleatoare, ca nimeni să nu răspundă din memorie.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 123",
+    "quote": "Randomize the objects so they must measure the object rather than being able to rely on memory.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.4-oameni",
+    "text": "Participă oamenii care fac de obicei măsurarea.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 123",
+    "quote": "Select people for the study that do the process.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.4-wheeler",
+    "text": "Alt ghid, al lui Wheeler, este mai puțin strict decât cel AIAG.",
+    "sourceId": "MT-GRR",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/gage-r-r-and-wheeler-s-emp-studies/is-my-measurement-system-acceptable/",
+    "section": "Gage R&R criteria",
+    "quote": "The classifications for Wheeler's EMP studies are less strict than the classifications for gage R&R studies that follow the AIAG methodology.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.4-s1",
+    "text": "Repetabilitatea comună (pooled) este media ponderată a varianțelor din fiecare zi, din care scoți radicalul.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc441.htm",
+    "section": "2.4.4.1",
+    "quote": "The pooled value is an average of weighted variances and is shown as the last entry in the right-hand column of the table.",
+    "checkedAt": "2026-12-28",
+    "formula": "{\\large s}_1 = \\sqrt{SS/\\nu}"
+  },
+  {
+    "id": "5.4-s2",
+    "text": "Pentru zile, NIST calculează abaterea standard a mediilor zilnice.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc442.htm",
+    "section": "2.4.4.2",
+    "quote": "The level-2 standard deviations with (K - 1) degrees of freedom are computed from the check standard values for days and pooled over runs",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.4-negativ",
+    "text": "Dacă varianța zilelor iese negativă, o consideri zero.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc442.htm",
+    "section": "2.4.4.2",
+    "quote": "The negative number for the variance is interpreted as meaning that the variance component for days is zero.",
+    "checkedAt": "2026-12-28"
+  }
+]

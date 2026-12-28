@@ -7,7 +7,7 @@ export const RECEIPT = 'content/verify-report.json';
 /** Tot ce influențează rezultatul verificării: conținutul, amprentele surselor, formulele și verificatorul însuși. */
 const INPUTS = [
   'content/modules.json', 'content/lessons', 'content/claims', 'content/glossary.json', 'content/sources.json', 'content/source-fingerprints.json',
-  'public/figures', 'src/formulas.ts', 'tests/formula-cases.ts',
+  'content/gaps.md', 'public/figures', 'public/date', 'src/formulas.ts', 'src/calc.ts', 'src/sample-data.ts', 'tests/formula-cases.ts',
   'src/content/schema.ts', 'src/content/validate.ts', 'src/content/verify.ts', 'src/content/text-match.ts',
 ];
 

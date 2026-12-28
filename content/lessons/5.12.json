@@ -1,0 +1,216 @@
+{
+  "id": "5.12",
+  "status": "draft",
+  "goal": "cum scoți din Excel media, împrăștierea și forma datelor de test.",
+  "cards": [
+    {
+      "id": "5.12-k-filtru",
+      "kind": "learn",
+      "title": "Filtrezi",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.12-filtru"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.12-aditiv"
+        }
+      ]
+    },
+    {
+      "id": "5.12-k-curat",
+      "kind": "learn",
+      "title": "Date curate",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.12-cap"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.12-amestec"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Ca un API cu tipuri: o coloană, un singur tip de date."
+        }
+      ]
+    },
+    {
+      "id": "5.12-k-pivot",
+      "kind": "learn",
+      "title": "Rezumi cu PivotTable",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.12-pivot"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.12-count"
+        }
+      ]
+    },
+    {
+      "id": "5.12-q-count",
+      "kind": "question",
+      "prompt": "Un PivotTable numără valorile în loc să le adune. Ce s-a întâmplat, probabil?",
+      "options": [
+        "Excel vede numerele ca text",
+        "Sunt prea multe rânduri",
+        "Filtrul este oprit"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.12-count"
+        }
+      ]
+    },
+    {
+      "id": "5.12-k-media",
+      "kind": "learn",
+      "title": "Media, cu AVERAGE",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.12-media"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.12-gol"
+        }
+      ]
+    },
+    {
+      "id": "5.12-k-abatere",
+      "kind": "learn",
+      "title": "Împrăștierea, cu STDEV.S",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.12-abatere"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.12-stdevs"
+        }
+      ]
+    },
+    {
+      "id": "5.12-k-histo",
+      "kind": "learn",
+      "title": "Forma, cu o histogramă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.12-histo"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.12-meniu"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: din ce sistem se exportă rezultatele de test și în ce format?"
+        }
+      ]
+    },
+    {
+      "id": "5.12-q-gol",
+      "kind": "question",
+      "prompt": "O placă fără măsurătoare apare cu zero în loc de celulă goală. Ce face AVERAGE?",
+      "options": [
+        "O ignoră",
+        "Dă eroare",
+        "O include, iar media scade"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.12-gol"
+        }
+      ]
+    },
+    {
+      "id": "5.12-e-csv",
+      "kind": "exercise",
+      "title": "Un lot simulat",
+      "prompt": "Descarcă fișierul cu plăci fictive, cu date simulate. Coloanele sunt despărțite prin punct și virgulă, iar zecimalele prin virgulă. Filtrează plăcile FAIL, calculează media și abaterea standard a tensiunii, apoi fă un PivotTable cu media pe fiecare stand. Ce observi?",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "5.12-media"
+        },
+        {
+          "type": "example",
+          "text": "Suma tensiunilor este {S} V, pentru {n} plăci. Media este {=}.",
+          "claimId": "5.12-media",
+          "inputs": {
+            "S": 504.734,
+            "n": 100
+          },
+          "unit": "V"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.12-stdevs"
+        },
+        {
+          "type": "example",
+          "text": "Suma pătratelor abaterilor este {SS}, pentru {n} plăci. Abaterea standard este {=}.",
+          "claimId": "5.12-abatere",
+          "inputs": {
+            "SS": 1.3201,
+            "n": 100
+          },
+          "unit": "V"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.12-pivot"
+        },
+        {
+          "type": "example",
+          "text": "La generarea datelor, standul B a fost pus intenționat puțin mai sus. De acolo vin cele mai multe plăci FAIL."
+        }
+      ],
+      "link": {
+        "href": "/date/placi-simulate.csv",
+        "label": "Descarcă fișierul CSV"
+      }
+    },
+    {
+      "id": "5.12-q-histo",
+      "kind": "question",
+      "prompt": "Ce îți arată o histogramă?",
+      "options": [
+        "Ordinea în care au fost testate plăcile",
+        "De câte ori apar valorile",
+        "Cine a făcut măsurătoarea"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.12-histo"
+        }
+      ]
+    }
+  ]
+}

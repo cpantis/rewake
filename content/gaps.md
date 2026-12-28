@@ -2,8 +2,10 @@
 
 Fiecare rând care începe cu „- ” apare în aplicație, pe ecranul Surse.
 
-- Rata de retest și definiția exactă a FPY
+- rata de retest și definiția exactă a FPY
 - ICT, flying probe și FCT
-- Osciloscop
-- 8D
-- Scalele de notare din PFMEA
+- osciloscopul
+- 8D, pașii și ordinea lor
+- scalele de notare din PFMEA
+- formula numărului de categorii distincte
+- cât de des se verifică un Golden Sample

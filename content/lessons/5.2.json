@@ -1,0 +1,167 @@
+{
+  "id": "5.2",
+  "status": "draft",
+  "goal": "cum deosebești împrăștierea, decalajul și schimbarea în timp a unui aparat.",
+  "cards": [
+    {
+      "id": "5.2-k-repet",
+      "kind": "learn",
+      "title": "Repetabilitate: același om, același aparat",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.2-repet"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Rulezi același test de mai multe ori, pe același build. Cât de diferite sunt rezultatele?"
+        }
+      ]
+    },
+    {
+      "id": "5.2-k-reprod",
+      "kind": "learn",
+      "title": "Reproductibilitate: se schimbă omul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.2-reprod"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Același test, rulat de alt coleg, pe alt calculator."
+        },
+        {
+          "type": "claim",
+          "claimId": "5.2-zile"
+        },
+        {
+          "type": "job",
+          "text": "Sursele folosesc cuvântul puțin diferit. Întreabă mentorul: ce schimbăm la noi într-un studiu, operatorul, ziua sau standul?"
+        }
+      ]
+    },
+    {
+      "id": "5.2-k-bias",
+      "kind": "learn",
+      "title": "Bias: decalajul față de adevăr",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.2-bias"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/5.2-tinta.svg",
+        "alt": "Desen cu ținte. Pe prima, punctele sunt grupate, dar departe de centru. Pe cealaltă, sunt în jurul centrului, dar împrăștiate.",
+        "claimIds": [
+          "5.2-bias",
+          "5.2-repet"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.2-sistematic"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.2-biascauze"
+        }
+      ]
+    },
+    {
+      "id": "5.2-q-bias",
+      "kind": "question",
+      "prompt": "Un aparat arată mereu puțin peste valoarea etalonului, cu valori foarte apropiate între ele. Ce problemă are?",
+      "options": [
+        "Repetabilitate slabă",
+        "Bias",
+        "Reproductibilitate slabă"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.2-bias"
+        }
+      ]
+    },
+    {
+      "id": "5.2-k-drift",
+      "kind": "learn",
+      "title": "Stabilitate și drift",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.2-drift"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.2-driftcum"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.2-luni"
+        }
+      ]
+    },
+    {
+      "id": "5.2-q-reprod",
+      "kind": "question",
+      "prompt": "Același aparat și aceeași piesă, dar operatorii obțin valori diferite. Ce măsoară această diferență?",
+      "options": [
+        "Repetabilitatea",
+        "Drift-ul",
+        "Reproductibilitatea"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.2-reprod"
+        }
+      ]
+    },
+    {
+      "id": "5.2-e-mic",
+      "kind": "exercise",
+      "title": "Încearcă acasă, cu o riglă",
+      "prompt": "Măsoară lățimea unui caiet de câteva ori și notează valorile, fără să te uiți la cele vechi. Apoi roagă pe altcineva să facă la fel. Ce comparație arată repetabilitatea și care arată reproductibilitatea?",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "5.2-repet"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.2-reprod"
+        }
+      ]
+    },
+    {
+      "id": "5.2-q-drift",
+      "kind": "question",
+      "prompt": "Ce este drift-ul?",
+      "options": [
+        "O schimbare lentă a răspunsului aparatului",
+        "O diferență între operatori",
+        "O greșeală de citire făcută o singură dată"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.2-drift"
+        }
+      ]
+    }
+  ]
+}

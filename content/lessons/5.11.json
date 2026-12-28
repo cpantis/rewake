@@ -1,0 +1,209 @@
+{
+  "id": "5.11",
+  "status": "draft",
+  "goal": "ce spun Cp și Cpk despre proces și prin ce diferă de Cg, Cgk și GR&R.",
+  "cards": [
+    {
+      "id": "5.11-k-capabil",
+      "kind": "learn",
+      "title": "Proces capabil",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.11-capabil"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.11-unu"
+        }
+      ]
+    },
+    {
+      "id": "5.11-k-cp",
+      "kind": "learn",
+      "title": "Cp: încape împrăștierea?",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.11-cp"
+        }
+      ],
+      "more": [
+        {
+          "type": "example",
+          "text": "Limitele sunt {Lo} V și {Hi} V, iar abaterea standard este {s} V. Cp este {=}.",
+          "claimId": "5.11-cp",
+          "inputs": {
+            "Hi": 5.25,
+            "Lo": 4.75,
+            "s": 0.05
+          }
+        },
+        {
+          "type": "analogy",
+          "text": "Cât de îngustă este mașina față de garaj."
+        }
+      ]
+    },
+    {
+      "id": "5.11-k-cpk",
+      "kind": "learn",
+      "title": "Cpk: este și centrat?",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.11-cpk"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/5.11-centrat.svg",
+        "alt": "Curbe între limitele LSL și USL: una centrată și una decalată spre USL.",
+        "claimIds": [
+          "5.11-cpk",
+          "5.11-centru"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.11-centru"
+        },
+        {
+          "type": "example",
+          "text": "Aceleași limite, {Lo} V și {Hi} V, aceeași abatere standard, {s} V, dar media este {m} V. Cpk este {=}.",
+          "claimId": "5.11-cpk",
+          "inputs": {
+            "Hi": 5.25,
+            "Lo": 4.75,
+            "m": 5.1,
+            "s": 0.05
+          }
+        },
+        {
+          "type": "analogy",
+          "text": "Mașina încape în garaj, dar o parchezi lipită de un perete."
+        }
+      ]
+    },
+    {
+      "id": "5.11-q-cpk",
+      "kind": "question",
+      "prompt": "Cp este bun, dar Cpk este mult mai mic. Ce înseamnă?",
+      "options": [
+        "Aparatul este stricat",
+        "Procesul este decalat față de mijlocul limitelor",
+        "Limitele sunt prea largi"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.11-centru"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.11-cpk"
+        }
+      ]
+    },
+    {
+      "id": "5.11-k-diferenta",
+      "kind": "learn",
+      "title": "Aparat, sistem sau proces",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.3-tip"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.4-ce"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.11-proces"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Cg și Cgk privesc aparatul, GR&R sistemul de măsurare, Cp și Cpk procesul. Întreabă mentorul: ce valori cereți pentru fiecare?"
+        }
+      ]
+    },
+    {
+      "id": "5.11-k-date",
+      "kind": "learn",
+      "title": "Ai destule date?",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.11-esantion"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.11-normal"
+        }
+      ]
+    },
+    {
+      "id": "5.11-q-diferenta",
+      "kind": "question",
+      "prompt": "Vrei să afli dacă tensiunea plăcilor produse stă bine între limite. Ce indice folosești?",
+      "options": [
+        "Cg",
+        "GR&R",
+        "Cpk"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.11-proces"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.11-cpk"
+        }
+      ]
+    },
+    {
+      "id": "5.11-e-ordine",
+      "kind": "exercise",
+      "title": "În ce ordine?",
+      "prompt": "Pentru o placă fictivă ai un Cpk slab. Înainte să schimbi procesul, ce verifici la măsurare și de ce?",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "5.1-variatie"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.1-inceput"
+        }
+      ]
+    },
+    {
+      "id": "5.11-q-esantion",
+      "kind": "question",
+      "prompt": "Câte valori independente sunt considerate, în general, destule?",
+      "options": [
+        "Cam 5",
+        "Cam 50",
+        "Exact 1000"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.11-esantion"
+        }
+      ]
+    }
+  ]
+}

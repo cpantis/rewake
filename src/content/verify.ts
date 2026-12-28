@@ -80,6 +80,11 @@ function checkCard(card: Card, claims: Map<string, Claim>, ctx: VerifyContext): 
     if (b.type === 'example') { const e = checkExample(b, ctx); if (e) out.push(e); }
   }
   if (blocks.every((b) => b.type === 'placeholder' || b.type === 'safety')) return out;
+  // Un card poate spune doar că un subiect nu are sursă. Atunci nu are voie să afirme nimic altceva.
+  if (card.kind === 'learn' && !card.figure && blocks.some((b) => b.type === 'gap') && blocks.every((b) => b.type === 'gap' || b.type === 'job')) {
+    if (numbersNotInQuote(card.title, blocks.flatMap((b) => (b.type === 'gap' ? [b.topic] : []))).length) out.push('titlul conține numere fără sursă');
+    return out;
+  }
 
   const ids = [
     ...blocks.flatMap((b) => (b.type === 'claim' ? [b.claimId] : [])),

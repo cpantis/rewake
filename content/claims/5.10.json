@@ -1,0 +1,74 @@
+[
+  {
+    "id": "5.10-radacina",
+    "text": "Ca să reduci variația, o urmărești până la cauza ei rădăcină (root cause).",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 70",
+    "quote": "To manage and reduce variation, the variation must be traced to its root cause.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.10-reactiv",
+    "text": "Analiza cauzei rădăcină răspunde la probleme deja apărute.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 78",
+    "quote": "reactive problem solving and root cause analysis responds to problems as they arise",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.10-proactiv",
+    "text": "Abordarea proactivă tratează cauzele înainte, ca să eviți probleme viitoare.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 78",
+    "quote": "Proactive problem solving addresses the underlying causes of a problem to avoid future challenges",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.10-why",
+    "text": "Metoda 5 Whys: întrebi „de ce” de 5 ori, ca să ajungi de la problemă la cauza ei rădăcină.",
+    "sourceId": "EPA-LEAN",
+    "url": "https://www.epa.gov/sustainability/environmental-professionals-guide-lean-and-six-sigma-appendix-c",
+    "section": "Appendix C",
+    "quote": "asking “why” five times to explore the cause/effect relationships underlying a particular problem and determine a root cause",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.10-os",
+    "text": "Diagrama cauză-efect se mai numește fishbone sau Ishikawa.",
+    "sourceId": "EPA-LEAN",
+    "url": "https://www.epa.gov/sustainability/environmental-professionals-guide-lean-and-six-sigma-appendix-c",
+    "section": "Appendix C",
+    "quote": "A cause-and-effect diagram is also known as fishbone diagram or an Ishikawa diagram",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.10-grup",
+    "text": "O folosești în grup: fiecare notează cauze și efecte.",
+    "sourceId": "EPA-LEAN",
+    "url": "https://www.epa.gov/sustainability/environmental-professionals-guide-lean-and-six-sigma-appendix-c",
+    "section": "Appendix C",
+    "quote": "group brainstorming sessions where individuals list causes and effects of problems",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.10-pareto",
+    "text": "Analiza Pareto arată aparițiile în ordinea priorității, cu bare verticale.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 154",
+    "quote": "using vertical bar graphs, to display occurrences in a prioritized order",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.10-masurare",
+    "text": "Cauza poate fi și în sistemul de măsurare, nu doar în produs.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 93",
+    "quote": "Potential sources of process failures include: • Method and procedure errors. • Material, part, and component defects. • Measurement system errors.",
+    "checkedAt": "2026-12-28"
+  }
+]

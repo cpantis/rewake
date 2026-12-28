@@ -118,6 +118,8 @@ describe('textul cardurilor', () => {
   ])('respinge: %s', (_n, cards) => expect(rules(run([good], cards))).toEqual(['7 text legat']));
   it('acceptă un număr greșit într-o variantă greșită', () => expect(run([good], [question({ options: ['1,33', '1,67'], explanation: [claimBlock] })]).issues).toEqual([]));
 
+  it('un card poate spune doar că subiectul nu are sursă', () => expect(run([], [...learn([{ type: 'gap', topic: '8D' }]).slice(0, 1), question({ explanation: [{ type: 'placeholder' }] })]).issues).toEqual([]));
+  it('„fără sursă” nu acoperă alte afirmații', () => expect(rules(run([good], learn([{ type: 'gap', topic: '8D' }, { type: 'analogy', text: 'Ca un cântar.' }])))).toEqual(['7 text legat']));
   it('exemplul este calculat de cod', () => {
     expect(run([good, formula], learn([claimBlock, example()]), withFormula).issues).toEqual([]);
     expect(exampleText(example() as never, withFormula.formulas)).toBe('Pentru A de 1 și B de 8, Y este 0,125 V.');

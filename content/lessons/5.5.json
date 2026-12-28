@@ -1,0 +1,177 @@
+{
+  "id": "5.5",
+  "status": "draft",
+  "goal": "de ce un aparat trebuie să poată deosebi piesele, nu doar să afișeze multe cifre.",
+  "cards": [
+    {
+      "id": "5.5-k-cinci",
+      "kind": "learn",
+      "title": "Cel puțin 5 categorii",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.5-cinci"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/5.5-categorii.svg",
+        "alt": "O scală împărțită în câteva categorii largi și una împărțită în mai multe categorii înguste.",
+        "claimIds": [
+          "5.5-cinci"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.5-deosebi"
+        },
+        {
+          "type": "analogy",
+          "text": "Un sondaj cu răspunsurile „bun” și „rău” nu îți arată cine s-a îmbunătățit puțin."
+        }
+      ]
+    },
+    {
+      "id": "5.5-k-rez",
+      "kind": "learn",
+      "title": "Rezoluția",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.5-rez"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.5-buna"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.5-slaba"
+        }
+      ]
+    },
+    {
+      "id": "5.5-q-rez",
+      "kind": "question",
+      "prompt": "Ce poți deosebi cu un aparat cu rezoluție slabă?",
+      "options": [
+        "Doar piese cu valori îndepărtate",
+        "Orice piese, dacă repeți măsurarea",
+        "Piese cu valori foarte apropiate"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.5-slaba"
+        }
+      ]
+    },
+    {
+      "id": "5.5-k-cifre",
+      "kind": "learn",
+      "title": "Cifrele de pe ecran înșală",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.5-cifre"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.5-laborator"
+        },
+        {
+          "type": "analogy",
+          "text": "Un număr afișat cu multe zecimale nu este mai exact doar pentru că are multe zecimale."
+        }
+      ]
+    },
+    {
+      "id": "5.5-k-inutil",
+      "kind": "learn",
+      "title": "Verifici rezoluția întâi",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.5-inutil"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce rezoluție au aparatele de pe stand, față de limitele testului?"
+        }
+      ]
+    },
+    {
+      "id": "5.5-k-formula",
+      "kind": "learn",
+      "title": "Cum se calculează categoriile",
+      "teaser": [
+        {
+          "type": "gap",
+          "topic": "formula numărului de categorii distincte"
+        }
+      ]
+    },
+    {
+      "id": "5.5-q-cifre",
+      "kind": "question",
+      "prompt": "Un multimetru fictiv afișează multe zecimale. Ce știi despre rezoluția lui?",
+      "options": [
+        "Este sigur foarte bună",
+        "Nimic sigur, trebuie verificată",
+        "Este egală cu ultima cifră"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.5-cifre"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.5-laborator"
+        }
+      ]
+    },
+    {
+      "id": "5.5-e-foi",
+      "kind": "exercise",
+      "title": "O foaie și o riglă",
+      "prompt": "Încearcă să măsori grosimea unei foi de hârtie cu o riglă. Poți deosebi o foaie subțire de una mai groasă? Ce îi lipsește riglei?",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "5.5-slaba"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.5-rez"
+        }
+      ]
+    },
+    {
+      "id": "5.5-q-cinci",
+      "kind": "question",
+      "prompt": "Câte categorii distincte cere ghidul AIAG?",
+      "options": [
+        "Cel puțin 2",
+        "Cel puțin 5",
+        "Exact 10"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.5-cinci"
+        }
+      ]
+    }
+  ]
+}

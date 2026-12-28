@@ -1,0 +1,92 @@
+[
+  {
+    "id": "5.1-variatie",
+    "text": "Și sistemul de măsurare adaugă variație, chiar dacă aparatul este calibrat corect.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 70",
+    "quote": "Inherent measurement systems variability, even if properly calibrated.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.1-cilindru",
+    "text": "Toleranța unui diametru este de 5 mm. Dacă măsurători repetate pe aceeași piesă se împrăștie tot pe 5 mm, nu poți avea încredere în aparat.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "if the tolerance for a cylinder's diameter is 5mm, but repeated measurements of a reference cylinder also span 5mm, you cannot trust the gage",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.1-mica",
+    "text": "Variația aparatului trebuie să fie mică față de toleranță.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "The variation of a gage's measurements should be small compared to the tolerance.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.1-reject",
+    "text": "False reject: o piesă bună este văzută ca fiind în afara toleranței.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 21",
+    "quote": "False reject risk is the probability that in-tolerance attributes are perceived to be out-of-tolerance.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.1-accept",
+    "text": "False accept: o piesă în afara toleranței este văzută ca fiind bună.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 21",
+    "quote": "False accept risk is the probability that out-of-tolerance product or other attributes are perceived to be in-tolerance.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.1-rework",
+    "text": "Cu cât riscul de false reject este mai mare, cu atât crește șansa de retestare și reparații inutile.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 21",
+    "quote": "the higher the false reject risk, the greater the chances for unnecessary re-work and re-test",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.1-client",
+    "text": "Cu cât riscul de false accept este mai mare, cu atât mai multe produse pot ieși sub așteptări.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 21",
+    "quote": "The higher the false accept risk, the greater the chance of products not meeting performance or other quality expectations",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.1-inceput",
+    "text": "Analiza începe cu un studiu de tip 1 (type 1 gage study), care se uită doar la aparat.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "Use a type 1 gage study at the start of your measurement systems analysis, to focus only on the gage",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.1-cerut",
+    "text": "Multe organizații îl cer ca prim pas al analizei complete.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "many organizations require a type 1 gage study as the first step in a complete measurement system analysis",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.1-apoi",
+    "text": "După aparat, lărgești analiza către celelalte surse de variație.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "broaden your MSA and consider other sources of measurement variation",
+    "checkedAt": "2026-12-28"
+  }
+]

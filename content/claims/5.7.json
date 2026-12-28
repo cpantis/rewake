@@ -1,0 +1,65 @@
+[
+  {
+    "id": "5.7-ref",
+    "text": "Un Golden Sample (golden unit) este o placă de referință pentru dezvoltarea și depanarea testelor.",
+    "sourceId": "KEY-GOLD",
+    "url": "https://www.keysight.com/dk/en/assets/3121-1439/white-papers/Identify-Potential-Golden-Units-using-Part-Average-Testing-and-Process-Capability-Index-Technique.pdf",
+    "section": "Prezentarea documentului",
+    "quote": "it was very common to use a golden unit as a reference unit for test development and debug",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.7-script",
+    "text": "Când scrii un test funcțional nou, îl validezi pe unitatea etalon, ca să vezi că testul merge cum trebuie.",
+    "sourceId": "KEY-GOLD",
+    "url": "https://www.keysight.com/dk/en/assets/3121-1439/white-papers/Identify-Potential-Golden-Units-using-Part-Average-Testing-and-Process-Capability-Index-Technique.pdf",
+    "section": "Prezentarea documentului",
+    "quote": "a new functional test script may need to be validated, and the golden unit will be used to make sure the new test is working",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.7-aproape",
+    "text": "Se alege cât mai aproape de unitatea perfectă.",
+    "sourceId": "KEY-GOLD",
+    "url": "https://www.keysight.com/dk/en/assets/3121-1439/white-papers/Identify-Potential-Golden-Units-using-Part-Average-Testing-and-Process-Capability-Index-Technique.pdf",
+    "section": "Prezentarea documentului",
+    "quote": "in order to ensure all the golden unit is as close as it gets to the perfect unit",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.7-degradare",
+    "text": "Se poate degrada în timp, de exemplu prin contaminare.",
+    "sourceId": "KEY-GOLD",
+    "url": "https://www.keysight.com/dk/en/assets/3121-1439/white-papers/Identify-Potential-Golden-Units-using-Part-Average-Testing-and-Process-Capability-Index-Technique.pdf",
+    "section": "Prezentarea documentului",
+    "quote": "The performance of the golden unit may degrade overtime due to contamination",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.7-inlocuire",
+    "text": "Înlocuirea ei este o muncă manuală și migăloasă.",
+    "sourceId": "KEY-GOLD",
+    "url": "https://www.keysight.com/dk/en/assets/3121-1439/white-papers/Identify-Potential-Golden-Units-using-Part-Average-Testing-and-Process-Capability-Index-Technique.pdf",
+    "section": "Prezentarea documentului",
+    "quote": "Generating a new golden unit as a replacement is a manual and tedious process",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.7-cum",
+    "text": "Se iau unități reale din producție și se verifică prin încercări.",
+    "sourceId": "KEY-GOLD",
+    "url": "https://www.keysight.com/dk/en/assets/3121-1439/white-papers/Identify-Potential-Golden-Units-using-Part-Average-Testing-and-Process-Capability-Index-Technique.pdf",
+    "section": "Prezentarea documentului",
+    "quote": "it involves sampling actual production units and verifying through trial and error",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.7-neclar",
+    "text": "Nu este clar definit cât de bună trebuie să fie o unitate ca să o numești etalon.",
+    "sourceId": "KEY-GOLD",
+    "url": "https://www.keysight.com/dk/en/assets/3121-1439/white-papers/Identify-Potential-Golden-Units-using-Part-Average-Testing-and-Process-Capability-Index-Technique.pdf",
+    "section": "Prezentarea documentului",
+    "quote": "it is not clearly defined what are the margins for concluding a unit",
+    "checkedAt": "2026-12-28"
+  }
+]

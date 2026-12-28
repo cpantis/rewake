@@ -42,7 +42,7 @@ async function open(options, url = main.url) {
   return { context, page, errors, done: async () => { assert.deepEqual(errors, []); await context.close(); } };
 }
 const go = async (page, hash) => { await page.evaluate((h) => { location.hash = h; }, hash); };
-const lessons = ['1.1', '1.2', '1.9'].map((id) => JSON.parse(readFileSync(`content/lessons/${id}.json`, 'utf8')));
+const lessons = ['1.1', '1.2', '1.9', ...Array.from({ length: 12 }, (_, i) => `5.${i + 1}`)].map((id) => JSON.parse(readFileSync(`content/lessons/${id}.json`, 'utf8')));
 const allCards = lessons.flatMap((l) => l.cards);
 /** Prima întrebare din feed și textele ei, citite din conținut. */
 const Q = allCards.find((c) => c.kind === 'question');
@@ -57,7 +57,7 @@ async function readAll(page) {
     await page.waitForFunction((k) => JSON.parse(localStorage.getItem('rewake.progress.v1') ?? '{"seen":{}}').seen[k], id);
   }
 }
-const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/exercitii', '#/recapitulare', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/progres', '#/nu-exista'];
+const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/exercitii', '#/calculator/cg', '#/calculator/grr', '#/recapitulare', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/progres', '#/nu-exista'];
 
 const tests = {
   async 'toate ecranele, fără depășire la 360 px și pe desktop'() {
@@ -86,7 +86,7 @@ const tests = {
     context.setDefaultTimeout(8000);
     const page = await context.newPage();
     await page.clock.install({ time: new Date('2026-12-28T10:00:00') });
-    const ticking = setInterval(() => page.clock.runFor(200).catch(() => {}), 100);
+    const ticking = setInterval(() => page.clock.runFor(1000).catch(() => {}), 100);
     await page.goto(main.url);
     await readAll(page);
     assert.equal((await saved(page)).day.seen, 8);
@@ -202,6 +202,32 @@ const tests = {
       if (l.id === '1.2') await page.getByText('Tensiunea ei este 9 V').waitFor();
       await page.screenshot({ path: `${OUT}/360-lectie-${l.id}-deschisa.png`, fullPage: true });
     }
+    await done();
+  },
+
+  async 'calculatoare: exemplul NIST, date greșite, revenire, offline'() {
+    const { page, context, done } = await open(phone);
+    await page.getByText('merge acum și fără internet').waitFor();
+    await context.setOffline(true);
+    await page.reload(); // de acum pagina vine din service worker
+    await go(page, '#/calculator/grr');
+    const out = page.locator('.results');
+    await out.getByText('0,07871').waitFor(); // s1 publicat de NIST
+    await out.getByText('0,02742').waitFor(); // s2 publicat de NIST
+    await page.screenshot({ path: `${OUT}/360-calculator-grr.png`, fullPage: true });
+    await go(page, '#/calculator/cg');
+    await page.getByRole('heading', { name: 'Calculator nevalidat' }).waitFor();
+    const start = await out.textContent();
+    await page.getByLabel('Valoarea de referință').fill('5.05');
+    assert.notEqual(await out.textContent(), start);
+    await page.getByLabel('Toleranța totală').fill('0');
+    await page.getByText('Toleranța trebuie să fie mai mare decât zero.').waitFor();
+    await page.getByLabel('Măsurători, câte una pe rând').fill('5\nabc');
+    await page.getByText('Rândul 2: „abc” nu este un număr.').waitFor();
+    await page.getByRole('button', { name: 'Pune la loc' }).click();
+    assert.equal(await out.textContent(), start);
+    await page.screenshot({ path: `${OUT}/360-calculator-cg.png`, fullPage: true });
+    assert.equal(await page.evaluate(() => fetch('/date/placi-simulate.csv').then((r) => r.text()).then((t) => t.trim().split('\n').length)), 101);
     await done();
   },
 

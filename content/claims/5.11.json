@@ -1,0 +1,76 @@
+[
+  {
+    "id": "5.11-capabil",
+    "text": "Un proces este capabil dacă aproape toate valorile posibile sunt între limite.",
+    "sourceId": "NIST-CPK",
+    "url": "https://itl.nist.gov/div898/handbook/ppc/section4/ppc46.htm",
+    "section": "3.4.6",
+    "quote": "a process is capable if virtually all of the possible variable values fall within the specification limits",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.11-cp",
+    "text": "Cp compară lățimea specificației cu împrăștierea procesului, luată ca 6 abateri standard.",
+    "sourceId": "NIST-CPK",
+    "url": "https://itl.nist.gov/div898/handbook/ppc/section4/ppc46.htm",
+    "section": "3.4.6",
+    "quote": "how much of our observed process variation is covered by the process specifications. In this case the process variation is measured by 6 standard deviations",
+    "checkedAt": "2026-12-28",
+    "formula": "C_{p} = \\frac{\\mbox{USL} - \\mbox{LSL}}{6s}"
+  },
+  {
+    "id": "5.11-unu",
+    "text": "Dacă Cp este peste 1, specificația acoperă aproape toate observațiile.",
+    "sourceId": "NIST-CPK",
+    "url": "https://itl.nist.gov/div898/handbook/ppc/section4/ppc46.htm",
+    "section": "3.4.6",
+    "quote": "if Cp > 1.0, then the process specification covers almost all of our process observations",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.11-centru",
+    "text": "Cp nu vede dacă procesul este decalat față de mijloc.",
+    "sourceId": "NIST-CPK",
+    "url": "https://itl.nist.gov/div898/handbook/ppc/section4/ppc46.htm",
+    "section": "3.4.6",
+    "quote": "it does not account for a process that is off-center",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.11-cpk",
+    "text": "Cpk ia distanța de la medie la cea mai apropiată limită și o împarte la 3 abateri standard.",
+    "sourceId": "NIST-CPK",
+    "url": "https://itl.nist.gov/div898/handbook/ppc/section4/ppc46.htm",
+    "section": "3.4.6",
+    "quote": "take the minimum distance between our specification limits and the process mean and divide it by 3 standard deviations",
+    "checkedAt": "2026-12-28",
+    "formula": "C_{pk} = \\min \\left[ \\frac{\\mbox{USL} - \\bar{x}}{3s}, \\frac{\\bar{x} - \\mbox{LSL}}{3s} \\right]"
+  },
+  {
+    "id": "5.11-esantion",
+    "text": "Estimările cer destule date: în general, cam 50 de valori independente.",
+    "sourceId": "NIST-CPK",
+    "url": "https://itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm",
+    "section": "6.1.6",
+    "quote": "Large enough is generally thought to be about 50 independent data values.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.11-normal",
+    "text": "Indicii presupun date cu distribuție normală.",
+    "sourceId": "NIST-CPK",
+    "url": "https://itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm",
+    "section": "6.1.6",
+    "quote": "statistics assume that the population of data values is normally distributed",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.11-proces",
+    "text": "Capabilitatea procesului compară un proces ținut sub control cu limitele specificației.",
+    "sourceId": "NIST-CPK",
+    "url": "https://itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm",
+    "section": "6.1.6",
+    "quote": "Process capability compares the output of an in-control process to the specification limits by using capability indices.",
+    "checkedAt": "2026-12-28"
+  }
+]

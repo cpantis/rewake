@@ -1,0 +1,170 @@
+{
+  "id": "5.9",
+  "status": "draft",
+  "goal": "cum faci ca o greșeală să fie imposibilă, nu doar interzisă.",
+  "cards": [
+    {
+      "id": "5.9-k-def",
+      "kind": "learn",
+      "title": "Greșeala devine imposibilă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.9-def"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.9-semnal"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.9-epa"
+        },
+        {
+          "type": "analogy",
+          "text": "Un câmp care acceptă doar date valide este mai bun decât un mesaj „te rog, scrie corect”."
+        }
+      ]
+    },
+    {
+      "id": "5.9-k-cheie",
+      "kind": "learn",
+      "title": "Conectorul cu cheie",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.9-cheie"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/5.9-cheie.svg",
+        "alt": "Un conector cu cheie, care intră în mufă doar într-o poziție. Rotit, nu intră.",
+        "claimIds": [
+          "5.9-cheie"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.9-simetrie"
+        }
+      ]
+    },
+    {
+      "id": "5.9-q-exemplu",
+      "kind": "question",
+      "prompt": "Care dintre acestea este Poka-Yoke?",
+      "options": [
+        "Un afiș cu „Atenție la polaritate”",
+        "Un conector care intră doar în poziția corectă",
+        "O ședință despre greșeli"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.9-cheie"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.9-def"
+        }
+      ]
+    },
+    {
+      "id": "5.9-k-cuvinte",
+      "kind": "learn",
+      "title": "Error sau mistake proofing",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.9-error"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.9-mistake"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.9-sinonime"
+        }
+      ]
+    },
+    {
+      "id": "5.9-k-stand",
+      "kind": "learn",
+      "title": "Pe un stand de test",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.9-semnal"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Gândește-te la un fixture: ce se poate conecta invers sau uita? Întreabă mentorul: ce protecții de acest fel există deja și ce greșeli mai apar?"
+        }
+      ]
+    },
+    {
+      "id": "5.9-q-mistake",
+      "kind": "question",
+      "prompt": "Ce îmbunătățește mistake proofing?",
+      "options": [
+        "Procesul",
+        "Doar viteza liniei",
+        "Salariul operatorilor"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.9-mistake"
+        }
+      ]
+    },
+    {
+      "id": "5.9-e-idee",
+      "kind": "exercise",
+      "title": "Repară greșeala, nu omul",
+      "prompt": "La un stand fictiv, placa se poate așeza invers în fixture. Scrie o soluție care doar avertizează și una care face greșeala imposibilă. Care este mai puternică?",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "5.9-def"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.9-cheie"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.9-semnal"
+        }
+      ]
+    },
+    {
+      "id": "5.9-q-semnal",
+      "kind": "question",
+      "prompt": "Ce face de obicei un sistem Poka-Yoke când operația este greșită?",
+      "options": [
+        "Dă un semnal de avertizare",
+        "Crește limitele testului",
+        "Oprește calibrarea"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.9-semnal"
+        }
+      ]
+    }
+  ]
+}

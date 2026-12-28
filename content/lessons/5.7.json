@@ -1,0 +1,165 @@
+{
+  "id": "5.7",
+  "status": "draft",
+  "goal": "la ce folosește o unitate etalon și de ce nu este etalon pentru totdeauna.",
+  "cards": [
+    {
+      "id": "5.7-k-ref",
+      "kind": "learn",
+      "title": "O placă în care ai încredere",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.7-ref"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.7-aproape"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca un set de date de test cu rezultatul cunoscut dinainte."
+        }
+      ]
+    },
+    {
+      "id": "5.7-k-script",
+      "kind": "learn",
+      "title": "Întâi validezi testul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.7-script"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Dacă un test pică pe un build despre care știi că este bun, verifici întâi testul."
+        }
+      ]
+    },
+    {
+      "id": "5.7-k-degradare",
+      "kind": "learn",
+      "title": "Etalonul îmbătrânește",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.7-degradare"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.7-inlocuire"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.7-cum"
+        }
+      ]
+    },
+    {
+      "id": "5.7-q-degradare",
+      "kind": "question",
+      "prompt": "O unitate etalon fictivă, folosită de mult, începe să pice. Ce este posibil?",
+      "options": [
+        "Nimic, un etalon nu se poate strica",
+        "Testul este sigur greșit",
+        "S-a degradat unitatea etalon"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.7-degradare"
+        }
+      ]
+    },
+    {
+      "id": "5.7-k-neclar",
+      "kind": "learn",
+      "title": "Unde se trage linia",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.7-neclar"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: cum alegeți o unitate etalon și cine o aprobă?"
+        }
+      ]
+    },
+    {
+      "id": "5.7-k-frecventa",
+      "kind": "learn",
+      "title": "Cât de des o verifici",
+      "teaser": [
+        {
+          "type": "gap",
+          "topic": "cât de des se verifică un Golden Sample"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: când rulați unitatea etalon și ce faceți dacă pică?"
+        }
+      ]
+    },
+    {
+      "id": "5.7-q-script",
+      "kind": "question",
+      "prompt": "La ce folosești unitatea etalon când ai scris un test nou?",
+      "options": [
+        "Ca să verifici că testul merge cum trebuie",
+        "Ca să o livrezi clientului",
+        "Ca să calibrezi multimetrul"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.7-script"
+        }
+      ]
+    },
+    {
+      "id": "5.7-e-decizie",
+      "kind": "exercise",
+      "title": "Testul nou pică pe etalon",
+      "prompt": "Ai scris un test nou pentru o placă fictivă și el pică pe unitatea etalon. Scrie ce poate fi greșit, în ordinea în care ai verifica.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "5.7-script"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.7-degradare"
+        }
+      ]
+    },
+    {
+      "id": "5.7-q-neclar",
+      "kind": "question",
+      "prompt": "De ce este greu să alegi o unitate etalon?",
+      "options": [
+        "Trebuie să fie defectă",
+        "Nu este clar definit cât de bună trebuie să fie",
+        "Se poate cumpăra doar de la client"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.7-neclar"
+        }
+      ]
+    }
+  ]
+}

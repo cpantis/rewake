@@ -1,0 +1,209 @@
+{
+  "id": "5.4",
+  "status": "draft",
+  "goal": "cum citești un rezultat GR&R și de ce are praguri diferite pe coloane diferite.",
+  "cards": [
+    {
+      "id": "5.4-k-ce",
+      "kind": "learn",
+      "title": "GR&R: aparat plus oameni",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.4-ce"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.4-compara"
+        },
+        {
+          "type": "analogy",
+          "text": "Întâi afli cât zgomot are testul, apoi judeci codul."
+        }
+      ]
+    },
+    {
+      "id": "5.4-k-sv",
+      "kind": "learn",
+      "title": "Pragurile la %StudyVar",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.4-sv10"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.4-sv30"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.4-svpeste"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/5.4-praguri.svg",
+        "alt": "Scala %StudyVar, cu praguri la 10% și 30%.",
+        "claimIds": [
+          "5.4-sv10",
+          "5.4-sv30"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.4-aiag"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.4-wheeler"
+        }
+      ]
+    },
+    {
+      "id": "5.4-k-contrib",
+      "kind": "learn",
+      "title": "Alte praguri la %Contribution",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.4-c1"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.4-c9"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.4-cpeste"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.4-coloana"
+        }
+      ]
+    },
+    {
+      "id": "5.4-q-coloana",
+      "kind": "question",
+      "prompt": "La ce coloană se aplică pragurile de 10% și 30%?",
+      "options": [
+        "%Contribution",
+        "Cgk",
+        "%StudyVar"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.4-sv10"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.4-sv30"
+        }
+      ]
+    },
+    {
+      "id": "5.4-k-varianta",
+      "kind": "learn",
+      "title": "De unde vine %Contribution",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.4-varianta"
+        }
+      ],
+      "more": [
+        {
+          "type": "example",
+          "text": "Varianța sistemului de măsurare este {Vm}, iar cea totală este {Vt}. Contribuția este de {=}%.",
+          "claimId": "5.4-varianta",
+          "inputs": {
+            "Vm": 4,
+            "Vt": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.4-k-studiu",
+      "kind": "learn",
+      "title": "Un studiu corect",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.4-random"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.4-oameni"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce praguri folosiți la GR&R și cine face studiul?"
+        }
+      ]
+    },
+    {
+      "id": "5.4-q-contrib",
+      "kind": "question",
+      "prompt": "Un raport arată %Contribution peste 9%. Ce spune ghidul?",
+      "options": [
+        "Sistemul de măsurare trebuie îmbunătățit",
+        "Este acceptabil, sub pragul de 10%",
+        "Produsul este defect"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.4-cpeste"
+        }
+      ]
+    },
+    {
+      "id": "5.4-e-nist",
+      "kind": "exercise",
+      "title": "Refă un calcul publicat",
+      "prompt": "Deschide calculatorul: pornește cu datele NIST. Schimbă o medie zilnică și urmărește ce valoare crește: repetabilitatea sau variația dintre zile?",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "5.4-s1"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.4-s2"
+        }
+      ],
+      "link": {
+        "href": "#/calculator/grr",
+        "label": "Deschide calculatorul"
+      }
+    },
+    {
+      "id": "5.4-q-random",
+      "kind": "question",
+      "prompt": "De ce măsori piesele în ordine aleatoare?",
+      "options": [
+        "Ca studiul să fie mai scurt",
+        "Ca operatorii să măsoare, nu să își amintească",
+        "Ca să ascunzi rezultatele slabe"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.4-random"
+        }
+      ]
+    }
+  ]
+}

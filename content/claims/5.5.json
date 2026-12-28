@@ -1,0 +1,74 @@
+[
+  {
+    "id": "5.5-cinci",
+    "text": "Ghidul AIAG cere ca sistemul să împartă rezultatele în cel puțin 5 categorii distincte.",
+    "sourceId": "MT-GRR",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/gage-r-r-and-wheeler-s-emp-studies/is-my-measurement-system-acceptable/",
+    "section": "Gage R&R criteria",
+    "quote": "AIAG also states that the number of distinct categories into which the measurement system divides process output should be greater than or equal to 5",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.5-deosebi",
+    "text": "Un studiu GR&R arată și cât de bine deosebește sistemul piesele între ele.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 118",
+    "quote": "The measurement system's capability to discriminate between different parts.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.5-rez",
+    "text": "Rezoluția (resolution) este capacitatea de a sesiza și arăta corect schimbări mici.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc451.htm",
+    "section": "2.4.5.1",
+    "quote": "ability of the measurement system to detect and faithfully indicate small changes in the characteristic of the measurement result",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.5-cifre",
+    "text": "Numărul de cifre de pe ecran nu este rezoluția aparatului.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc451.htm",
+    "section": "2.4.5.1",
+    "quote": "The number of digits displayed does not indicate the resolution of the instrument.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.5-buna",
+    "text": "Cu rezoluție bună, deosebești piese cu valori apropiate.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc451.htm",
+    "section": "2.4.5.1",
+    "quote": "the measurement system can discriminate between artifacts that are close together in value",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.5-slaba",
+    "text": "Cu rezoluție slabă, deosebești doar piese cu valori îndepărtate.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc451.htm",
+    "section": "2.4.5.1",
+    "quote": "the measurement system can only discriminate between artifacts that are far apart in value",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.5-inutil",
+    "text": "Un studiu făcut cu rezoluție prea slabă nu îți spune nimic util.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc451.htm",
+    "section": "2.4.5.1",
+    "quote": "No useful information can be gained from a study on a gauge with poor resolution relative to measurement needs.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.5-laborator",
+    "text": "Rezoluția declarată de producător se verifică în condiții reale de măsurare.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc451.htm",
+    "section": "2.4.5.1",
+    "quote": "This value should be checked in the laboratory under actual conditions of measurement.",
+    "checkedAt": "2026-12-28"
+  }
+]

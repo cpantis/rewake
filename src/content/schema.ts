@@ -50,6 +50,8 @@ export const blockSchema = z.discriminatedUnion('type', [
   z.strictObject({ type: z.literal('safety'), text }),
   // „La job”: legătura cu munca și întrebări pentru mentor. Nu afirmă nimic tehnic.
   z.strictObject({ type: z.literal('job'), text }),
+  // Subiect fără sursă, din content/gaps.md. Se afișează „Fără sursă verificată”.
+  z.strictObject({ type: z.literal('gap'), topic: text }),
   placeholder,
 ]);
 
@@ -64,7 +66,10 @@ export const cardSchema = z.discriminatedUnion('kind', [
   z.strictObject({ id, kind: z.literal('learn'), title: text, teaser: blocks, figure: figureSchema.optional(), more: blocks.optional() }),
   // Fără `more`: siguranța se vede mereu întreagă.
   z.strictObject({ id, kind: z.literal('safety'), title: text, body: blocks }),
-  z.strictObject({ id, kind: z.literal('exercise'), title: text, prompt: text, solution: blocks }),
+  z.strictObject({ id, kind: z.literal('exercise'), title: text, prompt: text, solution: blocks,
+    /** Un calculator din aplicație sau un fișier cu date simulate. */
+    link: z.strictObject({ href: z.string().regex(/^(#\/calculator\/\w+|\/date\/[\w-]+\.csv)$/), label: text }).optional(),
+  }),
   z.strictObject({
     id,
     kind: z.literal('question'),

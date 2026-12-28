@@ -1,0 +1,105 @@
+[
+  {
+    "id": "5.3-tip",
+    "text": "Studiul de tip 1 măsoară doar variația care vine de la aparat.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "A type 1 gage study assesses only the variation that comes from the gage.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.3-cine",
+    "text": "Folosește un singur operator și o singură piesă de referință.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "this study assesses the effects of bias and repeatability on measurements from one operator and one reference part",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.3-cg",
+    "text": "Cg compară o parte din toleranță cu împrăștierea măsurătorilor.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "Minitab calculates the Cg metric to compare the study variation (the spread of the gage's measurements) with a percentage of the tolerance.",
+    "checkedAt": "2026-12-28",
+    "formula": "Cg = (K / 100 × Tolerance) / (L × s)",
+    "needsHumanCheck": true
+  },
+  {
+    "id": "5.3-k",
+    "text": "K spune ce procent din toleranță folosești. Valoarea implicită în Minitab este 20.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "K percentage of the tolerance (20 is the default)",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.3-l",
+    "text": "L spune câte abateri standard acoperă toată împrăștierea. Valoarea implicită este 6.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "L number of standard deviations that represent the entire process spread (6 is the default)",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.3-s",
+    "text": "s este abaterea standard a măsurătorilor.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "s standard deviation of measurements",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.3-cgk",
+    "text": "Cgk ține cont și de bias, adică de cât de „la țintă” este aparatul.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "Cgk compares the Study Variation to the tolerance, but it also considers whether the measurements are \"on target\".",
+    "checkedAt": "2026-12-28",
+    "formula": "Cgk = (K / 200 × Tolerance − |X̄g − Xm|) / (L × s)",
+    "needsHumanCheck": true
+  },
+  {
+    "id": "5.3-lk",
+    "text": "La Cgk, L acoperă jumătate din împrăștiere, iar valoarea obișnuită este 3.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "L the number of standard deviations you want to represent half the process spread (3 is common)",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.3-scade",
+    "text": "Cgk scade când media se depărtează de valoarea de referință.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "Cgk decreases as the difference between the gage's mean measurement and the reference value increases.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.3-prag",
+    "text": "Minitab: Cgk de 1,33 este un prag obișnuit pentru un aparat capabil.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "A Cgk value of 1.33 is a common benchmark value to denote a capable gage",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.3-prag-jmp",
+    "text": "JMP: și pentru Cg, pragul obișnuit este 1,33 sau mai mult.",
+    "sourceId": "JMP-CG",
+    "url": "https://www.jmp.com/support/help/en/19.0/jmp/the-type-1-gauge-study-report.shtml",
+    "section": "Summary and Capability Statistics Table",
+    "quote": "A common threshold for a good measurement system is a Cg value of 1.33 or greater.",
+    "checkedAt": "2026-12-28"
+  }
+]

@@ -2,6 +2,8 @@
 export const normalize = (t: string): string => t
   .replace(/\u00ad/g, '')
   .replace(/ﬁ/g, 'fi').replace(/ﬂ/g, 'fl').replace(/ﬀ/g, 'ff').replace(/ﬃ/g, 'ffi').replace(/ﬄ/g, 'ffl')
+  // Semnul × dintr-un PDF NIST, extras greșit din cauza fontului.
+  .replace(/ൈ/g, '×')
   .replace(/[‘’‚‛′`]/g, "'")
   .replace(/[“”„‟″«»]/g, '"')
   .replace(/[‐‑‒–—―−]/g, '-')

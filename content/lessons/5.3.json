@@ -1,0 +1,202 @@
+{
+  "id": "5.3",
+  "status": "draft",
+  "goal": "ce spun Cg și Cgk despre un aparat și de ce ai nevoie și de unul, și de celălalt.",
+  "cards": [
+    {
+      "id": "5.3-k-tip",
+      "kind": "learn",
+      "title": "Un studiu doar despre aparat",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.3-tip"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.3-cine"
+        },
+        {
+          "type": "analogy",
+          "text": "Un benchmark rulat pe aceeași mașină, cu aceleași date: izolezi o singură cauză."
+        }
+      ]
+    },
+    {
+      "id": "5.3-k-cg",
+      "kind": "learn",
+      "title": "Cg: cât de strâns măsoară",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.3-cg"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/5.3-banda.svg",
+        "alt": "O bandă îngustă din toleranță și, în interiorul ei, împrăștierea și mai îngustă a măsurătorilor.",
+        "claimIds": [
+          "5.3-cg"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.3-k"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.3-l"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.3-s"
+        },
+        {
+          "type": "example",
+          "text": "Toleranța este de {T} V, abaterea standard de {s} V, K este {K} și L este {L}. Cg este {=}.",
+          "claimId": "5.3-cg",
+          "inputs": {
+            "K": 20,
+            "T": 0.5,
+            "L": 6,
+            "s": 0.01
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.3-k-cgk",
+      "kind": "learn",
+      "title": "Cgk: strâns și la țintă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.3-cgk"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.3-lk"
+        },
+        {
+          "type": "example",
+          "text": "Aceeași toleranță, de {T} V, și aceeași abatere standard, de {s} V. Media este {m} V, referința {r} V, K este {K} și L este {L}. Cgk este {=}.",
+          "claimId": "5.3-cgk",
+          "inputs": {
+            "K": 20,
+            "T": 0.5,
+            "m": 5.02,
+            "r": 5,
+            "L": 3,
+            "s": 0.01
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.3-q-cgk",
+      "kind": "question",
+      "prompt": "Un aparat are Cg mare și Cgk mic. Ce înseamnă?",
+      "options": [
+        "Măsoară strâns, dar decalat față de referință",
+        "Măsoară împrăștiat, dar fără bias",
+        "Toleranța este greșită"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.3-scade"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.3-cgk"
+        }
+      ]
+    },
+    {
+      "id": "5.3-k-prag",
+      "kind": "learn",
+      "title": "Pragul obișnuit",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.3-prag"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.3-prag-jmp"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "K, L și pragul se pot schimba de la o firmă la alta. Întreabă mentorul: ce valori folosiți voi la Cg și Cgk?"
+        }
+      ]
+    },
+    {
+      "id": "5.3-q-k",
+      "kind": "question",
+      "prompt": "Ce este K în formula lui Cg?",
+      "options": [
+        "Numărul de măsurători",
+        "Procentul din toleranță folosit în calcul",
+        "Valoarea de referință"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.3-k"
+        }
+      ]
+    },
+    {
+      "id": "5.3-e-calc",
+      "kind": "exercise",
+      "title": "Mută referința",
+      "prompt": "Deschide calculatorul, cu date simulate. Schimbă puțin valoarea de referință. Care dintre indici se schimbă și de ce? Apoi pune valorile la loc și schimbă o singură măsurătoare cu una mult mai mare.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "5.3-scade"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.3-cg"
+        }
+      ],
+      "link": {
+        "href": "#/calculator/cg",
+        "label": "Deschide calculatorul"
+      }
+    },
+    {
+      "id": "5.3-q-tip",
+      "kind": "question",
+      "prompt": "Câți operatori apar într-un studiu type 1 gage?",
+      "options": [
+        "Unul singur",
+        "Cel puțin trei",
+        "Toți cei de pe linie"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.3-cine"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.3-tip"
+        }
+      ]
+    }
+  ]
+}

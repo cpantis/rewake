@@ -4,7 +4,8 @@ import { buildFeed, dueQuestions, isDone, lessonProgress, nextLesson } from '../
 import { emptyProgress, extendSession, forDay, markSeen, parseProgress, recordAnswer } from '../progress.ts';
 import { getProgress, setProgress, storageFailed, today, update } from '../store.ts';
 import { canInstall, install } from '../pwa.ts';
-import { renderCard, watchSeen } from './card.ts';
+import { calculators, type CalculatorId } from './calculators.ts';
+import { renderBlock, renderCard, watchSeen } from './card.ts';
 import { h, icon, type IconName } from './dom.ts';
 
 export interface Screen { title: string; body: HTMLElement[]; mounted?: () => (() => void) }
@@ -112,7 +113,23 @@ export function lesson(id: string): Screen | null {
   };
 }
 
-export const practice = (): Screen => ({ title: 'Exerciții și simulatoare', body: [empty('Conținut în lucru')] });
+export const practice = (): Screen => ({
+  title: 'Exerciții și calculatoare',
+  body: [
+    h('section', { class: 'panel' }, h('h2', {}, 'Calculatoare'),
+      h('ul', { class: 'rows' }, ...Object.entries(calculators).map(([id, c]) => h('li', {}, h('a', { href: `#/calculator/${id}` },
+        h('span', {}, c.title), h('span', { class: 'meta' }, c.validated ? 'validat' : 'nevalidat')))))),
+    h('section', { class: 'panel' }, h('h2', {}, 'Exerciții din lecții'),
+      h('ul', { class: 'rows' }, ...content.lessons.flatMap((l) => l.cards.filter((c) => c.kind === 'exercise').map((c) => h('li', {},
+        h('a', { href: `#/lectie/${l.id}` }, h('span', { class: 'num' }, l.id), h('span', {}, c.title))))))),
+  ],
+});
+
+export function calculator(id: string): Screen | null {
+  if (!Object.hasOwn(calculators, id)) return null;
+  const c = calculators[id as CalculatorId];
+  return { title: c.title, body: c.body((claimId) => renderBlock({ type: 'claim', claimId }, { claims, sources })) };
+}
 
 export function review(): Screen {
   const p = getProgress();

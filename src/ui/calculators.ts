@@ -1,0 +1,93 @@
+import { gageStudy, nestedStudy, parseDays, parseList, parseNumber, type Outcome } from '../calc.ts';
+import { GAGE_SAMPLE, NIST_SAMPLE } from '../sample-data.ts';
+import { h } from './dom.ts';
+
+type ShowClaim = (claimId: string) => HTMLElement;
+type Row = [label: string, value: string, main?: boolean];
+interface Field { id: string; label: string; value: string }
+
+const fmt = (n: number, digits = 4): string => new Intl.NumberFormat('ro-RO', { maximumSignificantDigits: digits, useGrouping: false }).format(n);
+
+/** Un formular care recalculează la fiecare modificare. Datele de intrare rămân mereu vizibile. */
+function form(data: { label: string; value: string; rows: number }, fields: Field[], compute: (data: string, v: Record<string, number>) => Outcome<Row[]>): HTMLElement {
+  const area = h('textarea', { id: 'calc-data', rows: String(data.rows), inputmode: 'text', autocomplete: 'off', spellcheck: 'false' });
+  area.value = data.value;
+  const inputs = fields.map((f) => {
+    const input = h('input', { id: `calc-${f.id}`, inputmode: 'decimal', autocomplete: 'off' });
+    input.value = f.value;
+    return input;
+  });
+  const out = h('div', { role: 'status' });
+  const refresh = (): void => {
+    const values: Record<string, number> = {};
+    for (const [i, f] of fields.entries()) {
+      const n = parseNumber(inputs[i]!.value);
+      if (n === null) { out.replaceChildren(h('p', { class: 'error' }, `${f.label}: scrie un număr.`)); return; }
+      values[f.id] = n;
+    }
+    const r = compute(area.value, values);
+    out.replaceChildren(r.ok
+      ? h('dl', { class: 'results' }, ...r.value.flatMap(([label, value, main]) => [h('dt', {}, label), h('dd', { class: main ? 'main' : undefined }, value)]))
+      : h('p', { class: 'error' }, r.error));
+  };
+  const reset = h('button', { type: 'button', onclick: () => {
+    area.value = data.value;
+    fields.forEach((f, i) => { inputs[i]!.value = f.value; });
+    refresh();
+  } }, 'Pune la loc valorile inițiale');
+  for (const el of [area, ...inputs]) el.addEventListener('input', refresh);
+  refresh();
+  return h('section', { class: 'panel calc' },
+    h('h2', {}, 'Rezultat'), out,
+    h('h2', {}, 'Date'),
+    h('div', { class: 'fields' }, ...fields.map((f, i) => h('label', { for: `calc-${f.id}` }, h('span', {}, f.label), inputs[i]))),
+    h('label', { for: 'calc-data', class: 'field' }, data.label), area, reset);
+}
+
+const panel = (title: string, ...children: HTMLElement[]): HTMLElement => h('section', { class: 'panel' }, h('h2', {}, title), ...children);
+
+export const calculators = {
+  cg: {
+    title: 'Calculator Cg și Cgk',
+    validated: false,
+    body: (claim: ShowClaim) => [
+      panel('Calculator nevalidat',
+        h('p', {}, 'Nu am găsit un exemplu publicat, cu date și rezultat, cu care să îl compar. Nu îl folosi pentru decizii reale. Măsurătorile de mai jos sunt date simulate.')),
+      form({ label: 'Măsurători, câte una pe rând', value: GAGE_SAMPLE.join('\n'), rows: 8 }, [
+        { id: 'reference', label: 'Valoarea de referință', value: '5' },
+        { id: 'tolerance', label: 'Toleranța totală', value: '0,5' },
+        { id: 'K', label: 'K (% din toleranță)', value: '20' },
+        { id: 'L', label: 'L pentru Cg', value: '6' },
+        { id: 'Lk', label: 'L pentru Cgk', value: '3' },
+      ], (text, v) => {
+        const list = parseList(text);
+        if (!list.ok) return list;
+        const r = gageStudy({ values: list.value, reference: v.reference!, tolerance: v.tolerance!, K: v.K!, L: v.L!, Lk: v.Lk! });
+        if (!r.ok) return r;
+        const x = r.value;
+        return { ok: true, value: [['Cg', fmt(x.cg, 3), true], ['Cgk', fmt(x.cgk, 3), true], ['Măsurători', String(x.n)], ['Media', fmt(x.mean)], ['Abaterea standard', fmt(x.s)], ['Bias', fmt(x.bias)]] };
+      }),
+      panel('Formulele și sursa lor', ...['5.3-cg', '5.3-cgk', '5.3-prag', '5.3-prag-jmp'].map(claim)),
+    ],
+  },
+  grr: {
+    title: 'Calculator de repetabilitate și reproductibilitate',
+    validated: true,
+    body: (claim: ShowClaim) => [
+      panel('Validat cu exemplul NIST',
+        h('p', {}, 'Pornește cu datele publicate de NIST și dă aceleași rezultate ca pagina lor. Aici reproductibilitatea este variația de la o zi la alta, ca la NIST, nu diferența dintre operatori. Calculatorul nu dă procentul GR&R din ghidul AIAG.')),
+      form({ label: 'Câte un rând pe zi: seria; media zilei; abaterea standard a zilei', value: NIST_SAMPLE, rows: 12 }, [
+        { id: 'J', label: 'Repetări pe zi', value: '6' },
+      ], (text, v) => {
+        const rows = parseDays(text);
+        if (!rows.ok) return rows;
+        const r = nestedStudy(rows.value, v.J!);
+        if (!r.ok) return r;
+        const x = r.value;
+        return { ok: true, value: [['Repetabilitate, s1', fmt(x.s1), true], ['Între zile, s2', fmt(x.s2), true], ['Componenta zilelor', fmt(x.days)], ...x.runs.map((k): Row => [`s2, seria ${k.run}`, fmt(k.s2)])] };
+      }),
+      panel('Formula și sursa ei', ...['5.4-s1', '5.4-s2', '5.4-negativ'].map(claim)),
+    ],
+  },
+} satisfies Record<string, { title: string; validated: boolean; body: (claim: ShowClaim) => HTMLElement[] }>;
+export type CalculatorId = keyof typeof calculators;

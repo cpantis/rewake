@@ -1,0 +1,111 @@
+[
+  {
+    "id": "5.12-filtru",
+    "text": "Filtrul arată doar rândurile care respectă criteriul tău și le ascunde pe celelalte.",
+    "sourceId": "MS-XL",
+    "url": "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+    "section": "Filter data",
+    "quote": "Filtered data displays only the rows that meet criteria that you specify and hides rows that you do not want displayed.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.12-aditiv",
+    "text": "Filtrele se adună: fiecare filtru nou restrânge ce a rămas.",
+    "sourceId": "MS-XL",
+    "url": "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+    "section": "Filter data",
+    "quote": "Filters are additive, which means that each additional filter is based on the current filter and further reduces the subset of data.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.12-amestec",
+    "text": "Nu amesteca text și numere în aceeași coloană.",
+    "sourceId": "MS-XL",
+    "url": "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+    "section": "Filter data",
+    "quote": "do not mix data types, such as text and number, or number and date in the same column",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.12-pivot",
+    "text": "Un PivotTable calculează și rezumă datele, ca să vezi comparații și tendințe.",
+    "sourceId": "MS-XL",
+    "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+    "section": "Create a PivotTable",
+    "quote": "A PivotTable is a powerful tool to calculate, summarize, and analyze data that lets you see comparisons, patterns, and trends in your data.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.12-cap",
+    "text": "Datele stau pe coloane, cu un singur rând de antet.",
+    "sourceId": "MS-XL",
+    "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+    "section": "Create a PivotTable",
+    "quote": "Your data should be organized in columns with a single header row.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.12-count",
+    "text": "Implicit, valorile se adună (SUM). Dacă Excel le vede ca text, le numără (COUNT).",
+    "sourceId": "MS-XL",
+    "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+    "section": "Create a PivotTable",
+    "quote": "PivotTable fields placed in the Values area are displayed as a SUM. If Excel interprets your data as text, the data is displayed as a",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.12-media",
+    "text": "AVERAGE dă media: aduni valorile și împarți la numărul lor.",
+    "sourceId": "MS-XL",
+    "url": "https://support.microsoft.com/en-us/excel/functions/average-function",
+    "section": "AVERAGE",
+    "quote": "calculated by adding a group of numbers and then dividing by the count of those numbers",
+    "checkedAt": "2026-12-28",
+    "formula": "adding a group of numbers and then dividing by the count of those numbers"
+  },
+  {
+    "id": "5.12-gol",
+    "text": "Celulele goale și textul sunt ignorate, dar zerourile se numără.",
+    "sourceId": "MS-XL",
+    "url": "https://support.microsoft.com/en-us/excel/functions/average-function",
+    "section": "AVERAGE",
+    "quote": "those values are ignored; however, cells with the value zero are included",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.12-abatere",
+    "text": "Abaterea standard arată cât de împrăștiate sunt valorile față de medie.",
+    "sourceId": "MS-XL",
+    "url": "https://support.microsoft.com/en-us/excel/functions/stdev-s-function",
+    "section": "STDEV.S",
+    "quote": "The standard deviation is a measure of how widely values are dispersed from the average value (the mean).",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.12-stdevs",
+    "text": "STDEV.S estimează abaterea standard dintr-un eșantion, cu metoda „n-1”.",
+    "sourceId": "MS-XL",
+    "url": "https://support.microsoft.com/en-us/excel/functions/stdev-s-function",
+    "section": "STDEV.S",
+    "quote": "The standard deviation is calculated using the \"n-1\" method.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.12-histo",
+    "text": "Histograma este un grafic cu coloane care arată de câte ori apar valorile.",
+    "sourceId": "MS-XL",
+    "url": "https://support.microsoft.com/en-us/excel/create-a-histogram",
+    "section": "Create a histogram",
+    "quote": "A histogram is a column chart that shows frequency data.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.12-meniu",
+    "text": "O creezi din Insert, Insert Statistic Chart, Histogram.",
+    "sourceId": "MS-XL",
+    "url": "https://support.microsoft.com/en-us/excel/create-a-histogram",
+    "section": "Create a histogram",
+    "quote": "Select Insert > Insert Statistic Chart > Histogram.",
+    "checkedAt": "2026-12-28"
+  }
+]

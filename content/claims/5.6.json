@@ -1,0 +1,83 @@
+[
+  {
+    "id": "5.6-def",
+    "text": "Calibrarea stabilește relația dintre valorile date de etaloane și ce indică aparatul.",
+    "sourceId": "NIST-CAL",
+    "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2156.pdf",
+    "section": "pagina 16",
+    "quote": "a relation between the property values with their associated uncertainties delivered by measurement standards and corresponding instrumental indications with their associated measurement uncertainties",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.6-ajuta",
+    "text": "Calibrarea corectă ajută aparatele să fie exacte și reduce variația.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 75",
+    "quote": "Accurate calibration facilitates accuracy of measurement equipment and reduction in variation in the manufacturing process and measurement.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.6-bias",
+    "text": "Calibrarea față de un etalon poate estima bias-ul și adesea îl poate elimina.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc45.htm",
+    "section": "2.4.5",
+    "quote": "It can often be estimated and/or eliminated by calibration to a reference standard.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.6-mediu",
+    "text": "Totuși, nu garantează că aparatul se comportă corect în mediul lui de lucru.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc45.htm",
+    "section": "2.4.5",
+    "quote": "it may not assure that the gauge reacts properly in its working environment",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.6-interval",
+    "text": "NIST nu cere și nu recomandă, în general, un interval fix de recalibrare.",
+    "sourceId": "NIST-CAL",
+    "url": "https://www.nist.gov/calibrations/recommended-calibration-interval",
+    "section": "Recommended Calibration Interval",
+    "quote": "NIST does not require or recommend any set recalibration interval for measuring instruments, devices, or standards",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.6-cerinte",
+    "text": "Intervalul depinde, printre altele, de exactitatea cerută de client și de contract sau reglementări.",
+    "sourceId": "NIST-CAL",
+    "url": "https://www.nist.gov/calibrations/recommended-calibration-interval",
+    "section": "Recommended Calibration Interval",
+    "quote": "Accuracy requirements set by customers Requirements set by contract or regulation",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.6-stabil",
+    "text": "Contează și cât de stabil este aparatul și mediul în care stă.",
+    "sourceId": "NIST-CAL",
+    "url": "https://www.nist.gov/calibrations/recommended-calibration-interval",
+    "section": "Recommended Calibration Interval",
+    "quote": "Inherent stability of the specific instrument or device Environmental factors that may affect the stability",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.6-lant",
+    "text": "Trasabilitatea (traceability) leagă rezultatul de o referință, printr-un lanț documentat și neîntrerupt de calibrări.",
+    "sourceId": "NIST-CAL",
+    "url": "https://www.nist.gov/calibrations/traceability",
+    "section": "Policy on metrological traceability",
+    "quote": "whereby the result can be related to a reference through a documented unbroken chain of calibrations",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.6-nuajunge",
+    "text": "Trasabilitatea singură nu garantează că aparatul este potrivit pentru ce ai nevoie.",
+    "sourceId": "NIST-CAL",
+    "url": "https://www.nist.gov/calibrations/traceability",
+    "section": "Policy on metrological traceability",
+    "quote": "traceability alone does not signify or guarantee fitness for purpose",
+    "checkedAt": "2026-12-28"
+  }
+]

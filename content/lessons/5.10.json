@@ -1,0 +1,177 @@
+{
+  "id": "5.10",
+  "status": "draft",
+  "goal": "cum mergi de la simptom la cauza lui, fără să te oprești prea devreme.",
+  "cards": [
+    {
+      "id": "5.10-k-radacina",
+      "kind": "learn",
+      "title": "Simptomul nu este cauza",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.10-radacina"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.10-reactiv"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.10-proactiv"
+        },
+        {
+          "type": "analogy",
+          "text": "Repornești serverul și merge din nou. Bug-ul este tot acolo."
+        }
+      ]
+    },
+    {
+      "id": "5.10-k-why",
+      "kind": "learn",
+      "title": "5 Whys: încă un „de ce”",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.10-why"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/5.10-dece.svg",
+        "alt": "Un șir de căsuțe legate prin întrebarea „de ce?”, de la simptom la cauza rădăcină.",
+        "claimIds": [
+          "5.10-why"
+        ]
+      },
+      "more": [
+        {
+          "type": "example",
+          "text": "Caz fictiv. Placa pică la test. De ce? Tensiunea citită este prea mică. De ce? Contactul este slab. De ce? Vârful sondei este murdar. De ce? Nu a fost curățat. De ce? Curățarea nu apare în instrucțiunea de lucru."
+        }
+      ]
+    },
+    {
+      "id": "5.10-q-why",
+      "kind": "question",
+      "prompt": "În cazul fictiv, tehnicianul curăță sonda și se oprește. Ce a rămas nerezolvat?",
+      "options": [
+        "Nimic, placa trece acum",
+        "Cauza rădăcină: de ce nu era curățată",
+        "Limitele testului"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.10-why"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.10-radacina"
+        }
+      ]
+    },
+    {
+      "id": "5.10-k-os",
+      "kind": "learn",
+      "title": "Când sunt multe cauze posibile",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.10-os"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.10-grup"
+        }
+      ]
+    },
+    {
+      "id": "5.10-k-pareto",
+      "kind": "learn",
+      "title": "Cu ce începi",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.10-pareto"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Sortezi bug-urile după cât de des apar și începi cu primele."
+        }
+      ]
+    },
+    {
+      "id": "5.10-q-pareto",
+      "kind": "question",
+      "prompt": "Ai multe tipuri de defecte. Ce te ajută să le vezi în ordinea priorității?",
+      "options": [
+        "Analiza Pareto",
+        "Calibrarea",
+        "Un Golden Sample"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.10-pareto"
+        }
+      ]
+    },
+    {
+      "id": "5.10-k-optd",
+      "kind": "learn",
+      "title": "8D",
+      "teaser": [
+        {
+          "type": "gap",
+          "topic": "8D, pașii și ordinea lor"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce metodă folosiți pentru analiza cauzei și îmi puteți arăta un raport închis, ca exemplu?"
+        }
+      ]
+    },
+    {
+      "id": "5.10-e-caz",
+      "kind": "exercise",
+      "title": "Găsește cauza, nu vinovatul",
+      "prompt": "Caz fictiv: aceeași placă pică pe un stand și trece pe altul. Scrie un lanț de „de ce”, apoi verifică dacă ai luat în calcul și sistemul de măsurare.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "5.10-masurare"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.10-why"
+        }
+      ]
+    },
+    {
+      "id": "5.10-q-reactiv",
+      "kind": "question",
+      "prompt": "Ce este analiza cauzei rădăcină, după ghidul DoD?",
+      "options": [
+        "Un răspuns la probleme apărute",
+        "O formă de calibrare",
+        "Un test electric"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.10-reactiv"
+        }
+      ]
+    }
+  ]
+}

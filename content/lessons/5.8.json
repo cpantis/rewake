@@ -1,0 +1,210 @@
+{
+  "id": "5.8",
+  "status": "draft",
+  "goal": "cum caută o echipă problemele înainte să apară și de ce un singur număr nu ajunge.",
+  "cards": [
+    {
+      "id": "5.8-k-fmea",
+      "kind": "learn",
+      "title": "FMEA: cum s-ar putea strica?",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.8-fmea"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.8-devreme"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca un risk assessment înainte de lansare: întrebi ce poate merge prost, nu ce a mers."
+        }
+      ]
+    },
+    {
+      "id": "5.8-k-pfmea",
+      "kind": "learn",
+      "title": "PFMEA: aceeași întrebare, despre proces",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.8-pfmea"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.8-pas"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.8-sursemsa"
+        }
+      ]
+    },
+    {
+      "id": "5.8-q-pfmea",
+      "kind": "question",
+      "prompt": "Ce analizează un PFMEA?",
+      "options": [
+        "Procesul de fabricație",
+        "Doar schema electrică",
+        "Doar defectele raportate de clienți"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.8-pfmea"
+        }
+      ]
+    },
+    {
+      "id": "5.8-k-sod",
+      "kind": "learn",
+      "title": "S, O și D",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.8-s"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.8-o"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.8-d"
+        }
+      ]
+    },
+    {
+      "id": "5.8-k-rpn",
+      "kind": "learn",
+      "title": "RPN: produsul notelor",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.8-rpn"
+        }
+      ],
+      "more": [
+        {
+          "type": "example",
+          "text": "S este {S}, O este {O}, D este {D}. RPN este {=}.",
+          "claimId": "5.8-rpn",
+          "inputs": {
+            "S": 8,
+            "O": 3,
+            "D": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.8-k-prag",
+      "kind": "learn",
+      "title": "De ce RPN singur înșală",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.8-prag"
+        }
+      ],
+      "more": [
+        {
+          "type": "example",
+          "text": "Un efect foarte grav, dar rar: S {S}, O {O}, D {D}. RPN este {=}.",
+          "claimId": "5.8-rpn",
+          "inputs": {
+            "S": 10,
+            "O": 2,
+            "D": 5
+          }
+        },
+        {
+          "type": "example",
+          "text": "Un efect mărunt, dar des: S {S}, O {O}, D {D}. RPN este tot {=}.",
+          "claimId": "5.8-rpn",
+          "inputs": {
+            "S": 2,
+            "O": 10,
+            "D": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "5.8-q-prag",
+      "kind": "question",
+      "prompt": "Echipa vrea să trateze doar riscurile peste un anumit RPN. Ce spune avertismentul din SAE J1739?",
+      "options": [
+        "Este regula recomandată",
+        "RPN nu se folosește singur ca prag",
+        "RPN se calculează doar o dată"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.8-prag"
+        }
+      ]
+    },
+    {
+      "id": "5.8-k-scale",
+      "kind": "learn",
+      "title": "Cum dai notele",
+      "teaser": [
+        {
+          "type": "gap",
+          "topic": "scalele de notare din PFMEA"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce tabele de notare folosiți pentru S, O și D și ce rol are testul la nota de detecție?"
+        }
+      ]
+    },
+    {
+      "id": "5.8-e-conector",
+      "kind": "exercise",
+      "title": "Un pas, câteva riscuri",
+      "prompt": "Alege un pas fictiv: „operatorul conectează cablul la placă”. Scrie un mod de defectare, cauza și efectul lui, apoi ce l-ar putea prinde.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "5.8-pas"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.8-fmea"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.8-d"
+        }
+      ]
+    },
+    {
+      "id": "5.8-q-d",
+      "kind": "question",
+      "prompt": "La ce se referă Detection?",
+      "options": [
+        "La costul defectului",
+        "La cât de grav este efectul",
+        "La șansa ca defectul să fie prins"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.8-d"
+        }
+      ]
+    }
+  ]
+}

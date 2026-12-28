@@ -1,5 +1,5 @@
 import type { Block, Card, Claim, Question, Source } from '../content/schema.ts';
-import { exampleText } from '../formulas.ts';
+import { exampleText, plainFormula } from '../formulas.ts';
 import { h } from './dom.ts';
 
 export interface CardContext {
@@ -29,11 +29,12 @@ function disclosure(closed: string, open: string, className: string, body: HTMLE
 /** Leagă numărul de unitate cu spațiu nedespărțitor: „1500 V” rămâne pe un rând. */
 export const keepUnits = (text: string): string => text.replace(/(\d) (?=[a-zµ]{0,2}[VAWJCΩF]\b|[kM]?Ω|mm\b)/g, '$1\u00a0');
 
-function renderBlock(block: Block, ctx: CardContext): HTMLElement {
+export function renderBlock(block: Block, ctx: Pick<CardContext, 'claims' | 'sources'>): HTMLElement {
   switch (block.type) {
     case 'placeholder': return h('p', { class: 'placeholder' }, 'Conținut în lucru');
     case 'analogy': return h('p', { class: 'marked' }, h('strong', {}, 'Analogie. '), keepUnits(block.text));
     case 'example': return h('p', { class: 'marked' }, h('strong', {}, 'Exemplu cu valori alese. '), keepUnits(exampleText(block)));
+    case 'gap': return h('p', { class: 'placeholder' }, h('strong', {}, 'Fără sursă verificată: '), block.topic);
     case 'job': return h('p', { class: 'job' }, h('strong', {}, 'La job. '), block.text);
     case 'safety': return h('p', {}, keepUnits(block.text));
     case 'claim': {
@@ -46,7 +47,9 @@ function renderBlock(block: Block, ctx: CardContext): HTMLElement {
         h('p', { class: 'meta' }, `Verificat la ${claim.checkedAt.split('-').reverse().join('.')}`));
       return h('div', { class: 'claim' },
         h('p', {}, keepUnits(claim.text)),
-        claim.formula ? h('p', { class: 'formula' }, claim.formula) : null,
+        // O formulă spusă doar în cuvinte se vede în citat; aici ar repeta textul în engleză.
+        claim.formula && /[=×√]/.test(claim.formula) ? h('p', { class: 'formula' }, plainFormula(claim.formula)) : null,
+        claim.needsHumanCheck ? h('p', { class: 'meta' }, 'În sursă formula este o imagine. Așteaptă comparația ta.') : null,
         ...disclosure('Sursă', 'Ascunde sursa', 'source-button', proof));
     }
   }
@@ -88,6 +91,7 @@ export function renderCard(card: Card, ctx: CardContext): HTMLElement {
   if (card.kind === 'safety') el.append(...card.body.map((b) => renderBlock(b, ctx)));
   if (card.kind === 'exercise') {
     el.append(h('p', {}, card.prompt),
+      ...(card.link ? [h('a', { class: 'button', href: card.link.href, download: card.link.href.endsWith('.csv') }, card.link.label)] : []),
       ...disclosure('Arată rezolvarea', 'Ascunde rezolvarea', 'solve-button', h('div', { class: 'more' }, ...card.solution.map((b) => renderBlock(b, ctx)))));
   }
   if (card.kind === 'learn') {

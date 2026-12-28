@@ -1,3 +1,4 @@
+import { cg, cgk } from './calc.ts';
 import type { Block } from './content/schema.ts';
 
 export interface Formula {
@@ -10,9 +11,31 @@ export interface Formula {
 export const formulas: Record<string, Formula> = {
   // 1 volt = 1 joule pe 1 coulomb. W: energia în J, Q: sarcina în C.
   '1.2-volt': { params: ['W', 'Q'], compute: ({ W, Q }) => W! / Q! },
+  // K: procent din toleranță; T: toleranța; L: numărul de abateri standard; s: abaterea standard.
+  '5.3-cg': { params: ['K', 'T', 'L', 's'], compute: ({ K, T, L, s }) => cg(K!, T!, L!, s!) },
+  // m: media măsurătorilor; r: valoarea de referință.
+  '5.3-cgk': { params: ['K', 'T', 'm', 'r', 'L', 's'], compute: ({ K, T, m, r, L, s }) => cgk(K!, T!, m! - r!, L!, s!) },
+  // SS: suma pătratelor; nu: gradele de libertate.
+  '5.4-s1': { params: ['SS', 'nu'], compute: ({ SS, nu }) => Math.sqrt(SS! / nu!) },
+  // Vm: varianța sistemului de măsurare; Vt: varianța totală. Rezultat în procente.
+  '5.4-varianta': { params: ['Vm', 'Vt'], compute: ({ Vm, Vt }) => (100 * Vm!) / Vt! },
+  '5.8-rpn': { params: ['S', 'O', 'D'], compute: ({ S, O, D }) => S! * O! * D! },
+  // Hi: limita superioară (USL); Lo: limita inferioară (LSL); m: media; s: abaterea standard.
+  '5.11-cp': { params: ['Hi', 'Lo', 's'], compute: ({ Hi, Lo, s }) => (Hi! - Lo!) / (6 * s!) },
+  '5.11-cpk': { params: ['Hi', 'Lo', 'm', 's'], compute: ({ Hi, Lo, m, s }) => Math.min((Hi! - m!) / (3 * s!), (m! - Lo!) / (3 * s!)) },
+  '5.12-media': { params: ['S', 'n'], compute: ({ S, n }) => S! / n! },
+  // SS: suma pătratelor abaterilor față de medie.
+  '5.12-abatere': { params: ['SS', 'n'], compute: ({ SS, n }) => Math.sqrt(SS! / (n! - 1)) },
 };
 
 const format = (n: number): string => new Intl.NumberFormat('ro-RO', { maximumSignificantDigits: 4, useGrouping: false }).format(n);
+
+/** Formulele LaTeX din paginile NIST, ca text simplu. Afirmația păstrează forma din sursă. */
+export const plainFormula = (f: string): string => f.includes('\\') || f.includes('_{') ? f
+  .replace(/\s+/g, ' ')
+  .replace(/\\mbox\{([^{}]*)\}/g, '$1').replace(/\\bar\{x\}/g, 'x\u0304').replace(/\{\\large s\}_1/g, 's1')
+  .replace(/\\frac ?\{([^{}]*)\} ?\{([^{}]*)\}/g, '($1) / ($2)').replace(/\\nu\b/g, 'ν').replace(/\\sqrt\{([^{}]*)\}/g, '√($1)')
+  .replace(/_\{([^{}]*)\}/g, '$1').replace(/\\min \\left\[ ?/g, 'min[').replace(/ ?\\right\]/g, ']').replace(/ - /g, ' − ') : f;
 
 /** Înlocuiește {nume} cu valorile alese și {=} cu rezultatul calculat. */
 export function exampleText(block: Extract<Block, { type: 'example' }>, registry = formulas): string {

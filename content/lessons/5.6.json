@@ -1,0 +1,162 @@
+{
+  "id": "5.6",
+  "status": "draft",
+  "goal": "ce face calibrarea, ce nu poate garanta și de ce nu există un interval universal.",
+  "cards": [
+    {
+      "id": "5.6-k-def",
+      "kind": "learn",
+      "title": "Ce este calibrarea",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.6-def"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.6-ajuta"
+        },
+        {
+          "type": "analogy",
+          "text": "Compari ceasul tău cu ora exactă și notezi diferența."
+        }
+      ]
+    },
+    {
+      "id": "5.6-k-bias",
+      "kind": "learn",
+      "title": "Calibrarea și bias-ul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.6-bias"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.6-mediu"
+        }
+      ]
+    },
+    {
+      "id": "5.6-k-lant",
+      "kind": "learn",
+      "title": "Lanțul până la etalon",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.6-lant"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/5.6-lant.svg",
+        "alt": "Un lanț: etalon național, laborator de calibrare, multimetrul de pe stand, măsurătoarea ta.",
+        "claimIds": [
+          "5.6-lant"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.6-nuajunge"
+        }
+      ]
+    },
+    {
+      "id": "5.6-q-garantie",
+      "kind": "question",
+      "prompt": "Un aparat a fost calibrat corect. Ce nu îți garantează asta?",
+      "options": [
+        "Că a fost comparat cu un etalon",
+        "Că se comportă corect în mediul lui de lucru",
+        "Că există o relație cunoscută cu etalonul"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.6-mediu"
+        }
+      ]
+    },
+    {
+      "id": "5.6-k-interval",
+      "kind": "learn",
+      "title": "Cât de des?",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.6-interval"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.6-cerinte"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.6-stabil"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: cine stabilește intervalul de calibrare și ce fac dacă găsesc un aparat cu eticheta expirată?"
+        }
+      ]
+    },
+    {
+      "id": "5.6-q-interval",
+      "kind": "question",
+      "prompt": "Ce interval de recalibrare recomandă NIST pentru toate aparatele?",
+      "options": [
+        "Un an",
+        "O lună",
+        "Niciunul: depinde de mai mulți factori"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.6-interval"
+        }
+      ]
+    },
+    {
+      "id": "5.6-e-eticheta",
+      "kind": "exercise",
+      "title": "Răspunsuri diferite",
+      "prompt": "Un multimetru fictiv are eticheta de calibrare în termen, dar arată altceva decât un alt multimetru, folosit lângă un cuptor. Ce poate explica diferența și ce verifici?",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "5.6-mediu"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.2-biascauze"
+        }
+      ]
+    },
+    {
+      "id": "5.6-q-lant",
+      "kind": "question",
+      "prompt": "Ce înseamnă trasabilitate?",
+      "options": [
+        "Aparatul are un număr de serie",
+        "Rezultatul se leagă de o referință printr-un lanț de calibrări",
+        "Placa poate fi urmărită pe linie"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.6-lant"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "5.2-repet",
+    "text": "Repetabilitatea (repeatability) este variația în condiții neschimbate: același operator, același aparat.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 78",
+    "quote": "Repeatability is a measure of inspection variation under constant conditions (with the same operator, same gages, etc.).",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.2-reprod",
+    "text": "Reproductibilitatea (reproducibility) este variația când se schimbă condițiile, de exemplu operatorul sau aparatul.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 78",
+    "quote": "Reproducibility is a measure of inspection variation under differing conditions (e.g., differing inspection technicians, or different gages).",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.2-zile",
+    "text": "NIST numește reproductibilitate variația de la o zi la alta, iar stabilitate pe cea de la o serie la alta.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc44.htm",
+    "section": "2.4.4",
+    "quote": "Level 2 - reproducibility/day-to-day Level 3 - stability/run-to-run",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.2-bias",
+    "text": "Bias este diferența dintre media măsurătorilor și valoarea de referință.",
+    "sourceId": "MT-CG",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "section": "Type 1 gage study",
+    "quote": "the difference between the gage's average measurement and the official reference value",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.2-biascauze",
+    "text": "Temperatura, umiditatea, operatorul și uzura pot introduce bias.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc45.htm",
+    "section": "2.4.5",
+    "quote": "Temperature, humidity, operator, wear, and other factors can introduce bias into the measurements.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.2-sistematic",
+    "text": "Se mai numește eroare sistematică.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc45.htm",
+    "section": "2.4.5",
+    "quote": "The terms 'bias' and 'systematic error' have the same meaning in this handbook.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.2-drift",
+    "text": "Drift este o schimbare lentă a răspunsului aparatului.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc453.htm",
+    "section": "2.4.5.3",
+    "quote": "Drift can be defined (VIM) as a slow change in the response of a gauge.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.2-driftcum",
+    "text": "Ca să îl vezi, măsori zilnic aceleași etaloane de verificare și pui valorile pe o axă a timpului.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc453.htm",
+    "section": "2.4.5.3",
+    "quote": "These measurements are plotted on a time scale to determine the extent and nature of any drift.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.2-luni",
+    "text": "Pentru efectele de durată, NIST propune serii de măsurători la luni distanță.",
+    "sourceId": "NIST-MPC",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc43.htm",
+    "section": "2.4.3",
+    "quote": "Level-3 Measurements taken over runs separated by months",
+    "checkedAt": "2026-12-28"
+  }
+]

@@ -28,7 +28,7 @@ let unmount: (() => void) | undefined;
 function render(moveFocus: boolean): void {
   unmount?.();
   const [path = '', param = ''] = location.hash.replace(/^#\/?/, '').split('/');
-  const screen = (path === 'lectie' ? s.lesson(param) : Object.hasOwn(ROUTES, path) ? ROUTES[path]!() : null)
+  const screen = (path === 'lectie' ? s.lesson(param) : path === 'calculator' ? s.calculator(param) : Object.hasOwn(ROUTES, path) ? ROUTES[path]!() : null)
     ?? { title: 'Pagina nu există', body: [h('a', { class: 'button', href: '#/' }, 'Mergi la Acasă')] };
   const title = h('h1', { tabindex: '-1' }, screen.title);
   main.replaceChildren(title, ...screen.body);
@@ -37,7 +37,7 @@ function render(moveFocus: boolean): void {
   const inMenu = s.MORE.some((m) => m.path === path);
   nav.querySelectorAll<HTMLElement>('[data-path]').forEach((a) => {
     const p = a.dataset.path;
-    if (p === path || (path === 'lectie' && p === 'module')) a.setAttribute('aria-current', 'page');
+    if (p === path || (path === 'lectie' && p === 'module') || (path === 'calculator' && p === 'exercitii')) a.setAttribute('aria-current', 'page');
     else if (inMenu && p === 'meniu') a.setAttribute('aria-current', 'true');
     else a.removeAttribute('aria-current');
   });

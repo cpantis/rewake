@@ -1,0 +1,183 @@
+{
+  "id": "5.1",
+  "status": "draft",
+  "goal": "de ce un aparat nesigur strică orice decizie PASS sau FAIL.",
+  "cards": [
+    {
+      "id": "5.1-k-variatie",
+      "kind": "learn",
+      "title": "Și aparatul greșește",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.1-variatie"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Ca un test automat instabil (flaky test): același cod, rezultate diferite. Problema nu este mereu în produs."
+        }
+      ]
+    },
+    {
+      "id": "5.1-k-incredere",
+      "kind": "learn",
+      "title": "Când nu te poți baza pe el",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.1-cilindru"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.1-mica"
+        }
+      ]
+    },
+    {
+      "id": "5.1-k-reject",
+      "kind": "learn",
+      "title": "Bună, dar respinsă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.1-reject"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.1-rework"
+        },
+        {
+          "type": "analogy",
+          "text": "Un fals pozitiv: testul raportează un bug care nu există."
+        }
+      ]
+    },
+    {
+      "id": "5.1-k-accept",
+      "kind": "learn",
+      "title": "Defectă, dar acceptată",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.1-accept"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.1-client"
+        },
+        {
+          "type": "analogy",
+          "text": "Un bug pe care testele nu l-au prins și care ajunge la client."
+        }
+      ]
+    },
+    {
+      "id": "5.1-q-reject",
+      "kind": "question",
+      "prompt": "O placă fictivă este bună, dar testul spune FAIL. Cum se numește?",
+      "options": [
+        "False accept",
+        "False reject",
+        "Bias"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.1-reject"
+        }
+      ]
+    },
+    {
+      "id": "5.1-k-intai",
+      "kind": "learn",
+      "title": "Întâi aparatul, apoi restul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.1-inceput"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.1-cerut"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.1-apoi"
+        },
+        {
+          "type": "job",
+          "text": "MSA (measurement system analysis) înseamnă analiza sistemului de măsurare. Întreabă mentorul: ce studiu cereți înainte să folosiți un stand nou?"
+        }
+      ]
+    },
+    {
+      "id": "5.1-q-intai",
+      "kind": "question",
+      "prompt": "Cu ce începe analiza sistemului de măsurare?",
+      "options": [
+        "Cu limitele produsului",
+        "Cu diferențele dintre operatori",
+        "Cu aparatul, separat de celelalte surse de variație"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.1-inceput"
+        }
+      ]
+    },
+    {
+      "id": "5.1-e-retest",
+      "kind": "exercise",
+      "title": "FAIL, apoi PASS",
+      "prompt": "O placă fictivă pică la test. O retestezi fără să o atingi și trece. Scrie ce poate explica asta, în afară de o placă defectă, și ce risc apare. Apoi vezi rezolvarea.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "5.1-variatie"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.1-reject"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.1-rework"
+        }
+      ]
+    },
+    {
+      "id": "5.1-q-tol",
+      "kind": "question",
+      "prompt": "Cum trebuie să fie variația aparatului față de toleranța piesei?",
+      "options": [
+        "Mică",
+        "Egală",
+        "Nu contează, dacă aparatul este calibrat"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.1-mica"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.1-variatie"
+        }
+      ]
+    }
+  ]
+}

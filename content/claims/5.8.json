@@ -1,0 +1,93 @@
+[
+  {
+    "id": "5.8-fmea",
+    "text": "FMEA este o metodă sistematică prin care cauți cum se poate defecta ceva, din ce cauze și cu ce efecte.",
+    "sourceId": "NIST-FMEA",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ir/2014/nist.ir.8012.pdf",
+    "section": "pagina 17",
+    "quote": "(FMEA) is a formal and systematic approach to identify potential failure modes of a system along with their causes and immediate and final effects",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.8-devreme",
+    "text": "Merită făcută devreme, când produsul sau procesul este încă în dezvoltare.",
+    "sourceId": "NIST-FMEA",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ir/2014/nist.ir.8012.pdf",
+    "section": "pagina 17",
+    "quote": "It is advantageous to perform FMEA early in the development of a product or process",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.8-pfmea",
+    "text": "PFMEA face același lucru pentru procesul de fabricație.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 92",
+    "quote": "PFMEA is a technique to analyze manufacturing processes to identify potential failures, errors, and defects and their effect on cost and risk.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.8-pas",
+    "text": "Echipa ia fiecare pas al procesului și caută surse de erori.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 92",
+    "quote": "look at each process step to identify sources of errors",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.8-sursemsa",
+    "text": "Printre sursele posibile sunt și erorile sistemului de măsurare.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 93",
+    "quote": "Potential sources of process failures include: • Method and procedure errors. • Material, part, and component defects. • Measurement system errors.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.8-s",
+    "text": "Severity (S): cât de grav este efectul.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 92",
+    "quote": "Severity: Impact of the failure or error in the manufacturing process.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.8-o",
+    "text": "Occurrence (O): cât de probabil este să apară.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 92",
+    "quote": "Occurrence: Chance of a failure occurring.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.8-d",
+    "text": "Detection (D): cât de probabil este să fie prins.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 92",
+    "quote": "Detection: Chance of a failure being detected.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.8-rpn",
+    "text": "RPN (risk priority number) este produsul notelor S, O și D.",
+    "sourceId": "NIST-FMEA",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ir/2014/nist.ir.8012.pdf",
+    "section": "pagina 18",
+    "quote": "Even though the RPN is defined as the product S × O × D, SAE J1739 warns that this number",
+    "checkedAt": "2026-12-28",
+    "formula": "product S × O × D"
+  },
+  {
+    "id": "5.8-prag",
+    "text": "RPN merge de la 1 la 1000. Standardul SAE J1739 avertizează să nu fie folosit singur, ca prag de decizie.",
+    "sourceId": "NIST-FMEA",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ir/2014/nist.ir.8012.pdf",
+    "section": "pagina 18",
+    "quote": "SAE J1739 warns that this number, which ranges from 1 to 1000, should not be used as the sole metric for risk evaluation via thresholding.",
+    "checkedAt": "2026-12-28"
+  }
+]
