@@ -178,5 +178,11 @@
   ],
   "KEY-FPY": [
     "https://www.keysight.com/blogs/en/inds/2021/07/30/improving-first-pass-yield-fpy-with-pathwave-manufacturing-analytics-false-failure"
+  ],
+  "TI-BSCAN": [
+    "https://www.ti.com/lit/an/scta028/scta028.pdf"
+  ],
+  "TI-BGA": [
+    "https://www.ti.com/lit/ug/spru811a/spru811a.pdf"
   ]
 }

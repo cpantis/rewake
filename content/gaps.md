@@ -4,7 +4,9 @@ Fiecare rând care începe cu „- ” apare în aplicație, pe ecranul Surse.
 
 - definiția exactă a FPY
 - efectul retestării până la PASS și rata de retest
-- ICT, flying probe și FCT
+- flying probe
+- ce măsoară un FCT, pas cu pas
+- ICT și FCT comparate după cost, timp și acoperire, pe date actuale
 - osciloscopul
 - 8D, pașii și ordinea lor
 - scalele de notare din PFMEA

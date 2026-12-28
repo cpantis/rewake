@@ -1,0 +1,38 @@
+[
+  {
+    "id": "4.5-intrari",
+    "text": "În testul funcțional clasic folosești doar intrările și ieșirile plăcii.",
+    "sourceId": "TI-BSCAN",
+    "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+    "section": "pagina 5",
+    "quote": "Since only the primary input/output are used for the test, the difficulty of test generation and the requisite test length grow dramatically",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.5-greu",
+    "text": "De aceea, pe o placă mai complexă, testul devine mult mai greu de scris și mai lung.",
+    "sourceId": "TI-BSCAN",
+    "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+    "section": "pagina 5",
+    "quote": "the difficulty of test generation and the requisite test length grow dramatically as the board complexity increases",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.5-izolare",
+    "text": "Pe plăcile complexe, testul funcțional arată tot mai slab unde este defectul de asamblare.",
+    "sourceId": "TI-BSCAN",
+    "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+    "section": "pagina 5",
+    "quote": "The ability of functional (“edge-connector”) test to isolate PCB assembly defects to an adequate level is quickly thwarted by increased board functional density",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.5-tinta",
+    "text": "Testul de producție ar trebui să ducă până la pinul sau legătura cu defect.",
+    "sourceId": "TI-BSCAN",
+    "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+    "section": "pagina 6",
+    "quote": "the goal of manufacturing test, to isolate defects in assembly process to a pin or net",
+    "checkedAt": "2026-12-28"
+  }
+]

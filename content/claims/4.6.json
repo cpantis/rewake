@@ -1,0 +1,20 @@
+[
+  {
+    "id": "4.6-an",
+    "text": "Comparația din lecție vine dintr-un document din august 1996. Unele lucruri pot fi altfel azi.",
+    "sourceId": "TI-BSCAN",
+    "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+    "section": "pagina 1",
+    "quote": "A Look at Boundary Scan From a Designer’s Perspective SCTA028 August 1996",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.6-inceput",
+    "text": "La prototipuri, programul, echipamentul și fixture-urile de producție de multe ori nu sunt încă gata.",
+    "sourceId": "TI-BSCAN",
+    "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+    "section": "pagina 9",
+    "quote": "manufacturing test program, equipment, and fixtures are not (as is most often the case for prototypes, since they are difficult to provide",
+    "checkedAt": "2026-12-28"
+  }
+]

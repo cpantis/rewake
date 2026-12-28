@@ -429,7 +429,7 @@
       "FCT",
       "Boundary scan"
     ],
-    "status": "propusă",
+    "status": "acceptată",
     "reason": "Explică testul in-circuit și testul funcțional, cu limitele lor. Document vechi, din august 1996. Nu tratează flying probe."
   },
   {
@@ -443,7 +443,7 @@
       "Linia PCBA",
       "Defecte de lipire"
     ],
-    "status": "propusă",
+    "status": "acceptată",
     "reason": "Descrie pasta, plasarea, reflow, inspecția și defectele frecvente. Se concentrează pe capsule BGA."
   }
 ]

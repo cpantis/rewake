@@ -1,0 +1,74 @@
+[
+  {
+    "id": "4.3-baza",
+    "text": "In-circuit test (ICT) atinge fizic legăturile din interiorul plăcii (nets), de preferat pe toate.",
+    "sourceId": "TI-BSCAN",
+    "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+    "section": "pagina 6",
+    "quote": "in-circuit test is based on the physical probing of (preferably all) nets internal to a PCB",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.3-nume",
+    "text": "Se mai numește bed-of-nails, „pat de cuie”. A fost o încercare de a arăta mai bine unde este defectul pe plăcile complexe.",
+    "sourceId": "TI-BSCAN",
+    "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+    "section": "pagina 6",
+    "quote": "In-circuit (“bed-of-nails”) test, which was an earlier attempt to improve fault isolation in complex boards",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.3-mic",
+    "text": "Cu cât pinii sunt mai apropiați, cu atât acele de test sunt mai greu de făcut și mai scumpe.",
+    "sourceId": "TI-BSCAN",
+    "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+    "section": "pagina 6",
+    "quote": "smaller pin-to-pin spacing requires improvements in probe technology that are becoming increasingly more difficult and costly",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.3-acces",
+    "text": "La capsule BGA sau la trasee îngropate în placă, de multe ori nu poți ajunge deloc cu acul.",
+    "sourceId": "TI-BSCAN",
+    "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+    "section": "pagina 6",
+    "quote": "In many cases, such as multichip modules (MCMs), ball-grid arrays (BGAs) and buried signal traces, physical access to internal nodes is not possible at all.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.3-complex",
+    "text": "Circuitele integrate complexe îngreunează testul: ca să le aduci ieșirile într-o stare cunoscută, trimiți secvențe lungi.",
+    "sourceId": "TI-BSCAN",
+    "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+    "section": "pagina 6",
+    "quote": "to place IC outputs in known states for continuity test, the function of the device must be manipulated by often long and complex pattern",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.3-virtual",
+    "text": "Boundary scan înlocuiește cuiele cu celule de test puse chiar în circuitul integrat.",
+    "sourceId": "TI-BSCAN",
+    "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+    "section": "pagina 6",
+    "quote": "physical probes (“nails”), which are placed mid-net, are replaced by boundary-scan cells (BSCs)",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.3-fara",
+    "text": "Pe acele legături nu mai este nevoie de acces fizic.",
+    "sourceId": "TI-BSCAN",
+    "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+    "section": "pagina 6",
+    "quote": "physical access is no longer required at boundary-scan nets",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.3-efort",
+    "text": "ICT poate solicita mecanic placa. Texas Instruments îl dă ca exemplu de încărcare severă la asamblare.",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 38",
+    "quote": "Examples of severe mechanical loading that produce high strain and strain rates during PCB assembly are in-circuit test (ICT)",
+    "checkedAt": "2026-12-28"
+  }
+]

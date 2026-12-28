@@ -806,5 +806,23 @@
       "words": 1089,
       "fetchedAt": "2026-12-28"
     }
+  ],
+  "TI-BSCAN": [
+    {
+      "file": "01.txt",
+      "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+      "sha256": "2afa33613ba1cd93fe2fde5a98a06661de4677b7c7752895702ae62a9a0a1271",
+      "words": 5734,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "TI-BGA": [
+    {
+      "file": "01.txt",
+      "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+      "sha256": "ae32e6ad88177dbce5c290fda21a371e2243dd58bb125a48e003a04ce974ebc3",
+      "words": 22468,
+      "fetchedAt": "2026-12-28"
+    }
   ]
 }

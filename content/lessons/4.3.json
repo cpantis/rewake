@@ -1,0 +1,186 @@
+{
+  "id": "4.3",
+  "status": "draft",
+  "goal": "cum ajunge ICT în interiorul plăcii și unde nu poate ajunge.",
+  "cards": [
+    {
+      "id": "4.3-k-baza",
+      "kind": "learn",
+      "title": "Ace pe placă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.3-baza"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/4.3-cuie.svg",
+        "alt": "O placă văzută din lateral, coborâtă peste un rând de ace cu arc care ating punctele de test.",
+        "claimIds": [
+          "4.3-baza",
+          "4.3-nume"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.3-nume"
+        },
+        {
+          "type": "analogy",
+          "text": "Unit testing: verifici fiecare bucată din interior, nu doar rezultatul aplicației."
+        }
+      ]
+    },
+    {
+      "id": "4.3-k-mic",
+      "kind": "learn",
+      "title": "Când acele nu mai încap",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.3-mic"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.3-acces"
+        }
+      ]
+    },
+    {
+      "id": "4.3-q-baza",
+      "kind": "question",
+      "prompt": "Pe ce se bazează ICT?",
+      "options": [
+        "Pe fotografii ale plăcii",
+        "Pe atingerea fizică a legăturilor din placă",
+        "Pe temperatura plăcii"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.3-baza"
+        }
+      ]
+    },
+    {
+      "id": "4.3-k-complex",
+      "kind": "learn",
+      "title": "Când circuitul este prea complicat",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.3-complex"
+        }
+      ]
+    },
+    {
+      "id": "4.3-k-boundary",
+      "kind": "learn",
+      "title": "Cuie virtuale: boundary scan",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.3-virtual"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.3-fara"
+        },
+        {
+          "type": "analogy",
+          "text": "În loc să deschizi capota, citești starea printr-un API de diagnostic."
+        }
+      ]
+    },
+    {
+      "id": "4.3-k-efort",
+      "kind": "learn",
+      "title": "Acele apasă pe placă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.3-efort"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.9-sprijin"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: aveți ICT, ce acoperă și cum este sprijinită placa în fixture?"
+        }
+      ]
+    },
+    {
+      "id": "4.3-q-acces",
+      "kind": "question",
+      "prompt": "O legătură trece doar prin interiorul plăcii, sub o capsulă BGA. Ce problemă are ICT?",
+      "options": [
+        "Acul nu poate ajunge la ea",
+        "Tensiunea este prea mică",
+        "Niciuna"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.3-acces"
+        }
+      ]
+    },
+    {
+      "id": "4.3-e-harta",
+      "kind": "exercise",
+      "title": "Unde ajung acele?",
+      "prompt": "O placă fictivă are un conector, câteva puncte de test, o capsulă BGA și un traseu îngropat. Scrie unde ajunge ICT direct și unde ai avea nevoie de altă metodă.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "4.3-baza"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.3-acces"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.3-virtual"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.3-fara"
+        }
+      ]
+    },
+    {
+      "id": "4.3-q-virtual",
+      "kind": "question",
+      "prompt": "Ce înlocuiește boundary scan?",
+      "options": [
+        "Pasta de lipit",
+        "Specificația de test",
+        "Acele fizice, pe legăturile unde este disponibil"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.3-virtual"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.3-fara"
+        }
+      ]
+    }
+  ]
+}

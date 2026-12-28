@@ -1,0 +1,173 @@
+{
+  "id": "4.5",
+  "status": "draft",
+  "goal": "ce îți spune un FCT care pică și ce nu îți poate spune.",
+  "cards": [
+    {
+      "id": "4.5-k-intrari",
+      "kind": "learn",
+      "title": "Vorbești cu placa pe la margine",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.5-intrari"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/4.5-cutie.svg",
+        "alt": "Placa este o cutie închisă: intri prin intrări și citești ieșirile. Interiorul este marcat cu semnul întrebării.",
+        "claimIds": [
+          "4.5-intrari"
+        ]
+      },
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Black-box testing: dai o intrare și verifici ieșirea, fără să vezi codul."
+        }
+      ]
+    },
+    {
+      "id": "4.5-k-izolare",
+      "kind": "learn",
+      "title": "FAIL, dar unde?",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.5-izolare"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.5-tinta"
+        },
+        {
+          "type": "analogy",
+          "text": "Un test end-to-end roșu spune că fluxul este stricat, nu care linie de cod."
+        }
+      ]
+    },
+    {
+      "id": "4.5-q-izolare",
+      "kind": "question",
+      "prompt": "FCT-ul unei plăci fictive complexe pică. Ce poate fi greu de aflat doar din acest rezultat?",
+      "options": [
+        "Dacă testul a picat",
+        "Unde este defectul",
+        "Cum se numește testul"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.5-izolare"
+        }
+      ]
+    },
+    {
+      "id": "4.5-k-greu",
+      "kind": "learn",
+      "title": "Mai complex înseamnă mai lung",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.5-greu"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.12-strangulare"
+        }
+      ]
+    },
+    {
+      "id": "4.5-k-incredere",
+      "kind": "learn",
+      "title": "Ai încredere în test?",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.7-script"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.7-spec"
+        }
+      ]
+    },
+    {
+      "id": "4.5-q-intrari",
+      "kind": "question",
+      "prompt": "Prin ce comunică testul funcțional clasic cu placa?",
+      "options": [
+        "Prin raze X",
+        "Prin ace pe fiecare legătură",
+        "Prin intrările și ieșirile ei"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.5-intrari"
+        }
+      ]
+    },
+    {
+      "id": "4.5-k-lipsa",
+      "kind": "learn",
+      "title": "Ce verifică exact un FCT",
+      "teaser": [
+        {
+          "type": "gap",
+          "topic": "ce măsoară un FCT, pas cu pas"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce funcții verifică FCT-ul de aici și ce se face cu o placă după FAIL?"
+        }
+      ]
+    },
+    {
+      "id": "4.5-e-jurnal",
+      "kind": "exercise",
+      "title": "Ce spune acest FAIL?",
+      "prompt": "O placă fictivă primește alimentare, dar ieșirea lipsește. FCT-ul scrie doar FAIL la ieșire. Scrie ce știi, ce nu știi și ce ai verifica apoi.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "4.5-izolare"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.5-tinta"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.3-baza"
+        }
+      ]
+    },
+    {
+      "id": "4.5-q-greu",
+      "kind": "question",
+      "prompt": "Placa următoare este mai complexă, iar testul folosește tot doar intrările și ieșirile. La ce te aștepți?",
+      "options": [
+        "La un test mai lung și mai greu de scris",
+        "La un test mai scurt",
+        "La nicio schimbare"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.5-greu"
+        }
+      ]
+    }
+  ]
+}

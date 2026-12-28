@@ -1,0 +1,196 @@
+{
+  "id": "4.1",
+  "status": "draft",
+  "goal": "prin ce trece o placă înainte să ajungă la tine, la test.",
+  "cards": [
+    {
+      "id": "4.1-k-pasta",
+      "kind": "learn",
+      "title": "Totul începe cu pasta",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.1-pasta"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.1-stencil"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.1-lipici"
+        },
+        {
+          "type": "analogy",
+          "text": "Pasta pusă prin șablon seamănă cu vopseaua pulverizată prin litere decupate."
+        }
+      ]
+    },
+    {
+      "id": "4.1-k-plasare",
+      "kind": "learn",
+      "title": "Componentele își ocupă locul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.1-plasare"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.1-fiducial"
+        }
+      ]
+    },
+    {
+      "id": "4.1-k-reflow",
+      "kind": "learn",
+      "title": "Cuptorul face lipitura",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.1-reflow"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/4.1-linia.svg",
+        "alt": "Pașii în ordine: pastă, plasare, reflow, test. Din test, o placă poate merge la rework și înapoi.",
+        "claimIds": [
+          "4.1-pasta",
+          "4.1-reflow",
+          "4.1-flux"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.1-wave"
+        }
+      ]
+    },
+    {
+      "id": "4.1-q-pasta",
+      "kind": "question",
+      "prompt": "Ce se întâmplă întâi pe linie?",
+      "options": [
+        "Reflow",
+        "Printarea pastei de lipit",
+        "Testul"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.1-pasta"
+        }
+      ]
+    },
+    {
+      "id": "4.1-k-optional",
+      "kind": "learn",
+      "title": "Nu orice linie arată la fel",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.1-optional"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Un pipeline are pași obligatorii și pași pe care îi pornești doar pentru unele proiecte."
+        }
+      ]
+    },
+    {
+      "id": "4.1-k-indoire",
+      "kind": "learn",
+      "title": "Ai grijă cum ții placa",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.1-indoire"
+        }
+      ]
+    },
+    {
+      "id": "4.1-k-test",
+      "kind": "learn",
+      "title": "Unde intri tu",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.1-flux"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: pot urmări o placă de la pastă până la testul final și ce inspecții sunt pe linie?"
+        }
+      ]
+    },
+    {
+      "id": "4.1-q-lipici",
+      "kind": "question",
+      "prompt": "Ce ține componentele pe placă înainte de reflow?",
+      "options": [
+        "Șuruburi",
+        "Pasta de lipit",
+        "Nimic"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.1-lipici"
+        }
+      ]
+    },
+    {
+      "id": "4.1-e-ordine",
+      "kind": "exercise",
+      "title": "Pune pașii în ordine",
+      "prompt": "Pe o linie fictivă ai pașii: test, reflow, plasarea componentelor, printarea pastei. Scrie ordinea și spune ce s-ar întâmpla dacă pasta lipsește de pe un pad.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "4.1-pasta"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.1-stencil"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.1-plasare"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.1-reflow"
+        }
+      ]
+    },
+    {
+      "id": "4.1-q-wave",
+      "kind": "question",
+      "prompt": "Placa are și componente cu pini prin găuri. Ce pas urmează după reflow?",
+      "options": [
+        "Lipirea în val (wave soldering)",
+        "Încă o printare de pastă",
+        "Livrarea"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.1-wave"
+        }
+      ]
+    }
+  ]
+}

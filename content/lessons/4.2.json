@@ -1,0 +1,195 @@
+{
+  "id": "4.2",
+  "status": "draft",
+  "goal": "cum se numesc defectele frecvente și de ce unele scapă la inspecție.",
+  "cards": [
+    {
+      "id": "4.2-k-scop",
+      "kind": "learn",
+      "title": "Ce caută testul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.2-scop"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/4.2-defecte.svg",
+        "alt": "Lipituri văzute din lateral: una bună, o punte între vecine și una care nu atinge placa.",
+        "claimIds": [
+          "4.2-scop"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.2-short"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-open"
+        }
+      ]
+    },
+    {
+      "id": "4.2-k-lista",
+      "kind": "learn",
+      "title": "Defecte la capsulele BGA",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.2-bga"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.2-lista"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca un sandviș: vezi felia de sus, dar nu și ce este înăuntru."
+        }
+      ]
+    },
+    {
+      "id": "4.2-q-punte",
+      "kind": "question",
+      "prompt": "Cositorul leagă din greșeală lipituri vecine. Cum se numește defectul?",
+      "options": [
+        "Open",
+        "Bridging",
+        "Rework"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.2-lista"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.2-scop"
+        }
+      ]
+    },
+    {
+      "id": "4.2-k-reflow",
+      "kind": "learn",
+      "title": "Cuptorul poate lăsa urme",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.2-reflow"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.2-gol"
+        }
+      ]
+    },
+    {
+      "id": "4.2-k-aoi",
+      "kind": "learn",
+      "title": "Camera nu vede sub componentă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.2-aoi"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.2-raze"
+        }
+      ]
+    },
+    {
+      "id": "4.2-q-aoi",
+      "kind": "question",
+      "prompt": "De ce nu ajunge inspecția optică la o capsulă BGA?",
+      "options": [
+        "Lipiturile sunt sub componentă",
+        "Camera este prea lentă",
+        "Placa este verde"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.2-aoi"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.2-bga"
+        }
+      ]
+    },
+    {
+      "id": "4.2-k-limita",
+      "kind": "learn",
+      "title": "Nicio metodă nu vede tot",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.2-limita"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.2-open"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: care sunt cele mai frecvente defecte pe linie și care inspecție le prinde?"
+        }
+      ]
+    },
+    {
+      "id": "4.2-e-alege",
+      "kind": "exercise",
+      "title": "Ce ai suspecta?",
+      "prompt": "O placă fictivă trece de camera optică, dar un semnal lipsește la test. Componenta de lângă semnal este BGA. Scrie ce defect suspectezi și de ce nu l-a văzut camera.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "1.2-open"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.2-aoi"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.2-open"
+        }
+      ]
+    },
+    {
+      "id": "4.2-q-raze",
+      "kind": "question",
+      "prompt": "O placă a trecut de inspecția cu raze X. Ce știi sigur?",
+      "options": [
+        "Toate lipiturile sunt bune",
+        "Placa va trece și testul funcțional",
+        "Pot exista încă defecte nevăzute"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.2-limita"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.2-open"
+        }
+      ]
+    }
+  ]
+}

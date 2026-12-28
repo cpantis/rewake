@@ -1,0 +1,83 @@
+[
+  {
+    "id": "4.2-scop",
+    "text": "Testul de producție al plăcilor caută defecte de asamblare, de exemplu scurtcircuite (shorts) și lipituri întrerupte (opens).",
+    "sourceId": "TI-BSCAN",
+    "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+    "section": "pagina 5",
+    "quote": "Manufacturing test of PCBs is essentially an effort to find defects (such as net-to-net shorts and solder opens) in the assembly",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.2-lista",
+    "text": "La capsulele BGA, defecte frecvente sunt puntea de cositor (bridging), întreruperea (open), bilele lipsă și alinierea greșită (misalignment).",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 53",
+    "quote": "common defects are associated with BGA packages: - Bridging - Opens - Missing solder balls - Misalignment",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.2-bga",
+    "text": "La aceste capsule, lipiturile sunt ascunse sub componentă.",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 55",
+    "quote": "the connections on an array package are hidden beneath the package",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.2-reflow",
+    "text": "Când etapele reflow-ului nu se potrivesc, pot apărea goluri (voids), discontinuități și prea puțin cositor pe margini.",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 44",
+    "quote": "when all the steps do not carefully fit together, voids, gaps, uneven joint thickness, discontinuities, and insufficient fillet can occur",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.2-gol",
+    "text": "Un gol poate veni din gaz prins în lipitură.",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 44",
+    "quote": "trapped gases that can cause voids and embrittlement",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.2-aoi",
+    "text": "Inspecția optică automată (AOI) nu vede lipiturile de sub componentă după reflow.",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 55",
+    "quote": "traditional automatic optical inspection (AOI) systems cannot inspect the joints after reflow, because the cameras cannot detect them through the body of the package",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.2-raze",
+    "text": "Razele X arată bine punțile, alinierea greșită și golurile, pentru că schimbă forma lipiturii.",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 56",
+    "quote": "faults, such as bridges, misalignment and voids that visibly alter the overall shape of a solder ball",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.2-limita",
+    "text": "Nici razele X nu văd toate defectele posibile.",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 56",
+    "quote": "an X-ray cannot provide a complete assessment of solder joint quality and all of the potential defects of an array device",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.2-open",
+    "text": "Întreruperile și lipiturile reci se văd mai greu cu raze X.",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 56",
+    "quote": "equally serious defects, such as opens, cold solder joints, excess flux, and excessive contamination can be more difficult to discern",
+    "checkedAt": "2026-12-28"
+  }
+]

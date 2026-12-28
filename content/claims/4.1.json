@@ -1,0 +1,92 @@
+[
+  {
+    "id": "4.1-pasta",
+    "text": "Primul pas este printarea pastei de lipit (solder paste).",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 39",
+    "quote": "Solder paste printing, the first step in the surface mount assembly process, plays a critical role in reflow soldering and successful device mounting.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.1-stencil",
+    "text": "Pasta se aplică de obicei printr-un șablon (stencil), înainte să fie puse componentele.",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 39",
+    "quote": "In most cases, solder paste is applied by stenciling on the solder pads before component placement.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.1-lipici",
+    "text": "Până la încălzire, pasta ține componentele ca un adeziv.",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 39",
+    "quote": "The paste acts as an adhesive before reflow and may even help align skewed parts during soldering.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.1-plasare",
+    "text": "Mașini automate pun componentele pe placă (pick and place).",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 43",
+    "quote": "auto-placement machines are used to place surface-mount components on the PCB",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.1-fiducial",
+    "text": "Semnele optice numite fiducials ajută mașinile să alinieze placa.",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 36",
+    "quote": "Fiducials, the optical alignment targets that align the module to the automated equipment",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.1-reflow",
+    "text": "La reflow, placa este adusă la temperatura de lipire, apoi răcită.",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 41",
+    "quote": "the assembly is raised to the reflow temperature for soldering, and then cooled",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.1-wave",
+    "text": "Dacă placa are și componente cu pini prin găuri (through-hole), după reflow urmează lipirea în val (wave soldering).",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 41",
+    "quote": "reflow soldering for surface-mount components followed by wave soldering for through-hole mount components",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.1-optional",
+    "text": "Inspecția pastei, curățarea și inspecția cu raze X sunt opționale. Depind de materiale și de proces.",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 35",
+    "quote": "Solder paste inspection, cleaning, and X-ray inspection are optional and depend on the materials/process used.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.1-flux",
+    "text": "Fluxul complet cuprinde materialele primite, asamblarea, testul, reprelucrarea (rework) și livrarea.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 85",
+    "quote": "The process flow includes incoming material, assembly, test, rework, and shipping.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.1-indoire",
+    "text": "Îndoirea inutilă a plăcii poate strica lipiturile.",
+    "sourceId": "TI-BGA",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "section": "pagina 35",
+    "quote": "extraordinary care should be taken to avoid unnecessary bending, flexing, or bowing of the PCB which could result in damage to the solder joints",
+    "checkedAt": "2026-12-28"
+  }
+]

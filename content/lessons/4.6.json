@@ -1,0 +1,182 @@
+{
+  "id": "4.6",
+  "status": "draft",
+  "goal": "cum compari ICT și FCT după ce ating, ce arată și unde se opresc.",
+  "cards": [
+    {
+      "id": "4.6-k-acces",
+      "kind": "learn",
+      "title": "Pe unde intră fiecare",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.3-baza"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.5-intrari"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/4.6-tabel.svg",
+        "alt": "Tabel. Acces: ICT pe legăturile din interior, FCT prin intrări și ieșiri. Punct tare: ICT este gândit să arate mai bine locul. Limită: ICT are nevoie de acces fizic, FCT izolează greu defectul.",
+        "claimIds": [
+          "4.3-baza",
+          "4.5-intrari",
+          "4.3-acces",
+          "4.5-izolare"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.6-an"
+        }
+      ]
+    },
+    {
+      "id": "4.6-k-unde",
+      "kind": "learn",
+      "title": "Cine arată locul defectului",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.3-nume"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.5-izolare"
+        },
+        {
+          "type": "analogy",
+          "text": "Unit testele arată funcția stricată. Testul end-to-end arată că utilizatorul are o problemă."
+        }
+      ]
+    },
+    {
+      "id": "4.6-q-acces",
+      "kind": "question",
+      "prompt": "Care test atinge legăturile din interiorul plăcii?",
+      "options": [
+        "FCT",
+        "ICT",
+        "Niciunul"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.3-baza"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.5-intrari"
+        }
+      ]
+    },
+    {
+      "id": "4.6-k-limite",
+      "kind": "learn",
+      "title": "Unde se oprește fiecare",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.3-acces"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.5-greu"
+        }
+      ]
+    },
+    {
+      "id": "4.6-k-prototip",
+      "kind": "learn",
+      "title": "La început nu ai tot",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.6-inceput"
+        }
+      ]
+    },
+    {
+      "id": "4.6-q-limite",
+      "kind": "question",
+      "prompt": "Placa fictivă are multe capsule BGA și trasee îngropate. Care metodă pierde întâi accesul?",
+      "options": [
+        "ICT",
+        "FCT",
+        "Amândouă la fel"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.3-acces"
+        }
+      ]
+    },
+    {
+      "id": "4.6-k-lipsa",
+      "kind": "learn",
+      "title": "Ce nu putem compara încă",
+      "teaser": [
+        {
+          "type": "gap",
+          "topic": "ICT și FCT comparate după cost, timp și acoperire, pe date actuale"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: folosiți ICT, FCT sau amândouă și cum ați ales?"
+        }
+      ]
+    },
+    {
+      "id": "4.6-e-alege",
+      "kind": "exercise",
+      "title": "Alege testul",
+      "prompt": "Pe o placă fictivă suspectezi un scurtcircuit între legături vecine. Pe alta, totul este lipit corect, dar vrei să vezi dacă răspunde la comenzi. Scrie cu ce test ai începe pentru fiecare și de ce.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "4.2-scop"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.3-baza"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.5-intrari"
+        }
+      ]
+    },
+    {
+      "id": "4.6-q-fct",
+      "kind": "question",
+      "prompt": "FCT-ul arată greu locul defectului pe o placă complexă. Ce a încercat ICT?",
+      "options": [
+        "Să scadă prețul plăcii",
+        "Să înlocuiască specificația",
+        "Să arate mai bine unde este defectul"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.3-nume"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.5-izolare"
+        }
+      ]
+    }
+  ]
+}
