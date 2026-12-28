@@ -26,13 +26,16 @@ function disclosure(closed: string, open: string, className: string, body: HTMLE
   return [button, body];
 }
 
+/** Leagă numărul de unitate cu spațiu nedespărțitor: „1500 V” rămâne pe un rând. */
+export const keepUnits = (text: string): string => text.replace(/(\d) (?=[a-zµ]{0,2}[VAWJCΩF]\b|[kM]?Ω|mm\b)/g, '$1\u00a0');
+
 function renderBlock(block: Block, ctx: CardContext): HTMLElement {
   switch (block.type) {
     case 'placeholder': return h('p', { class: 'placeholder' }, 'Conținut în lucru');
-    case 'analogy': return h('p', { class: 'marked' }, h('strong', {}, 'Analogie. '), block.text);
-    case 'example': return h('p', { class: 'marked' }, h('strong', {}, 'Exemplu cu valori alese. '), exampleText(block));
+    case 'analogy': return h('p', { class: 'marked' }, h('strong', {}, 'Analogie. '), keepUnits(block.text));
+    case 'example': return h('p', { class: 'marked' }, h('strong', {}, 'Exemplu cu valori alese. '), keepUnits(exampleText(block)));
     case 'job': return h('p', { class: 'job' }, h('strong', {}, 'La job. '), block.text);
-    case 'safety': return h('p', {}, block.text);
+    case 'safety': return h('p', {}, keepUnits(block.text));
     case 'claim': {
       const claim = ctx.claims.get(block.claimId);
       const source = claim && ctx.sources.get(claim.sourceId);
@@ -42,7 +45,7 @@ function renderBlock(block: Block, ctx: CardContext): HTMLElement {
         h('p', {}, h('a', { href: claim.url, target: '_blank', rel: 'noopener noreferrer' }, source.title), `, ${claim.section}`),
         h('p', { class: 'meta' }, `Verificat la ${claim.checkedAt.split('-').reverse().join('.')}`));
       return h('div', { class: 'claim' },
-        h('p', {}, claim.text),
+        h('p', {}, keepUnits(claim.text)),
         claim.formula ? h('p', { class: 'formula' }, claim.formula) : null,
         ...disclosure('Sursă', 'Ascunde sursa', 'source-button', proof));
     }

@@ -1,0 +1,279 @@
+{
+  "id": "1.9",
+  "status": "draft",
+  "goal": "cum se încarcă corpul tău cu electricitate statică și de ce o placă atinsă greșit poate trece testul și ceda mai târziu.",
+  "cards": [
+    {
+      "id": "1.9-k-loc",
+      "kind": "safety",
+      "title": "La locul de muncă",
+      "body": [
+        {
+          "type": "safety",
+          "text": "La locul de muncă urmezi instruirea și procedurile angajatorului. Nu lucrezi pe un stand fără instruire și autorizare."
+        }
+      ]
+    },
+    {
+      "id": "1.9-k-esd",
+      "kind": "learn",
+      "title": "Ce este ESD",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.9-sarcina"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.9-esd"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.9-clanta"
+        }
+      ]
+    },
+    {
+      "id": "1.9-k-contact",
+      "kind": "learn",
+      "title": "Atinge, apoi separă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.9-contact"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/1.9-contact.svg",
+        "alt": "Două materiale neutre se ating. După separare, unul rămâne cu plus, iar celălalt cu minus.",
+        "claimIds": [
+          "1.9-contact",
+          "1.9-semne"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.9-semne"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.9-mers"
+        }
+      ]
+    },
+    {
+      "id": "1.9-k-umiditate",
+      "kind": "learn",
+      "title": "Aerul uscat ajută sarcina",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.9-mocheta"
+        }
+      ]
+    },
+    {
+      "id": "1.9-q-contact",
+      "kind": "question",
+      "prompt": "Cum apare cel mai des sarcina electrostatică?",
+      "options": [
+        "Când un aparat stă prea mult în priză",
+        "Când materialele se ating și apoi se separă",
+        "Doar când plouă"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.9-contact"
+        }
+      ]
+    },
+    {
+      "id": "1.9-k-nesimtit",
+      "kind": "learn",
+      "title": "Strici piesa fără să simți",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.9-nesimtit"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.9-100v"
+        }
+      ]
+    },
+    {
+      "id": "1.9-k-catastrofal",
+      "kind": "learn",
+      "title": "Defectul care se vede",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.9-catastrofal"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.9-detectat"
+        }
+      ]
+    },
+    {
+      "id": "1.9-k-latent",
+      "kind": "learn",
+      "title": "Defectul care se ascunde",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.9-latent"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.9-greu"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Ca un bug care trece de teste și apare la client."
+        },
+        {
+          "type": "claim",
+          "claimId": "1.9-luni"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.9-disputa"
+        },
+        {
+          "type": "job",
+          "text": "Sursele nu sunt de acord aici. Întreabă mentorul: ce facem cu o placă atinsă fără protecție, dacă trece testul?"
+        }
+      ]
+    },
+    {
+      "id": "1.9-q-latent",
+      "kind": "question",
+      "prompt": "O placă fictivă a fost atinsă fără protecție, apoi a trecut testul. Ce poți spune?",
+      "options": [
+        "Este sigur bună, testul a trecut",
+        "Este sigur defectă",
+        "Poate avea un defect pe care testul nu l-a prins"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.9-latent"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.9-greu"
+        }
+      ]
+    },
+    {
+      "id": "1.9-k-bratara",
+      "kind": "learn",
+      "title": "Brățara te leagă la pământ",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.9-bratara"
+        },
+        {
+          "type": "job",
+          "text": "Folosești doar brățara și punctul de legare indicate de angajator. Nu improvizezi unul."
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/1.9-bratara.svg",
+        "alt": "Brățara de la mână este legată printr-un fir și un rezistor la pământ.",
+        "claimIds": [
+          "1.9-bratara",
+          "1.9-rezistor"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.9-rezistor"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.9-incetineste"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: unde încep zonele protejate ESD și cum îmi verific brățara?"
+        }
+      ]
+    },
+    {
+      "id": "1.9-k-punga",
+      "kind": "learn",
+      "title": "Punga face parte din protecție",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.9-ambalaj"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.9-punga"
+        }
+      ]
+    },
+    {
+      "id": "1.9-e-banc",
+      "kind": "exercise",
+      "title": "Ce ai schimba aici?",
+      "prompt": "Pe un banc fictiv stă o placă scoasă din pungă, deși nu o folosește nimeni. Un coleg fără brățară vine pe mochetă, se rotește pe scaun și ia placa de pini. Notează tot ce poate duce la o descărcare, apoi vezi rezolvarea.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "1.9-ambalaj"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.9-bratara"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.9-mers"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.9-scaun"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.9-atinge"
+        }
+      ]
+    },
+    {
+      "id": "1.9-q-punga",
+      "kind": "question",
+      "prompt": "Punga ESD a unei plăci are o gaură mică. Ce faci?",
+      "options": [
+        "O folosesc, gaura este mică",
+        "O schimb, nu mai protejează",
+        "Pun placa pe masă, fără pungă"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.9-punga"
+        }
+      ]
+    }
+  ]
+}

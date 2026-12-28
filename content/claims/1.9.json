@@ -1,0 +1,200 @@
+[
+  {
+    "id": "1.9-clanta",
+    "text": "O știi: scânteia de la clanță, după mersul pe mochetă.",
+    "sourceId": "ESDA",
+    "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+    "section": "Part 1, History & Background",
+    "quote": "or electrostatic discharge (ESD) when touching a metal doorknob after walking across a carpeted floor",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-sarcina",
+    "text": "Sarcina electrostatică (electrostatic charge) este sarcină electrică în repaus.",
+    "sourceId": "ESDA",
+    "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+    "section": "Part 1, Static Electricity: Creating Charge",
+    "quote": "Electrostatic charge is defined as \"electric charge at rest\".",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-esd",
+    "text": "ESD (electrostatic discharge) este transferul ei rapid și spontan, produs de un câmp electrostatic puternic.",
+    "sourceId": "ESDA",
+    "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+    "section": "Part 1, Static Electricity: Creating Charge",
+    "quote": "the rapid, spontaneous transfer of electrostatic charge induced by a high electrostatic field",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-contact",
+    "text": "Cel mai des, sarcina apare când două materiale se ating și apoi se separă.",
+    "sourceId": "ESDA",
+    "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+    "section": "Part 1, Static Electricity: Creating Charge",
+    "quote": "Electrostatic charge is most commonly created by the contact and separation of two materials.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-semne",
+    "text": "Materialul care pierde electroni devine pozitiv, iar cel care îi primește devine negativ.",
+    "sourceId": "ESDA",
+    "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+    "section": "Part 1, Static Electricity: Creating Charge",
+    "quote": "The material that loses electrons becomes positively charged, while the material that gains electrons is negatively charged.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-mers",
+    "text": "Te încarci și când mergi: tălpile ating podeaua și se desprind de ea.",
+    "sourceId": "ESDA",
+    "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+    "section": "Part 1, Static Electricity: Creating Charge",
+    "quote": "a person walking across the floor generates static electricity as shoe soles contact and then separate from the floor surface",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-mocheta",
+    "text": "Exemplu tipic la mersul pe mochetă: 35000 V la umiditate de 10–25%, dar 1500 V la 65–90%.",
+    "sourceId": "ESDA",
+    "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+    "section": "Part 1, Static Electricity: Creating Charge",
+    "quote": "Walking across carpet Walking across vinyl tile 10-25% RH 35,000V 12,000V 65-90% RH 1,500V 250V",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-100v",
+    "text": "Multe componente electronice sunt sensibile la mai puțin de 100 V.",
+    "sourceId": "ESDA",
+    "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+    "section": "Part 1, How Much ESD Control Protection Is Needed?",
+    "quote": "Many electronic components are susceptible to ESD damage at relatively low voltage levels. Many are susceptible at less than 100 volts",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-atinge",
+    "text": "Când atingi pinii, corpul tău se poate descărca în componentă și o poate strica.",
+    "sourceId": "ESDA",
+    "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+    "section": "Part 1, Discharge to the Device",
+    "quote": "can allow the body to discharge and possibly cause ESD damage to the ESDS",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-catastrofal",
+    "text": "Catastrophic failure: circuitul este distrus permanent, iar componenta se oprește total sau parțial.",
+    "sourceId": "ESDA",
+    "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+    "section": "Part 1, Catastrophic Failure",
+    "quote": "The device's circuitry is permanently damaged, causing the device to stop functioning totally or at least partially.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-detectat",
+    "text": "De obicei, testul dinainte de livrare îl prinde.",
+    "sourceId": "ESDA",
+    "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+    "section": "Part 1, Catastrophic Failure",
+    "quote": "Such failures usually can be detected when the device is tested before shipment.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-latent",
+    "text": "Latent defect: componenta este slăbită, dar continuă să funcționeze.",
+    "sourceId": "ESDA",
+    "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+    "section": "Part 1, Latent Failure",
+    "quote": "A device that is exposed to an ESD event may be partially degraded, yet continue to perform its intended function.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-greu",
+    "text": "Un astfel de defect este greu de dovedit sau de detectat.",
+    "sourceId": "ESDA",
+    "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+    "section": "Part 1, Latent Failure",
+    "quote": "latent defects are challenging to prove or detect using current technology",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-disputa",
+    "text": "Asociația ESDA spune că ideea este controversată și nu o acceptă toți specialiștii.",
+    "sourceId": "ESDA",
+    "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+    "section": "Part 1, Latent Failure",
+    "quote": "The concept of latent failure is controversial and not fully accepted by all in the technical community",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-nesimtit",
+    "text": "O descărcare mică, pe care nici nu o simți, poate distruge semiconductoare.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Vol. III, cap. 9, ElectroStatic Discharge",
+    "quote": "even a small discharge that can go completely unnoticed can ruin semiconductors",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-luni",
+    "text": "Manualul LIEC spune că piesa poate merge ore, zile sau chiar luni, apoi cedează.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Vol. III, cap. 9, ElectroStatic Discharge",
+    "quote": "Latent damage may allow the problem component to work for hours, days or even months after the initial damage before catastrophic failure.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-bratara",
+    "text": "Corpul tău conduce curentul, așa că îl legi la pământ, de obicei cu o brățară (wrist strap).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Vol. III, cap. 9, ESD Damage Prevention",
+    "quote": "Your body being conductive it is relatively easy to ground it though, this is usually done with a wrist strap.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-rezistor",
+    "text": "Brățările din comerț au deja un rezistor în ele.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Vol. III, cap. 9, ESD Damage Prevention",
+    "quote": "Commercial versions already have the resistor built in",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-incetineste",
+    "text": "El încetinește descărcarea, iar componenta are șanse mai mari să scape.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Vol. III, cap. 9, ESD Damage Prevention",
+    "quote": "It has the benefit of slowing the discharge rate during an ESD event, which increases the likelihood of a component surviving undamaged.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-scaun",
+    "text": "Și mișcarea pe un scaun cu rotile generează sarcină.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Vol. III, cap. 9, ESD Damage Prevention",
+    "quote": "Rolling around in a chair is another static generator",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-ambalaj",
+    "text": "Scoți piesa din ambalajul protector abia când o montezi.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Vol. III, cap. 9, ESD Damage Prevention",
+    "quote": "simply not removing the part out of its protective packaging until it is time to insert it into the circuit",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-punga",
+    "text": "O pungă ESD găurită sau neîndoită la gură nu mai protejează.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Vol. III, cap. 9, Storage and Transportation of ESD sensitive component and boards",
+    "quote": "A bag with a hole, even small ones, or one that is not folded on top to seal the content from outside charges is ineffective.",
+    "checkedAt": "2026-12-28"
+  }
+]

@@ -42,7 +42,7 @@ async function open(options, url = main.url) {
   return { context, page, errors, done: async () => { assert.deepEqual(errors, []); await context.close(); } };
 }
 const go = async (page, hash) => { await page.evaluate((h) => { location.hash = h; }, hash); };
-const lessons = ['1.1', '1.2'].map((id) => JSON.parse(readFileSync(`content/lessons/${id}.json`, 'utf8')));
+const lessons = ['1.1', '1.2', '1.9'].map((id) => JSON.parse(readFileSync(`content/lessons/${id}.json`, 'utf8')));
 const allCards = lessons.flatMap((l) => l.cards);
 /** Prima întrebare din feed și textele ei, citite din conținut. */
 const Q = allCards.find((c) => c.kind === 'question');
@@ -199,9 +199,9 @@ const tests = {
       while (await page.getByRole('button', { name: 'Mai mult' }).count()) await page.getByRole('button', { name: 'Mai mult' }).first().click();
       await page.waitForFunction(() => [...document.images].every((i) => i.complete && i.naturalWidth > 0));
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
+      if (l.id === '1.2') await page.getByText('Tensiunea ei este 9 V').waitFor();
       await page.screenshot({ path: `${OUT}/360-lectie-${l.id}-deschisa.png`, fullPage: true });
     }
-    await page.getByText('Tensiunea ei este 9 V').waitFor();
     await done();
   },
 
