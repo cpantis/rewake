@@ -70,6 +70,16 @@ export const formulaCases: Record<string, FormulaCase[]> = {
     { inputs: { V: 10 }, expected: 7.07 },
     { inputs: { V: 0 }, expected: 0, limit: true },
   ],
+  '2.7-castig': [
+    { inputs: { R1: 1000, R2: 2000 }, expected: 3 }, // Manual: divizor de 2 kΩ și 1 kΩ
+    { inputs: { R1: 1000, R2: 1000 }, expected: 2 },
+    { inputs: { R1: 1000, R2: 0 }, expected: 1, limit: true }, // Manual: limita de jos
+  ],
+  '2.9-eficienta': [
+    { inputs: { Pin: 10, Po: 8 }, expected: 80 },
+    { inputs: { Pin: 5, Po: 0 }, expected: 0 },
+    { inputs: { Pin: 10, Po: 10 }, expected: 100, limit: true }, // Manual: maximul teoretic
+  ],
   '4.8-mult': [
     // Sursa: factorul 0,9 pune limita la 90% din toleranță.
     { inputs: { g: 0.9, L: 100 }, expected: 90 },

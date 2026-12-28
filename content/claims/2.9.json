@@ -1,0 +1,138 @@
+[
+  {
+    "id": "2.9-ce",
+    "text": "Sursa de alimentare (power supply) transformă energia electrică pentru o sarcină.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Practical analog semiconductor circuits",
+    "quote": "Power supply circuits are a class of circuits that are designed to convert electrical energy for some load.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.9-tipuri",
+    "text": "Tipuri principale: nestabilizată, liniară și în comutație (switching).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Practical analog semiconductor circuits",
+    "quote": "unregulated (also called brute force), linear regulated, and switching",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.9-redresare",
+    "text": "Redresarea (rectification) transformă curentul alternativ în curent continuu.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "rectification is the conversion of alternating current (AC) to direct current (DC)",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.9-ripple",
+    "text": "Ripple este o variație rapidă a tensiunii. Apare des la sursele nestabilizate.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Practical analog semiconductor circuits",
+    "quote": "These power supplies typically exhibit a lot of ripple voltage (i.e. rapidly-varying instability)",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.9-filtru",
+    "text": "Un filtru pus după redresor scoate o parte din ripple.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Practical analog semiconductor circuits",
+    "quote": "A low pass filter is normally added to the output of the rectifier circuit to remove some of the ripple.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.9-liniar",
+    "text": "Sursa liniară pierde surplusul de tensiune sub formă de căldură.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Practical analog semiconductor circuits",
+    "quote": "This excess voltage drop results in significant power dissipation in the form of heat.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.9-minim",
+    "text": "Dacă tensiunea de intrare scade prea mult, sursa liniară nu mai ține ieșirea constantă.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Practical analog semiconductor circuits",
+    "quote": "If the input voltage gets too low, the transistor circuit will lose regulation, meaning that it will fail to keep the voltage steady.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.9-switching",
+    "text": "Sursele switching sunt eficiente, ușoare și mici.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Practical analog semiconductor circuits",
+    "quote": "High efficiency, light weight, and small size are the reasons switching power supplies are almost universally used",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.9-zgomot",
+    "text": "În schimb, multe au ripple semnificativ la ieșire.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Practical analog semiconductor circuits",
+    "quote": "Most switchers also have significant ripple voltage on their outputs.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.9-eficienta",
+    "text": "Eficiența este puterea de la ieșire împărțită la puterea totală de la intrare.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Practical analog semiconductor circuits",
+    "quote": "Efficiency is defined as the output power divided by the total input power.",
+    "checkedAt": "2026-12-28",
+    "formula": "Efficiency is defined as the output power divided by the total input power"
+  },
+  {
+    "id": "2.9-load",
+    "text": "Load regulation arată cât de bine ține sursa ieșirea când se schimbă sarcina.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Practical analog semiconductor circuits",
+    "quote": "Load regulation is a measure of how well a power supply circuit can respond to changes in output loading.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.9-line",
+    "text": "Line regulation arată același lucru, dar la schimbarea tensiunii de intrare.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Practical analog semiconductor circuits",
+    "quote": "Line regulation is a measure of how well a power supply circuit can respond to changes in input source voltage.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.9-dc",
+    "text": "La ieșirea sursei, măsori tensiunea continuă cu multimetrul pe DC.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_5.html",
+    "section": "Discrete semiconductor circuits",
+    "quote": "switch your multimeter to the DC voltage function and measure the DC voltage output by the rectifier/filter circuit",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.9-ac",
+    "text": "Apoi măsori ripple-ul, cu voltmetrul digital pe AC.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_5.html",
+    "section": "Discrete semiconductor circuits",
+    "quote": "Measure the AC ripple voltage magnitude with a digital voltmeter set to AC volts (or AC millivolts).",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.9-greu",
+    "text": "Cu o sarcină mare, ripple-ul crește.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_5.html",
+    "section": "Discrete semiconductor circuits",
+    "quote": "With a heavy load, the filter capacitor becomes discharged between rectified voltage peaks, resulting in greater ripple than before",
+    "checkedAt": "2026-12-28"
+  }
+]

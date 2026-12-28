@@ -1,0 +1,219 @@
+{
+  "id": "2.9",
+  "status": "draft",
+  "goal": "ce face o sursă, ce este ripple și ce măsori la ieșirea ei.",
+  "cards": [
+    {
+      "id": "2.9-k-ce",
+      "kind": "learn",
+      "title": "Traduce energia pentru placă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.9-ce"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/2.9-lant.svg",
+        "alt": "Lanț de blocuri: intrare, circuit de conversie, sarcină.",
+        "claimIds": [
+          "2.9-ce"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.9-tipuri"
+        }
+      ]
+    },
+    {
+      "id": "2.9-k-redresare",
+      "kind": "learn",
+      "title": "Din alternativ în continuu",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.9-redresare"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.9-ripple"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.9-filtru"
+        }
+      ]
+    },
+    {
+      "id": "2.9-k-siguranta",
+      "kind": "learn",
+      "title": "Partea de rețea nu este pentru exersat",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.1-opreste"
+        },
+        {
+          "type": "safety",
+          "text": "La locul de muncă urmezi instruirea și procedurile angajatorului. Nu lucrezi pe un stand fără instruire și autorizare."
+        }
+      ]
+    },
+    {
+      "id": "2.9-q-ripple",
+      "kind": "question",
+      "prompt": "Tensiunea de la ieșire variază rapid în loc să stea constantă. Cum se numește?",
+      "options": [
+        "Gain",
+        "Ripple",
+        "Ground"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.9-ripple"
+        }
+      ]
+    },
+    {
+      "id": "2.9-k-liniar",
+      "kind": "learn",
+      "title": "Liniară: simplă și caldă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.9-liniar"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.9-minim"
+        }
+      ]
+    },
+    {
+      "id": "2.9-k-switching",
+      "kind": "learn",
+      "title": "Switching: mică și eficientă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.9-switching"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.9-zgomot"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.9-eficienta"
+        },
+        {
+          "type": "example",
+          "text": "Intră {Pin} W și ies {Po} W. Eficiența este {=}%.",
+          "claimId": "2.9-eficienta",
+          "inputs": {
+            "Pin": 10,
+            "Po": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "2.9-k-masori",
+      "kind": "learn",
+      "title": "Ce măsori la ieșire",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.9-dc"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.9-ac"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.9-greu"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.9-load"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.9-line"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce tensiuni de alimentare verifică standul și ce urmează dacă una este în afara limitelor?"
+        }
+      ]
+    },
+    {
+      "id": "2.9-q-liniar",
+      "kind": "question",
+      "prompt": "De ce se încălzește o sursă liniară?",
+      "options": [
+        "Transformă surplusul de tensiune în căldură",
+        "Are prea multe LED-uri",
+        "Produce curent alternativ"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.9-liniar"
+        }
+      ]
+    },
+    {
+      "id": "2.9-e-raport",
+      "kind": "exercise",
+      "title": "Citește măsurătorile",
+      "prompt": "Pe hârtie: o placă fictivă are la ieșirea sursei o tensiune continuă corectă fără sarcină. Cu sarcină, tensiunea scade și ripple-ul crește. Scrie ce caracteristică a sursei verifici și ce măsori din nou.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "2.9-load"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.9-greu"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.9-ac"
+        }
+      ]
+    },
+    {
+      "id": "2.9-q-ac",
+      "kind": "question",
+      "prompt": "Vrei să măsori ripple-ul cu multimetrul. Ce funcție alegi?",
+      "options": [
+        "Rezistență",
+        "Continuitate",
+        "Tensiune AC"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.9-ac"
+        }
+      ]
+    }
+  ]
+}

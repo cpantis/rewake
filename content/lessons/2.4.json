@@ -1,0 +1,205 @@
+{
+  "id": "2.4",
+  "status": "draft",
+  "goal": "ce păstrează o bobină și de ce poate produce tensiuni mari.",
+  "cards": [
+    {
+      "id": "2.4-k-ce",
+      "kind": "learn",
+      "title": "Fir înfășurat, energie magnetică",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.4-fir"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.4-ce"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.4-henry"
+        }
+      ]
+    },
+    {
+      "id": "2.4-k-simbol",
+      "kind": "learn",
+      "title": "Cum arată pe schemă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.4-simbol"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/2.4-simbol.svg",
+        "alt": "Sus, simbolul unei bobine, un șir de arcuri. Jos, aceeași bobină, cu linii paralele pentru miez.",
+        "claimIds": [
+          "2.4-simbol",
+          "2.4-miez"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.4-miez"
+        }
+      ]
+    },
+    {
+      "id": "2.4-k-opune",
+      "kind": "learn",
+      "title": "Curentul nu sare",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.4-opune"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Un cărucior greu: pornește greu și se oprește greu."
+        }
+      ]
+    },
+    {
+      "id": "2.4-q-opune",
+      "kind": "question",
+      "prompt": "Un condensator se opune schimbării de tensiune. La ce se opune bobina?",
+      "options": [
+        "La schimbarea culorii",
+        "La schimbarea curentului",
+        "La orice curent"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.4-opune"
+        }
+      ]
+    },
+    {
+      "id": "2.4-k-salt",
+      "kind": "learn",
+      "title": "Pericolul de la oprire",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.4-salt"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.4-neon"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.4-aprins"
+        }
+      ]
+    },
+    {
+      "id": "2.4-k-limite",
+      "kind": "learn",
+      "title": "Ce o limitează",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.4-curent"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.4-rezistenta"
+        }
+      ]
+    },
+    {
+      "id": "2.4-k-defect",
+      "kind": "learn",
+      "title": "Cum se strică",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.4-defect"
+        },
+        {
+          "type": "gap",
+          "topic": "cum verifici o bobină cu un aparat"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.4-miros"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce plăci au bobine sau relee și cum sunt protejate celelalte componente la oprire?"
+        }
+      ]
+    },
+    {
+      "id": "2.4-q-salt",
+      "kind": "question",
+      "prompt": "Curentul printr-o bobină este oprit brusc. Ce poate apărea?",
+      "options": [
+        "O tensiune foarte mare",
+        "Nimic, sursa este mică",
+        "Un câmp electric permanent"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.4-salt"
+        }
+      ]
+    },
+    {
+      "id": "2.4-e-neon",
+      "kind": "exercise",
+      "title": "Explică becul",
+      "prompt": "Pe hârtie: un circuit are o baterie de 6 V, o bobină și un bec cu neon. Becul se aprinde scurt când deschizi întrerupătorul, nu când îl închizi. Scrie de ce.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "2.4-neon"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.4-aprins"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.4-salt"
+        }
+      ]
+    },
+    {
+      "id": "2.4-q-simbol",
+      "kind": "question",
+      "prompt": "Pe schemă vezi un șir de arcuri. Ce componentă este?",
+      "options": [
+        "Un rezistor",
+        "O diodă",
+        "O bobină"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.4-simbol"
+        }
+      ]
+    }
+  ]
+}

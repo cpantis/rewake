@@ -26,6 +26,9 @@ export const formulas: Record<string, Formula> = {
   '1.8-invers': { params: ['T'], compute: ({ T }) => 1 / T! },
   // V: valoarea de vârf a unei unde sinusoidale.
   '1.8-sinusrms': { params: ['V'], compute: ({ V }) => 0.707 * V! },
+  '2.7-castig': { params: ['R1', 'R2'], compute: ({ R1, R2 }) => R2! / R1! + 1 },
+  // Po: puterea de la ieșire; Pin: puterea de la intrare. Rezultat în procente.
+  '2.9-eficienta': { params: ['Pin', 'Po'], compute: ({ Pin, Po }) => (100 * Po!) / Pin! },
   // g: factorul de guardband; L: toleranța față de nominal.
   '4.8-mult': { params: ['g', 'L'], compute: ({ g, L }) => g! * L! },
   // B: unități bune; N: unități intrate. Rezultat în procente.

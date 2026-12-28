@@ -1,0 +1,119 @@
+[
+  {
+    "id": "2.4-ce",
+    "text": "Bobina (inductor) păstrează energie într-un câmp magnetic. Inductanța arată cât poate păstra.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_15.html",
+    "section": "Inductors",
+    "quote": "The ability of an inductor to store energy in the form of a magnetic field (and consequently to oppose changes in current) is called inductance.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.4-henry",
+    "text": "Inductanța se notează cu L și se măsoară în henry (H).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_15.html",
+    "section": "Inductors",
+    "quote": "Inductance is symbolically denoted with a capital \"L,\" and is measured in the unit of the Henry",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.4-fir",
+    "text": "Bobina este un fir conductor înfășurat.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_15.html",
+    "section": "Inductors",
+    "quote": "shaping the length of conductive wire in the form of a coil",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.4-simbol",
+    "text": "Simbolul nou este un șir de arcuri (humps).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_15.html",
+    "section": "Inductors",
+    "quote": "A newer version of the inductor symbol dispenses with the coil shape in favor of several \"humps\" in a row",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.4-miez",
+    "text": "Liniile paralele de lângă simbol arată că bobina are miez (core).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_15.html",
+    "section": "Inductors",
+    "quote": "inductors with cores are sometimes distinguished by the addition of parallel lines to the axis of the coil",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.4-opune",
+    "text": "Bobina se opune schimbărilor de curent: produce o tensiune.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_15.html",
+    "section": "Inductors",
+    "quote": "Inductors react against changes in current by dropping voltage in the polarity necessary to oppose the change.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.4-salt",
+    "text": "Atenție: când curentul se schimbă foarte repede, bobina produce tensiuni foarte mari.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_15.html",
+    "section": "Inductors",
+    "quote": "If current through an inductor is forced to change very rapidly, very high voltages will be produced.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.4-neon",
+    "text": "În exemplul din manual, becul cu neon cere cam 70 V, iar bateria are doar 6 V.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_15.html",
+    "section": "Inductors",
+    "quote": "about 70 volts to ionize the neon gas inside a neon bulb like this, so the bulb cannot be lit on the 6 volts",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.4-aprins",
+    "text": "Totuși, când întrerupătorul se deschide, tensiunea bobinei aprinde becul pentru scurt timp.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_15.html",
+    "section": "Inductors",
+    "quote": "The voltage produced is usually more than enough to light the neon lamp, if only for a brief moment",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.4-curent",
+    "text": "Fiecare bobină are un curent maxim permis.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_15.html",
+    "section": "Inductors",
+    "quote": "you must pay attention to the maximum current allowed through an inductor",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.4-rezistenta",
+    "text": "Firul bobinei are și o rezistență, de obicei destul de mare.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_15.html",
+    "section": "Inductors",
+    "quote": "Inductor coil wire usually presents a substantial amount of series resistance",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.4-defect",
+    "text": "Defecte posibile: firul se întrerupe sau face contact cu miezul.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "Inductor and transformer windings open or shorted to conductive core.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.4-miros",
+    "text": "Dacă s-a supraîncălzit, defectul se simte ușor după miros.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "Failures related to overheating (insulation breakdown) are easily detected by smell.",
+    "checkedAt": "2026-12-28"
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "2.1-punct",
+    "text": "În schemele noi, firele legate între ele au un punct (dot) la întâlnire. Firele care doar se încrucișează nu au punct.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_9.html",
+    "section": "Circuit schematic symbols",
+    "quote": "Newer electrical schematics show connecting wires joining with a dot, while non-connecting wires cross with no dot.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.1-vechi",
+    "text": "Atenție: unii folosesc încă regula veche, în care firele legate se încrucișează fără punct.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_9.html",
+    "section": "Circuit schematic symbols",
+    "quote": "some people still use the older convention of connecting wires crossing with no dot, which may create confusion",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.1-litere",
+    "text": "Fiecare tip de componentă are o literă: R pentru rezistor, C pentru condensator, Q pentru tranzistor.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "section": "Bipolar junction transistors",
+    "quote": "is the standard letter designation for a transistor in a schematic diagram, just as “R” is for resistor and “C” is for capacitor",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.1-bobine",
+    "text": "Bobinele se notează cu L. Pe o placă din manual apar L1 și L2.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_15.html",
+    "section": "Inductors",
+    "quote": "The two inductors on this circuit board are labeled L1 and L2",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.1-ground",
+    "text": "Simbolul pentru ground (masă, pământ) are trei linii orizontale, tot mai scurte.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Safe practices",
+    "quote": "The ground symbol is that set of three horizontal bars of decreasing width",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.1-referinta",
+    "text": "În circuitele cu amplificatoare, tensiunile se dau față de un punct comun, numit ground, dacă nu scrie altfel.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_8.html",
+    "section": "Operational amplifiers",
+    "quote": "Unless otherwise specified, all voltages in amplifier circuits are referenced to a common ground point",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.1-sageata",
+    "text": "O săgeată oblică peste un simbol arată că valoarea componentei se poate schimba.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "any time you see a component symbol drawn with a diagonal arrow through it, that component has a variable rather than a fixed value",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.1-polarizat",
+    "text": "Componentele care depind de polaritate au, de obicei, o săgeată în simbol.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "section": "Basic concepts of electricity",
+    "quote": "polarized device symbols typically contain an arrow within them",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.1-sarcina",
+    "text": "Sarcina (load) este orice dispozitiv care face ceva util cu puterea electrică.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "Any device that performs some useful task with electric power is generally known as a load.",
+    "checkedAt": "2026-12-28"
+  }
+]

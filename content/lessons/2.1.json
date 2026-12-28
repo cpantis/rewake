@@ -1,0 +1,179 @@
+{
+  "id": "2.1",
+  "status": "draft",
+  "goal": "cum recunoști pe o schemă legăturile, componentele și punctul de referință.",
+  "cards": [
+    {
+      "id": "2.1-k-punct",
+      "kind": "learn",
+      "title": "Se ating sau doar trec?",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.1-punct"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/2.1-puncte.svg",
+        "alt": "În stânga, fire legate, cu punct. În dreapta, fire care se încrucișează fără legătură.",
+        "claimIds": [
+          "2.1-punct"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.1-vechi"
+        }
+      ]
+    },
+    {
+      "id": "2.1-k-litere",
+      "kind": "learn",
+      "title": "Litera spune ce este",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.1-litere"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.1-bobine"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca prefixele din codul bine scris: numele îți spune tipul înainte să citești restul."
+        }
+      ]
+    },
+    {
+      "id": "2.1-k-ground",
+      "kind": "learn",
+      "title": "De unde măsori",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.1-referinta"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.1-ground"
+        },
+        {
+          "type": "analogy",
+          "text": "Altitudinea unui munte se dă față de nivelul mării. Pe schemă, rolul mării îl are ground."
+        }
+      ]
+    },
+    {
+      "id": "2.1-q-punct",
+      "kind": "question",
+      "prompt": "Pe o schemă desenată după regula recentă, firele se încrucișează fără punct. Ce înseamnă?",
+      "options": [
+        "Sunt legate",
+        "Nu sunt legate",
+        "Schema este greșită"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.1-punct"
+        }
+      ]
+    },
+    {
+      "id": "2.1-k-sageata",
+      "kind": "learn",
+      "title": "Săgeata din simbol",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.1-sageata"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.1-polarizat"
+        }
+      ]
+    },
+    {
+      "id": "2.1-k-sarcina",
+      "kind": "learn",
+      "title": "Cine folosește energia",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.1-sarcina"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce convenție au schemele voastre pentru firele legate și unde găsesc lista de componente a plăcii?"
+        }
+      ]
+    },
+    {
+      "id": "2.1-q-litere",
+      "kind": "question",
+      "prompt": "Pe schemă, lângă simbol, este litera C. Ce componentă cauți pe placă?",
+      "options": [
+        "Un condensator",
+        "Un conector",
+        "Un cablu"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.1-litere"
+        }
+      ]
+    },
+    {
+      "id": "2.1-e-desen",
+      "kind": "exercise",
+      "title": "Desenează și citește",
+      "prompt": "Pe hârtie, desenează o baterie, un rezistor variabil și o sarcină, legate într-o buclă. Adaugă simbolul de masă. Marchează cu punct fiecare loc unde se întâlnesc mai multe fire.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "2.1-sageata"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.1-ground"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.1-punct"
+        }
+      ]
+    },
+    {
+      "id": "2.1-q-sageata",
+      "kind": "question",
+      "prompt": "Vezi o săgeată oblică peste simbolul unui rezistor. Ce știi?",
+      "options": [
+        "Este defect",
+        "Trece curent alternativ",
+        "Valoarea lui se poate schimba"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.1-sageata"
+        }
+      ]
+    }
+  ]
+}

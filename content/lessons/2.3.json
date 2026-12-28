@@ -1,0 +1,207 @@
+{
+  "id": "2.3",
+  "status": "draft",
+  "goal": "ce păstrează un condensator, cum îi citești marcajele și de ce rămâne încărcat.",
+  "cards": [
+    {
+      "id": "2.3-k-ce",
+      "kind": "learn",
+      "title": "Un mic rezervor",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.3-ce"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.3-farad"
+        },
+        {
+          "type": "analogy",
+          "text": "Un rezervor de apă la baza unui bloc: se umple când presiunea crește și dă apă când scade."
+        }
+      ]
+    },
+    {
+      "id": "2.3-k-simbol",
+      "kind": "learn",
+      "title": "Cum arată pe schemă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.3-simbol"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/2.3-simbol.svg",
+        "alt": "Simbolul condensatorului: linii paralele cu spațiu între ele. Varianta polarizată are un plus.",
+        "claimIds": [
+          "2.3-simbol",
+          "2.3-polaritate"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.3-polaritate"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.3-electrolitic"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.3-fara"
+        }
+      ]
+    },
+    {
+      "id": "2.3-k-leak",
+      "kind": "learn",
+      "title": "Oprit nu înseamnă descărcat",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.3-leak"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.3-ani"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-verifica"
+        }
+      ]
+    },
+    {
+      "id": "2.3-q-leak",
+      "kind": "question",
+      "prompt": "Ai oprit alimentarea unei plăci. Ce poți spune despre condensatoarele ei?",
+      "options": [
+        "Sunt goale imediat",
+        "Pot rămâne încărcate",
+        "Se transformă în baterii"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.3-leak"
+        }
+      ]
+    },
+    {
+      "id": "2.3-k-opune",
+      "kind": "learn",
+      "title": "Nu îi plac schimbările bruște",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.3-opune"
+        }
+      ]
+    },
+    {
+      "id": "2.3-k-limite",
+      "kind": "learn",
+      "title": "Limite de respectat",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.3-tensiune"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.3-strapuns"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.3-invers"
+        }
+      ]
+    },
+    {
+      "id": "2.3-k-defect",
+      "kind": "learn",
+      "title": "Suspectul obișnuit",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.3-defect"
+        },
+        {
+          "type": "gap",
+          "topic": "cum verifici un condensator cu un aparat"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: cum verificați un condensator la voi și cum vă asigurați înainte că este descărcat?"
+        }
+      ]
+    },
+    {
+      "id": "2.3-q-invers",
+      "kind": "question",
+      "prompt": "Un condensator electrolitic a fost montat invers. Ce risc apare?",
+      "options": [
+        "Se poate distruge",
+        "Doar își schimbă culoarea",
+        "Niciunul"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.3-invers"
+        }
+      ]
+    },
+    {
+      "id": "2.3-e-alegere",
+      "kind": "exercise",
+      "title": "Citește marcajele",
+      "prompt": "Pe hârtie: o placă fictivă are un condensator electrolitic și unul ceramic. Scrie la care contează sensul de montare și ce trebuie comparat cu tensiunea din circuit.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "2.3-polaritate"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.3-electrolitic"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.3-fara"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.3-tensiune"
+        }
+      ]
+    },
+    {
+      "id": "2.3-q-ce",
+      "kind": "question",
+      "prompt": "Ce arată capacitatea unui condensator?",
+      "options": [
+        "Cât curent consumă mereu",
+        "Ce culoare are",
+        "Cât poate păstra energie"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.3-ce"
+        }
+      ]
+    }
+  ]
+}

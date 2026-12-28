@@ -1,0 +1,203 @@
+{
+  "id": "2.6",
+  "status": "draft",
+  "goal": "cum pornește și oprește un tranzistor o sarcină și cum îl verifici.",
+  "cards": [
+    {
+      "id": "2.6-k-ce",
+      "kind": "learn",
+      "title": "Un curent mic comandă unul mare",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.6-ce"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.6-comutator"
+        },
+        {
+          "type": "analogy",
+          "text": "Un buton mic pornește o macara: degetul nu ridică greutatea."
+        }
+      ]
+    },
+    {
+      "id": "2.6-k-pini",
+      "kind": "learn",
+      "title": "Bază, colector, emitor",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.6-drumuri"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/2.6-npn.svg",
+        "alt": "Simbolul unui tranzistor NPN, cu baza în stânga, colectorul sus și emitorul jos, cu săgeată.",
+        "claimIds": [
+          "2.6-drumuri",
+          "2.6-sageata"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.6-sageata"
+        }
+      ]
+    },
+    {
+      "id": "2.6-k-stari",
+      "kind": "learn",
+      "title": "Oprit sau pornit",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.6-cutoff"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.6-sat"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.6-baza"
+        }
+      ]
+    },
+    {
+      "id": "2.6-q-baza",
+      "kind": "question",
+      "prompt": "Curentul din bază este zero. În ce stare este tranzistorul?",
+      "options": [
+        "Saturation",
+        "Cutoff",
+        "Depinde de culoare"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.6-baza"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.6-cutoff"
+        }
+      ]
+    },
+    {
+      "id": "2.6-k-avantaj",
+      "kind": "learn",
+      "title": "De ce nu direct cu întrerupătorul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.6-avantaj"
+        }
+      ]
+    },
+    {
+      "id": "2.6-k-test",
+      "kind": "learn",
+      "title": "Cum îl verifici",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.6-test"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.6-eb"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.6-pini"
+        }
+      ]
+    },
+    {
+      "id": "2.6-k-defect",
+      "kind": "learn",
+      "title": "Ce îl strică",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.6-defect"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce sarcini sunt comandate de tranzistoare pe plăcile testate și cum le pornește standul?"
+        }
+      ]
+    },
+    {
+      "id": "2.6-q-test",
+      "kind": "question",
+      "prompt": "Verifici un tranzistor cu funcția „diode check”. Cu ce seamănă?",
+      "options": [
+        "Cu o pereche de diode",
+        "Cu un condensator",
+        "Cu un fir"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.6-test"
+        }
+      ]
+    },
+    {
+      "id": "2.6-e-bec",
+      "kind": "exercise",
+      "title": "Urmărește comanda",
+      "prompt": "Pe hârtie: un tranzistor aprinde un bec mic, alimentat de la o baterie. Întrerupătorul din circuitul bazei este deschis. Scrie starea tranzistorului și a becului, apoi ce se schimbă când îl închizi.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "2.6-baza"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.6-cutoff"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.6-sat"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.6-ce"
+        }
+      ]
+    },
+    {
+      "id": "2.6-q-pini",
+      "kind": "question",
+      "prompt": "Ai un tranzistor necunoscut. Cum afli sigur ordinea pinilor?",
+      "options": [
+        "Este mereu aceeași",
+        "Pinul din mijloc este mereu baza",
+        "Cu aparatul sau din data sheet"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.6-pini"
+        }
+      ]
+    }
+  ]
+}

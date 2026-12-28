@@ -1,0 +1,231 @@
+{
+  "id": "2.5",
+  "status": "draft",
+  "goal": "în ce sens conduce o diodă, cum o verifici și de ce LED-ul are nevoie de rezistor.",
+  "cards": [
+    {
+      "id": "2.5-k-ce",
+      "kind": "learn",
+      "title": "Sens unic pentru curent",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.5-ce"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.5-direct"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.5-invers"
+        },
+        {
+          "type": "analogy",
+          "text": "O ușă care se deschide doar spre exterior."
+        }
+      ]
+    },
+    {
+      "id": "2.5-k-simbol",
+      "kind": "learn",
+      "title": "Vârf și bară",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.5-anod"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.5-catod"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/2.5-simbol.svg",
+        "alt": "Sus, dioda: vârful este anodul, bara este catodul. Jos, LED-ul, cu săgeți spre exterior.",
+        "claimIds": [
+          "2.5-anod",
+          "2.5-ledsimbol"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.5-ledsimbol"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.5-ledpicior"
+        }
+      ]
+    },
+    {
+      "id": "2.5-k-vf",
+      "kind": "learn",
+      "title": "Ce mărimi o descriu",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.5-vf"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.5-piv"
+        }
+      ]
+    },
+    {
+      "id": "2.5-q-invers",
+      "kind": "question",
+      "prompt": "Dioda este legată invers, sub limita ei de tensiune. Ce face?",
+      "options": [
+        "Conduce mai bine",
+        "Blochează curentul",
+        "Luminează"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.5-invers"
+        }
+      ]
+    },
+    {
+      "id": "2.5-k-test",
+      "kind": "learn",
+      "title": "Cum o verifici",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.5-test"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.5-functie"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.5-putin"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.5-sonda"
+        }
+      ]
+    },
+    {
+      "id": "2.5-k-led",
+      "kind": "learn",
+      "title": "LED-ul cere un rezistor",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.5-led"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.5-rezistor"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.5-ledvf"
+        },
+        {
+          "type": "example",
+          "text": "Rezistorul ia {E} V, iar curentul este {I} A. Rezistența este {=} Ω.",
+          "claimId": "1.3-rezistenta",
+          "inputs": {
+            "E": 3,
+            "I": 0.01
+          }
+        }
+      ]
+    },
+    {
+      "id": "2.5-q-test",
+      "kind": "question",
+      "prompt": "Ohmmetrul arată rezistență mică și într-un sens, și în celălalt. Ce crezi despre diodă?",
+      "options": [
+        "Nu mai blochează, deci pare defectă",
+        "Este perfectă",
+        "Este un LED"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.5-test"
+        }
+      ]
+    },
+    {
+      "id": "2.5-k-defect",
+      "kind": "learn",
+      "title": "Cum se strică",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.5-defect"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce defecte de diodă apar la testul plăcilor și cum arată ele în raport?"
+        }
+      ]
+    },
+    {
+      "id": "2.5-e-led",
+      "kind": "exercise",
+      "title": "Calculează rezistorul",
+      "prompt": "Pe hârtie: un LED are nevoie de 20 mA, iar pe rezistor rămân 4,4 V. Ce rezistor alegi?",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "2.5-exemplu"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.5-ohmi"
+        },
+        {
+          "type": "example",
+          "text": "Puterea pe rezistor, la {E} V și {I} A, este {=} W.",
+          "claimId": "1.4-formula",
+          "inputs": {
+            "E": 4.4,
+            "I": 0.02
+          }
+        }
+      ]
+    },
+    {
+      "id": "2.5-q-catod",
+      "kind": "question",
+      "prompt": "Ce marchează dunga de pe o diodă?",
+      "options": [
+        "Valoarea în ohmi",
+        "Anodul",
+        "Catodul"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.5-catod"
+        }
+      ]
+    }
+  ]
+}

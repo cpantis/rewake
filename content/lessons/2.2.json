@@ -1,0 +1,204 @@
+{
+  "id": "2.2",
+  "status": "draft",
+  "goal": "ce face un rezistor, cum îi afli valoarea și cum îl măsori.",
+  "cards": [
+    {
+      "id": "2.2-k-ce",
+      "kind": "learn",
+      "title": "O frână cu valoare cunoscută",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.2-ce"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/2.2-simbol.svg",
+        "alt": "Simboluri pentru rezistor: linia în zigzag, dreptunghiul și varianta reglabilă, cu săgeată oblică.",
+        "claimIds": [
+          "2.2-ce"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.5-zigzag"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.5-dreptunghi"
+        }
+      ]
+    },
+    {
+      "id": "2.2-k-marimi",
+      "kind": "learn",
+      "title": "Ce îl descrie",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.2-ohmi"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.4-nominal"
+        }
+      ]
+    },
+    {
+      "id": "2.2-k-culori",
+      "kind": "learn",
+      "title": "Benzile colorate",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.2-culori"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.2-exemplu"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.2-trei"
+        },
+        {
+          "type": "gap",
+          "topic": "tabelul complet al codului culorilor pentru rezistoare"
+        }
+      ]
+    },
+    {
+      "id": "2.2-q-culori",
+      "kind": "question",
+      "prompt": "Rezistorul are benzile galben, violet, portocaliu și auriu. Ce valoare are?",
+      "options": [
+        "4,7 Ω",
+        "47 kΩ",
+        "470 kΩ"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.2-exemplu"
+        }
+      ]
+    },
+    {
+      "id": "2.2-k-oprit",
+      "kind": "learn",
+      "title": "Întâi oprești alimentarea",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.2-oprit"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.2-ranire"
+        }
+      ]
+    },
+    {
+      "id": "2.2-k-masori",
+      "kind": "learn",
+      "title": "Măsoară doar rezistorul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.2-degete"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.2-placa"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce rezistoare se pot măsura direct pe placă la voi și ce valori dau când sunt legate în circuit?"
+        }
+      ]
+    },
+    {
+      "id": "2.2-k-defect",
+      "kind": "learn",
+      "title": "Cum se strică",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.2-defect"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Ca o siguranță arsă: drumul se întrerupe."
+        }
+      ]
+    },
+    {
+      "id": "2.2-q-placa",
+      "kind": "question",
+      "prompt": "Un rezistor măsurat pe placă pare mai mic decât scrie pe el. Ce verifici întâi?",
+      "options": [
+        "Componentele legate în paralel cu el",
+        "Culoarea plăcii",
+        "Lungimea sondelor"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.2-placa"
+        }
+      ]
+    },
+    {
+      "id": "2.2-e-plan",
+      "kind": "exercise",
+      "title": "Pregătește măsurarea",
+      "prompt": "Pe hârtie: vrei să afli dacă un rezistor cu benzile galben, violet, portocaliu, auriu este bun. Scrie ce faci înainte să atingi sondele și ce valoare aștepți.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "2.2-oprit"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.2-placa"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.2-degete"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.2-exemplu"
+        }
+      ]
+    },
+    {
+      "id": "2.2-q-defect",
+      "kind": "question",
+      "prompt": "Ce defect este cel mai probabil la un rezistor ars?",
+      "options": [
+        "Scurtcircuit",
+        "Polaritate inversată",
+        "Circuit întrerupt"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.2-defect"
+        }
+      ]
+    }
+  ]
+}

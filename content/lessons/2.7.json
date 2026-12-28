@@ -1,0 +1,219 @@
+{
+  "id": "2.7",
+  "status": "draft",
+  "goal": "ce face un op-amp când compară sau amplifică tensiuni și cum îl verifici.",
+  "cards": [
+    {
+      "id": "2.7-k-ce",
+      "kind": "learn",
+      "title": "Vede doar diferența",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.7-ce"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Un arbitru care nu notează scorul, ci doar cine conduce."
+        }
+      ]
+    },
+    {
+      "id": "2.7-k-simbol",
+      "kind": "learn",
+      "title": "Triunghiul din schemă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.7-simbol"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/2.7-simbol.svg",
+        "alt": "Triunghi cu intrările minus și plus în stânga și ieșirea la vârful din dreapta.",
+        "claimIds": [
+          "2.7-simbol",
+          "2.7-intrari"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.7-intrari"
+        }
+      ]
+    },
+    {
+      "id": "2.7-k-comparator",
+      "kind": "learn",
+      "title": "Compară tensiuni",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.7-comparator"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.7-alarma"
+        }
+      ]
+    },
+    {
+      "id": "2.7-q-comparator",
+      "kind": "question",
+      "prompt": "La un comparator, intrarea (+) este mai pozitivă decât (-). Unde merge ieșirea?",
+      "options": [
+        "La mijloc",
+        "La maximum pozitiv",
+        "La minimum"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.7-comparator"
+        }
+      ]
+    },
+    {
+      "id": "2.7-k-feedback",
+      "kind": "learn",
+      "title": "Ieșirea se corectează singură",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.7-feedback"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.7-urmaritor"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca reglajul automat al vitezei la mașină: vede eroarea și corectează."
+        }
+      ]
+    },
+    {
+      "id": "2.7-k-castig",
+      "kind": "learn",
+      "title": "Tu alegi câștigul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.7-multiplu"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.7-castig"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.7-neinversor"
+        },
+        {
+          "type": "example",
+          "text": "Cu R1 de {R1} Ω și R2 de {R2} Ω, câștigul este {=}.",
+          "claimId": "2.7-castig",
+          "inputs": {
+            "R1": 1000,
+            "R2": 4000
+          }
+        },
+        {
+          "type": "claim",
+          "claimId": "2.7-limita"
+        }
+      ]
+    },
+    {
+      "id": "2.7-k-test",
+      "kind": "learn",
+      "title": "Cum îl verifici",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.7-test"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.7-pica"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce semnale amplificate măsoară standul și în ce puncte de test?"
+        }
+      ]
+    },
+    {
+      "id": "2.7-q-urmaritor",
+      "kind": "question",
+      "prompt": "Un voltage follower primește o tensiune la intrarea (+). Ce apare la ieșire?",
+      "options": [
+        "Aceeași tensiune",
+        "Zero",
+        "Tensiunea inversată"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.7-urmaritor"
+        }
+      ]
+    },
+    {
+      "id": "2.7-e-castig",
+      "kind": "exercise",
+      "title": "Alege rezistoarele",
+      "prompt": "Pe hârtie: vrei ca ieșirea să fie de câteva ori mai mare decât intrarea. Scrie ce rezistor mărești și verifică dacă ieșirea ar depăși alimentarea.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "2.7-castig"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.7-limita"
+        },
+        {
+          "type": "example",
+          "text": "Cu R1 de {R1} Ω și R2 de {R2} Ω, câștigul este {=}.",
+          "claimId": "2.7-castig",
+          "inputs": {
+            "R1": 1000,
+            "R2": 2000
+          }
+        }
+      ]
+    },
+    {
+      "id": "2.7-q-test",
+      "kind": "question",
+      "prompt": "Suspectezi un op-amp. Care este verificarea simplă din manual?",
+      "options": [
+        "Îi măsori greutatea",
+        "Îl legi invers",
+        "Îl legi ca voltage follower"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.7-test"
+        }
+      ]
+    }
+  ]
+}

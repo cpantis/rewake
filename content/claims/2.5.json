@@ -1,0 +1,173 @@
+[
+  {
+    "id": "2.5-ce",
+    "text": "Dioda (diode) lasă curentul să treacă într-un singur sens.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "A diode is an electrical component acting as a one-way valve for current.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-direct",
+    "text": "Forward-biased: tensiunea este pusă în sensul în care dioda conduce.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "When voltage is applied across a diode in such a way that the diode allows current, the diode is said to be forward-biased.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-invers",
+    "text": "Reverse-biased: tensiunea este pusă invers, iar dioda blochează curentul.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "When voltage is applied across a diode in such a way that the diode prohibits current, the diode is said to be reverse-biased.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-anod",
+    "text": "Vârful simbolului este anodul (anode), iar bara este catodul (cathode).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "the anode (pointing end) corresponds to the P-type semiconductor at (a). The cathode bar, non-pointing end",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-catod",
+    "text": "Dunga de pe componentă marchează catodul.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "Also note that the cathode stripe on the physical part (c) corresponds to the cathode on the symbol.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-vf",
+    "text": "La diodele cu siliciu (silicon), tensiunea directă (forward voltage) este de aproximativ 0,7 V.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "Silicon diodes have a forward voltage of approximately 0.7 volts.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-piv",
+    "text": "PIV este tensiunea inversă maximă pe care o suportă dioda.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "The maximum reverse-bias voltage that a diode can withstand without “breaking down” is called the Peak Inverse Voltage, or PIV rating.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-test",
+    "text": "Cu ohmmetrul: rezistență mică într-un sens, foarte mare în celălalt.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "There should be low resistance measured one way and very high resistance measured the other way.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-functie",
+    "text": "Funcția „diode check” a unor multimetre afișează tensiunea directă, în volți.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "function which displays the actual forward voltage drop of the diode in volts, rather than a “resistance” figure in ohms",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-putin",
+    "text": "Valoarea afișată este, de obicei, puțin mai mică decât cea nominală.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "Such meters typically indicate a slightly lower forward voltage than what is “nominal” for a diode",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-sonda",
+    "text": "Verifică întâi care sondă este pozitivă. Culorile te pot înșela la unele aparate.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "The actual polarity may not follow the colors of the leads as you might expect",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-led",
+    "text": "LED-ul este o diodă făcută să lumineze.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "A diode intentionally designed to glow like a lamp is called a light-emitting diode, or LED.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-ledsimbol",
+    "text": "Simbolul LED-ului are săgeți mici, îndreptate spre exterior.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "with two small arrows pointing away (indicating emitted light)",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-ledpicior",
+    "text": "La LED, piciorul scurt și partea plată sunt la catod.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "Flat side and short lead of device correspond to cathode",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-ledvf",
+    "text": "Tensiunea directă a unui LED depinde de culoare: de la aproximativ 1,6 V la peste 3 V.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "anywhere from about 1.6 volts to over 3 volts, depending on the color",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-rezistor",
+    "text": "Dacă sursa are o tensiune mai mare decât LED-ul, pui un rezistor în serie. Altfel LED-ul se poate strica.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "a series-connected “dropping” resistor must be included to prevent full source voltage from damaging the LED",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-exemplu",
+    "text": "În exemplul din manual, rezistorul ia 4,4 V la un curent de 20 mA.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "taking its voltage drop (4.4 volts) and dividing by circuit current (20 mA), in accordance with Ohm's Law (R=E/I)",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-ohmi",
+    "text": "Rezultatul este 220 Ω.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "This gives us a figure of 220 Ω.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.5-defect",
+    "text": "Diodele de redresare se strică, de obicei, prin întrerupere.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "Diodes open (rectifying diodes) or shorted (Zener diodes).",
+    "checkedAt": "2026-12-28"
+  }
+]

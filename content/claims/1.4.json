@@ -56,7 +56,7 @@
   },
   {
     "id": "1.4-nominal",
-    "text": "De aceea fiecare rezistor are o putere nominală (power rating): câtă căldură poate elimina fără să se strice.",
+    "text": "Fiecare rezistor are o putere nominală (power rating): câtă căldură poate elimina fără să se strice.",
     "sourceId": "LIEC",
     "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
     "section": "Ohm's Law",

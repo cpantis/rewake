@@ -1,0 +1,203 @@
+{
+  "id": "2.8",
+  "status": "draft",
+  "goal": "ce fac porțile logice de bază și când o tensiune este citită greșit.",
+  "cards": [
+    {
+      "id": "2.8-k-nivel",
+      "kind": "learn",
+      "title": "Biții sunt tensiuni",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.8-nivel"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Știi deja true și false din cod. Aici fiecare are o tensiune măsurabilă."
+        }
+      ]
+    },
+    {
+      "id": "2.8-k-porti",
+      "kind": "learn",
+      "title": "AND, OR, NOT",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.8-and"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.8-or"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.8-not"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.8-and0"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.8-nand"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.8-tabel"
+        }
+      ]
+    },
+    {
+      "id": "2.8-k-ttl",
+      "kind": "learn",
+      "title": "Zona nesigură",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.8-ttl"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/2.8-niveluri.svg",
+        "alt": "Scară pentru o intrare TTL: jos, zona low. La mijloc, zona nesigură. Sus, zona high.",
+        "claimIds": [
+          "2.8-ttl",
+          "2.8-incert"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.8-incert"
+        }
+      ]
+    },
+    {
+      "id": "2.8-q-incert",
+      "kind": "question",
+      "prompt": "O intrare TTL primește o tensiune între 0,8 V și 2 V. Ce va citi poarta?",
+      "options": [
+        "Sigur low",
+        "Nu este sigur",
+        "Sigur high"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.8-incert"
+        }
+      ]
+    },
+    {
+      "id": "2.8-k-cmos",
+      "kind": "learn",
+      "title": "Alte familii, alte praguri",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.8-cmos"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "2.8-amestec"
+        }
+      ]
+    },
+    {
+      "id": "2.8-k-marja",
+      "kind": "learn",
+      "title": "Loc pentru zgomot",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.8-marja"
+        }
+      ]
+    },
+    {
+      "id": "2.8-k-voltmetru",
+      "kind": "learn",
+      "title": "Cum verifici un nivel",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.8-voltmetru"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce familii logice sunt pe plăci și ce praguri folosește standul pentru semnalele digitale?"
+        }
+      ]
+    },
+    {
+      "id": "2.8-q-and",
+      "kind": "question",
+      "prompt": "La o poartă AND, o intrare este 0. Ce este ieșirea?",
+      "options": [
+        "Low",
+        "High",
+        "Nu se știe"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.8-and0"
+        }
+      ]
+    },
+    {
+      "id": "2.8-e-tabel",
+      "kind": "exercise",
+      "title": "Completează tabelul",
+      "prompt": "Pe hârtie, scrie tabelul de adevăr pentru AND, OR și NAND, cu intrările A și B. Apoi scrie ce tensiuni acceptă o intrare TTL pentru low și pentru high.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "2.8-and"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.8-or"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.8-nand"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.8-ttl"
+        }
+      ]
+    },
+    {
+      "id": "2.8-q-voltmetru",
+      "kind": "question",
+      "prompt": "De ce este util voltmetrul la un semnal logic slab?",
+      "options": [
+        "Este mai colorat",
+        "Schimbă nivelul",
+        "Îți arată valoarea, nu doar o lumină"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "2.8-voltmetru"
+        }
+      ]
+    }
+  ]
+}

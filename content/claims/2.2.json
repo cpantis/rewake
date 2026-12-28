@@ -1,0 +1,83 @@
+[
+  {
+    "id": "2.2-ce",
+    "text": "Rezistorul (resistor) este făcut ca să adauge în circuit o rezistență precisă.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "Special components called resistors are made for the express purpose of creating a precise quantity of resistance for insertion into a circuit.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.2-culori",
+    "text": "Culorile de pe componente arată valoarea și funcția lor.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_2.html",
+    "section": "Color codes",
+    "quote": "Components and wires are coded with colors to identify their value and function.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.2-exemplu",
+    "text": "Exemplu din manual: galben, violet, portocaliu, auriu înseamnă 47 kΩ, cu toleranța de ± 5%.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_2.html",
+    "section": "Color codes",
+    "quote": "A resistor colored Yellow-Violet-Orange-Gold would be 47 kΩ with a tolerance of +/- 5%.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.2-trei",
+    "text": "Dacă vezi doar trei benzi, toleranța este de 20%.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_2.html",
+    "section": "Color codes",
+    "quote": "When you see only three color bands on a resistor, you know that it is actually a 4-band code with a blank (20%) tolerance band.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.2-oprit",
+    "text": "Nu măsori niciodată rezistența unui circuit sau obiect aflat sub tensiune.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Basic concepts and test equipment",
+    "quote": "be sure to never measure the resistance of any electrically \"live\" object or circuit",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.2-ranire",
+    "text": "Manualul avertizează: dacă nu respecți regula, poți strica aparatul și te poți răni.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Basic concepts and test equipment",
+    "quote": "Failing to heed this warning will likely result in meter damage and even personal injury.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.2-degete",
+    "text": "Nu ține vârfurile sondelor cu degetele. Ai măsura și corpul tău, în paralel cu rezistorul.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Basic concepts and test equipment",
+    "quote": "you will be measuring the parallel combination of the resistor and your own body",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.2-placa",
+    "text": "Pe o placă, componentele legate în paralel schimbă valoarea citită. De regulă, rezistorul se scoate din circuit înainte de măsurare.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "section": "Diodes and rectifiers",
+    "quote": "unsolder the resistor from the circuit (disconnect it from all other components) before measuring its resistance, otherwise any parallel-connected components would affect the reading",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.2-defect",
+    "text": "Când se strică, rezistorul rămâne de obicei întrerupt (open). Aproape niciodată nu ajunge în scurtcircuit.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "Resistors open, almost never shorted.",
+    "checkedAt": "2026-12-28"
+  }
+]

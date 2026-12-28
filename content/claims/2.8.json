@@ -1,0 +1,119 @@
+[
+  {
+    "id": "2.8-nivel",
+    "text": "Porțile logice (logic gates) lucrează cu stări „high” (1) și „low” (0), reprezentate prin tensiuni.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
+    "section": "Logic gates",
+    "quote": "\"high\" (1) and \"low\" (0), as represented by a variable voltage",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.8-not",
+    "text": "NOT, sau inverter: ieșirea este inversul intrării.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
+    "section": "Logic gates",
+    "quote": "An inverter, or NOT, gate is one that outputs the opposite state as what is input.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.8-and",
+    "text": "AND: ieșirea este high numai dacă toate intrările sunt high.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
+    "section": "Logic gates",
+    "quote": "It is only with all inputs raised to \"high\" logic levels that the AND gate's output goes \"high,\"",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.8-and0",
+    "text": "Dacă o intrare AND este 0, ieșirea este tot low.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
+    "section": "Logic gates",
+    "quote": "If any input(s) are \"low\" (0), the output is guaranteed to be in a \"low\" state as well.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.8-or",
+    "text": "OR: ieșirea este 0 numai dacă toate intrările sunt 0.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
+    "section": "Logic gates",
+    "quote": "The output of an OR gate goes \"low\" (0) if and only if all inputs are \"low\" (0).",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.8-nand",
+    "text": "NAND se comportă ca un AND urmat de un NOT.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
+    "section": "Logic gates",
+    "quote": "a NAND gate behaves the same as an AND gate with a NOT (inverter) gate connected to the output terminal",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.8-tabel",
+    "text": "Tabelul de adevăr (truth table) arată ieșirea pentru toate combinațiile de intrări.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
+    "section": "Logic gates",
+    "quote": "Truth tables show all combinations of input conditions in terms of logic level states",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.8-ttl",
+    "text": "La TTL, intrarea acceptă ca „low” între 0 și 0,8 V, iar ca „high” între 2 și 5 V.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
+    "section": "Logic gates",
+    "quote": "range from 0 volts to 0.8 volts for a \"low\" logic state, and 2 volts to 5 volts for a \"high\" logic state",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.8-incert",
+    "text": "Între 0,8 V și 2 V, răspunsul unei porți TTL nu este sigur.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
+    "section": "Logic gates",
+    "quote": "ranging between 0.8 volts and 2 volts were to be sent into the input of a TTL gate, there would be no certain response",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.8-cmos",
+    "text": "La CMOS alimentat cu 5 V, „low” este între 0 și 1,5 V, iar „high” între 3,5 și 5 V.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
+    "section": "Logic gates",
+    "quote": "range from 0 volts to 1.5 volts for a \"low\" logic state, and 3.5 volts to 5 volts for a \"high\" logic state",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.8-amestec",
+    "text": "Un „high” bun pentru TTL poate cădea în zona nesigură a unei intrări CMOS.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
+    "section": "Logic gates",
+    "quote": "that lies within the \"uncertain\" range for the CMOS input, and may be (falsely) interpreted as a \"low\" by the receiving gate",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.8-marja",
+    "text": "Noise margin arată cât zgomot suportă semnalul înainte să fie citit greșit.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
+    "section": "Logic gates",
+    "quote": "the noise margin is the peak amount of spurious or \"noise\" voltage that may be superimposed on a weak gate output voltage signal",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.8-voltmetru",
+    "text": "Verifici nivelul cu un voltmetru. Un logic probe cu lumini poate rata un semnal slab.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_7.html",
+    "section": "Digital integrated circuits",
+    "quote": "A logic probe may not indicate the presence of a \"weak\" signal, whereas a voltmeter definitely will by means of its quantitative indication.",
+    "checkedAt": "2026-12-28"
+  }
+]

@@ -42,7 +42,7 @@ async function open(options, url = main.url) {
   return { context, page, errors, done: async () => { assert.deepEqual(errors, []); await context.close(); } };
 }
 const go = async (page, hash) => { await page.evaluate((h) => { location.hash = h; }, hash); };
-const lessons = [...Array.from({ length: 9 }, (_, i) => `1.${i + 1}`), '4.1', '4.2', '4.3', '4.5', '4.6', ...Array.from({ length: 6 }, (_, i) => `4.${i + 7}`), ...Array.from({ length: 12 }, (_, i) => `5.${i + 1}`)].map((id) => JSON.parse(readFileSync(`content/lessons/${id}.json`, 'utf8')));
+const lessons = [...Array.from({ length: 9 }, (_, i) => `1.${i + 1}`), ...Array.from({ length: 9 }, (_, i) => `2.${i + 1}`), '4.1', '4.2', '4.3', '4.5', '4.6', ...Array.from({ length: 6 }, (_, i) => `4.${i + 7}`), ...Array.from({ length: 12 }, (_, i) => `5.${i + 1}`)].map((id) => JSON.parse(readFileSync(`content/lessons/${id}.json`, 'utf8')));
 const allCards = lessons.flatMap((l) => l.cards);
 /** Prima întrebare din feed și textele ei, citite din conținut. */
 const Q = allCards.find((c) => c.kind === 'question');
@@ -86,7 +86,7 @@ const tests = {
     context.setDefaultTimeout(8000);
     const page = await context.newPage();
     await page.clock.install({ time: new Date('2026-12-28T10:00:00') });
-    const ticking = setInterval(() => page.clock.runFor(1000).catch(() => {}), 100);
+    const ticking = setInterval(() => page.clock.runFor(1000).catch(() => {}), 40);
     await page.goto(main.url);
     await readAll(page);
     assert.equal((await saved(page)).day.seen, 8);
@@ -187,22 +187,25 @@ const tests = {
   },
 
   async 'lecție reală: scheme, sursă, rezolvare ascunsă, exemplu calculat'() {
-    const { page, done } = await open(phone);
-    for (const l of lessons) {
-      await go(page, `#/lectie/${l.id}`);
-      await page.getByRole('heading', { level: 1, name: l.id }).waitFor();
-      await page.getByText('La final vei ști').waitFor();
-      const solve = page.getByRole('button', { name: 'Arată rezolvarea' });
-      assert.equal(await page.locator('.card-exercise .more').isVisible(), false);
-      await solve.click();
-      for (const b of await page.getByRole('button', { name: 'Mai mult', exact: true }).all()) await b.scrollIntoViewIfNeeded();
-      while (await page.getByRole('button', { name: 'Mai mult', exact: true }).count()) await page.getByRole('button', { name: 'Mai mult', exact: true }).first().click();
-      await page.waitForFunction(() => [...document.images].every((i) => i.complete && i.naturalWidth > 0));
-      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
-      if (l.id === '1.2') await page.getByText('Tensiunea ei este 9 V').waitFor();
-      await page.screenshot({ path: `${OUT}/360-lectie-${l.id}-deschisa.png`, fullPage: true });
-    }
-    await done();
+    // Lecțiile se împart în două ferestre paralele, ca testul să nu dureze tot mai mult.
+    await Promise.all([0, 1].map(async (half) => {
+      const { page, done } = await open(phone);
+      for (const l of lessons.filter((_, i) => i % 2 === half)) {
+        await go(page, `#/lectie/${l.id}`);
+        await page.getByRole('heading', { level: 1, name: l.id }).waitFor();
+        await page.getByText('La final vei ști').waitFor();
+        const solve = page.getByRole('button', { name: 'Arată rezolvarea' });
+        assert.equal(await page.locator('.card-exercise .more').isVisible(), false);
+        await solve.click();
+        for (const b of await page.getByRole('button', { name: 'Mai mult', exact: true }).all()) await b.scrollIntoViewIfNeeded();
+        while (await page.getByRole('button', { name: 'Mai mult', exact: true }).count()) await page.getByRole('button', { name: 'Mai mult', exact: true }).first().click();
+        await page.waitForFunction(() => [...document.images].every((i) => i.complete && i.naturalWidth > 0));
+        assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
+        if (l.id === '1.2') await page.getByText('Tensiunea ei este 9 V').waitFor();
+        await page.screenshot({ path: `${OUT}/360-lectie-${l.id}-deschisa.png`, fullPage: true });
+      }
+      await done();
+    }));
   },
 
   async 'calculatoare: exemplul NIST, date greșite, revenire, offline'() {

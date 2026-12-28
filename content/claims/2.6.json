@@ -1,0 +1,110 @@
+[
+  {
+    "id": "2.6-ce",
+    "text": "Tranzistorul (transistor) lasă un curent mic să controleze un curent mai mare.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "section": "Bipolar junction transistors",
+    "quote": "Transistors function as current regulators by allowing a small current to control a larger current.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.6-drumuri",
+    "text": "Curentul comandat trece între emitor și colector. Curentul de comandă trece între emitor și bază.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "section": "Bipolar junction transistors",
+    "quote": "The switched (controlled) current goes between emitter and collector; the controlling current goes between emitter and base.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.6-comutator",
+    "text": "De aceea poate fi folosit ca întrerupător comandat de curent.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "section": "Bipolar junction transistors",
+    "quote": "it can be used as a sort of current-controlled switch",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.6-cutoff",
+    "text": "Cutoff: tranzistorul este complet oprit, ca un întrerupător deschis.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "section": "Bipolar junction transistors",
+    "quote": "When a transistor is in the fully-off state (like an open switch), it is said to be cutoff.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.6-sat",
+    "text": "Saturation: tranzistorul conduce la maximum.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "section": "Bipolar junction transistors",
+    "quote": "When a transistor has maximum current through it, it is said to be in a state of saturation (fully conducting).",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.6-baza",
+    "text": "Fără curent în bază, tranzistorul nu pornește.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "section": "Bipolar junction transistors",
+    "quote": "base current will be zero, and the transistor cannot turn on",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.6-avantaj",
+    "text": "Avantajul: un întrerupător mic poate comanda o sarcină cu un curent destul de mare.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "section": "Bipolar junction transistors",
+    "quote": "a small switch may be used to control a relatively high-current load",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.6-sageata",
+    "text": "Săgeata din simbol este la emitor. Electronii curg împotriva ei.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "section": "Bipolar junction transistors",
+    "quote": "meshing additively at the emitter and going against the emitter arrow symbol",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.6-test",
+    "text": "La multimetru, tranzistorul se comportă ca o pereche de diode legate spate în spate.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "section": "Bipolar junction transistors",
+    "quote": "a transistor behaves like two back-to-back PN (diode) junctions",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.6-eb",
+    "text": "Tensiunea directă dintre emitor și bază este puțin mai mare decât cea dintre colector și bază.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "section": "Bipolar junction transistors",
+    "quote": "The emitter-base PN junction has a slightly greater forward voltage drop than the collector-base PN junction",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.6-pini",
+    "text": "Ordinea pinilor nu este standard. O afli cu aparatul sau din data sheet.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "section": "Bipolar junction transistors",
+    "quote": "The only way to be sure which lead is which is by a meter check, or by referencing the manufacturer's",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.6-defect",
+    "text": "Semiconductoarele se strică ușor la supratensiuni, vârfuri de curent și căldură.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "section": "Troubleshooting",
+    "quote": "Semiconductor devices are notoriously prone to failure due to electrical transient (voltage/current surge) overloading and thermal (heat) overloading.",
+    "checkedAt": "2026-12-28"
+  }
+]
