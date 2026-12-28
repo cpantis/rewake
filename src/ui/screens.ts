@@ -4,7 +4,8 @@ import { buildFeed, dueQuestions, isDone, lessonProgress, nextLesson } from '../
 import { emptyProgress, extendSession, forDay, markSeen, parseProgress, recordAnswer } from '../progress.ts';
 import { getProgress, setProgress, storageFailed, today, update } from '../store.ts';
 import { canInstall, install } from '../pwa.ts';
-import { calculators, type CalculatorId } from './calculators.ts';
+import { calculators as sheets } from './calculators.ts';
+import { simulators } from './simulators.ts';
 import { renderBlock, renderCard, watchSeen } from './card.ts';
 import { h, icon, type IconName } from './dom.ts';
 
@@ -100,6 +101,7 @@ export function lesson(id: string): Screen | null {
   if (!meta) return null;
   const written = content.lessons.find((l) => l.id === id);
   const cards = written?.cards;
+  const tools = Object.entries(simulators).filter(([, x]) => x.lessons.includes(id));
   const list = h('div', { class: 'feed' }, ...(cards?.map((c) => card(c, id)) ?? [empty('Conținut în lucru')]));
   const link = (l: typeof meta | undefined, label: string) => l ? h('a', { class: 'button', href: `#/lectie/${l.id}` }, `${label}: ${l.id}`) : h('span');
   return {
@@ -107,18 +109,24 @@ export function lesson(id: string): Screen | null {
     body: [
       ...(written?.status === 'draft' ? [h('p', { class: 'meta' }, 'Ciornă: textul așteaptă verificarea ta.')] : []),
       ...[goal(written)].filter((e) => e !== null),
-      list, h('nav', { class: 'pager', 'aria-label': 'Lecții vecine' }, link(all[i - 1], 'Înapoi'), link(all[i + 1], 'Înainte')),
+      list,
+      ...(tools.length ? [h('section', { class: 'panel' }, h('h2', {}, 'Vezi și în simulator'), h('ul', { class: 'rows' }, ...tools.map(toolRow)))] : []),
+      h('nav', { class: 'pager', 'aria-label': 'Lecții vecine' }, link(all[i - 1], 'Înapoi'), link(all[i + 1], 'Înainte')),
     ],
     mounted: () => watchSeen(list, (c) => update((p, d) => markSeen(p, c, d))),
   };
 }
 
+const calculators: Record<string, { title: string; tag: string; body: (claim: (id: string) => HTMLElement) => HTMLElement[] }> = { ...sheets, ...simulators };
+const toolRow = ([id, c]: [string, { title: string; tag: string }]): HTMLElement => h('li', {}, h('a', { href: `#/calculator/${id}` },
+  h('span', {}, c.title), h('span', { class: 'meta' }, c.tag)));
+
 export const practice = (): Screen => ({
-  title: 'Exerciții și calculatoare',
+  title: 'Exerciții și simulatoare',
   body: [
+    h('section', { class: 'panel' }, h('h2', {}, 'Simulatoare'), h('ul', { class: 'rows' }, ...Object.entries(simulators).map(toolRow))),
     h('section', { class: 'panel' }, h('h2', {}, 'Calculatoare și foi de lucru'),
-      h('ul', { class: 'rows' }, ...Object.entries(calculators).map(([id, c]) => h('li', {}, h('a', { href: `#/calculator/${id}` },
-        h('span', {}, c.title), h('span', { class: 'meta' }, c.tag)))))),
+      h('ul', { class: 'rows' }, ...Object.entries(sheets).map(toolRow))),
     h('section', { class: 'panel' }, h('h2', {}, 'Exerciții din lecții'),
       h('ul', { class: 'rows' }, ...content.lessons.flatMap((l) => l.cards.filter((c) => c.kind === 'exercise').map((c) => h('li', {},
         h('a', { href: `#/lectie/${l.id}` }, h('span', { class: 'num' }, l.id), h('span', {}, c.title))))))),
@@ -127,7 +135,7 @@ export const practice = (): Screen => ({
 
 export function calculator(id: string): Screen | null {
   if (!Object.hasOwn(calculators, id)) return null;
-  const c = calculators[id as CalculatorId];
+  const c = calculators[id]!;
   return { title: c.title, body: c.body((claimId) => renderBlock({ type: 'claim', claimId }, { claims, sources })) };
 }
 

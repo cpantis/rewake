@@ -175,3 +175,36 @@ input[type='file']::file-selector-button { margin-right: 12px; }
 .chain .out { background: none; border-left-style: dotted; }
 .chain .out .name { text-decoration: line-through; text-decoration-color: var(--muted); }
 .chain button { min-height: 44px; }
+
+.calc select { font: inherit; width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid var(--muted); border-radius: 8px; background: #fff; color: var(--ink); }
+.calc input[type='range'] { padding: 0; border: 0; background: none; accent-color: var(--board); grid-column: 1 / -1; }
+.slider { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; align-items: end; }
+.slider output { font-weight: 700; font-variant-numeric: tabular-nums; }
+.sim-out { display: grid; gap: 16px; min-width: 0; }
+.sim-out table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.sim-out th, .sim-out td { text-align: left; padding: 6px 8px 6px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.sim-out thead th { color: var(--muted); font-size: .875rem; }
+.wrong-call td, .wrong-call th { background: var(--copper-soft); }
+.bullets { display: grid; gap: 8px; padding-left: 20px; list-style: disc; }
+.hidden-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.sim-out summary { min-height: 44px; padding: 10px 0; color: var(--board); font-weight: 650; cursor: pointer; }
+.chart { margin: 0; display: grid; gap: 8px; --good: #1f8a6b; --bad-board: #b3541e; }
+.plot { width: 100%; height: auto; }
+.plot text { font-size: 12px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+.plot .axis { stroke: var(--line); }
+.plot .good { fill: var(--good); }
+.plot .bad { fill: var(--bad-board); }
+.plot circle { stroke: var(--card); stroke-width: 1.5; }
+.plot .hit { fill: transparent; }
+.plot .hit:hover { fill: rgb(23 33 29 / .08); }
+.plot .lim { stroke: var(--ink); stroke-width: 2; }
+.plot .tol { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.plot .band { fill: var(--board-soft); }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .875rem; }
+.legend li { display: flex; align-items: center; gap: 6px; }
+.swatch { width: 14px; height: 14px; border-radius: 3px; flex: none; }
+.swatch.good { background: var(--good); }
+.swatch.bad { background: var(--bad-board); }
+.swatch.band { background: var(--board-soft); border: 1px solid var(--line); }
+.swatch.lim, .swatch.tol { height: 0; border-radius: 0; border-top: 2px solid var(--ink); }
+.swatch.tol { border-top: 2px dashed var(--muted); }

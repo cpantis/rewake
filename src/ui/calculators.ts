@@ -134,4 +134,3 @@ export const calculators = {
     ],
   },
 } satisfies Record<string, { title: string; tag: string; body: (claim: ShowClaim) => HTMLElement[] }>;
-export type CalculatorId = keyof typeof calculators;

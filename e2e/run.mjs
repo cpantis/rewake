@@ -62,7 +62,7 @@ async function readAll(page) {
     await page.waitForFunction((k) => JSON.parse(localStorage.getItem('rewake.progress.v1') ?? '{"seen":{}}').seen[k], id);
   }
 }
-const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/lectie/6.4', '#/exercitii', '#/calculator/specificatie', '#/calculator/depanare', '#/calculator/cg', '#/calculator/grr', '#/recapitulare', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/progres', '#/nu-exista'];
+const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/lectie/6.4', '#/exercitii', '#/calculator/specificatie', '#/calculator/depanare', '#/calculator/circuit', '#/calculator/stand', '#/calculator/limite', '#/calculator/masurare', '#/calculator/cg', '#/calculator/grr', '#/recapitulare', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/progres', '#/nu-exista'];
 
 const tests = {
   async 'toate ecranele, fără depășire la 360 px și pe desktop'() {
@@ -269,6 +269,57 @@ const tests = {
     await page.screenshot({ path: `${OUT}/360-depanare.png`, fullPage: true });
     await page.getByRole('button', { name: 'Următorul defect' }).click();
     assert.equal(await page.locator('.part.out').count(), 0);
+    await done();
+  },
+
+  async 'simulatoare: valori, cazuri limită, revenire, legătura din lecție'() {
+    const { page, done } = await open(phone);
+    const out = page.locator('.sim-out');
+    const slide = (id, v) => page.locator(`#sim-${id}`).fill(String(v));
+    await page.getByRole('button', { name: 'OK' }).click();
+    const shot = (name) => page.screenshot({ path: `${OUT}/360-sim-${name}.png`, fullPage: true });
+    await go(page, '#/lectie/1.3');
+    await page.getByRole('link', { name: /Circuit: tensiune/ }).click();
+    await out.getByText('40\u00a0mA').first().waitFor();
+    await shot('circuit');
+    await page.getByLabel('R1 și R2 legate').selectOption('paralel');
+    await out.getByText('180\u00a0mA').first().waitFor();
+    await page.getByLabel('R1 (Ω)').fill('0');
+    await out.getByText('împărțire la zero').waitFor();
+    await page.getByLabel('R1 (Ω)').fill('');
+    await out.getByText('Completează toate valorile.').waitFor();
+    await page.getByRole('button', { name: 'Pune la loc' }).click();
+    await out.getByText('40\u00a0mA').first().waitFor();
+
+    await go(page, '#/calculator/stand');
+    await out.getByText('15 din 20').waitFor();
+    const start = await out.textContent();
+    await slide('retests', 2);
+    assert.match(await out.textContent(), /Retestări făcute8/);
+    await out.getByText('(false accept)').first().waitFor();
+    await shot('stand');
+    await slide('noise', 0);
+    assert.equal(await out.getByText(/\(false/).count(), 0);
+    await page.getByRole('button', { name: 'Pune la loc' }).click();
+    assert.equal(await out.textContent(), start);
+
+    await go(page, '#/calculator/limite');
+    await shot('limite');
+    await slide('noise', 0);
+    assert.match(await out.textContent(), /respinse \(false reject\)0 din/);
+    await slide('guard', 80);
+    await slide('noise', 40);
+    await page.locator('.chart').screenshot({ path: `${OUT}/360-grafic-limite.png` });
+    assert.doesNotMatch(await out.textContent(), /respinse \(false reject\)0 din/);
+    await page.getByText('Tabelul graficului').click();
+    assert.equal(await out.locator('tbody tr').count(), 24);
+
+    await go(page, '#/calculator/masurare');
+    assert.match(await out.textContent(), /Cg1,67Cgk1,33/);
+    await shot('masurare');
+    await page.locator('.chart').screenshot({ path: `${OUT}/360-grafic-masurare.png` });
+    await slide('spread', 0);
+    await out.getByText('împrăștierea este zero').waitFor();
     await done();
   },
 
