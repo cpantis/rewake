@@ -10,3 +10,7 @@ Fiecare rând care începe cu „- ” apare în aplicație, pe ecranul Surse.
 - Instrucțiuni de lucru
 - SAP
 - Excel pentru date de test
+- ICT, flying probe și FCT
+- Osciloscop
+- 8D
+- PFMEA și Poka-Yoke

@@ -26,7 +26,7 @@ export const sourceSchema = z.strictObject({
   accessedAt: date,
   license: text,
   topics: z.array(text),
-  status: z.enum(['acceptată', 'respinsă', 'blocată']),
+  status: z.enum(['acceptată', 'propusă', 'respinsă', 'blocată']),
   reason: text,
 });
 

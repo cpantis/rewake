@@ -25,6 +25,7 @@ describe('validarea conținutului', () => {
     ['răspuns inexistent', make([question('q', { answer: 2 })]), 'nu există între variante'],
     ['afirmație inexistentă', make([learn('a', { teaser: [{ type: 'claim', claimId: 'zz' }] }), question('q')]), 'zz'],
     ['sursă inexistentă', make([question('q')], { claims: [claim] }), 'sursa S nu există'],
+    ['sursă doar propusă', make([question('q')], { claims: [claim], sources: [{ id: 'S', title: 't', author: 'a', url: 'https://example.org', accessedAt: '2026-12-28', license: '-', topics: [], status: 'propusă', reason: '-' }] }), 'este propusă, nu acceptată'],
     ['afirmație fără citat', make([question('q')], { claims: [{ ...claim, quote: '' }] }), 'quote'],
     ['link javascript:', make([question('q')], { claims: [{ ...claim, url: 'javascript:alert(1)' }] }), 'url'],
     ['publicare cu text în lucru', make([learn('a'), question('q')], {}, 'published'), 'publicată'],

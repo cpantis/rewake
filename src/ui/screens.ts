@@ -123,22 +123,28 @@ export const glossary = (): Screen => ({
     : [empty('Conținut în lucru')],
 });
 
-export const sourcesScreen = (): Screen => {
-  const accepted = content.sources.filter((s) => s.status === 'acceptată');
-  return {
-    title: 'Surse',
-    body: [
-      h('section', { class: 'panel' }, h('h2', {}, 'Surse acceptate'),
-        accepted.length
-          ? h('ul', { class: 'plain' }, ...accepted.map((s) => h('li', {},
-              h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.title), h('p', { class: 'meta' }, `${s.author}. Accesat la ${s.accessedAt}. ${s.license}`))))
-          : h('p', {}, 'Nicio sursă aprobată încă.')),
-      h('section', { class: 'panel' }, h('h2', {}, 'Fără sursă verificată'),
-        h('p', {}, 'Despre aceste subiecte aplicația nu afirmă nimic până nu există o sursă bună.'),
-        h('ul', { class: 'plain' }, ...gaps.map((g) => h('li', {}, g)))),
-    ],
-  };
-};
+const SOURCE_GROUPS = [
+  ['acceptată', 'Surse acceptate'],
+  ['propusă', 'Așteaptă aprobarea'],
+  ['blocată', 'Nu s-au putut descărca'],
+  ['respinsă', 'Respinse'],
+] as const;
+
+export const sourcesScreen = (): Screen => ({
+  title: 'Surse',
+  body: [
+    ...SOURCE_GROUPS.map(([status, label]) => [label, content.sources.filter((s) => s.status === status)] as const)
+      .filter(([, list]) => list.length > 0)
+      .map(([label, list]) => h('section', { class: 'panel' }, h('h2', {}, `${label} (${list.length})`),
+        h('ul', { class: 'plain sources' }, ...list.map((s) => h('li', {},
+          h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer', lang: 'en' }, s.title),
+          h('p', {}, s.topics.join(', ')),
+          h('p', { class: 'meta' }, `${s.author}. Accesat la ${s.accessedAt.split('-').reverse().join('.')}. Licență: ${s.license}`)))))),
+    h('section', { class: 'panel' }, h('h2', {}, 'Fără sursă verificată'),
+      h('p', {}, 'Despre aceste subiecte aplicația nu afirmă nimic până nu există o sursă bună.'),
+      h('ul', { class: 'plain' }, ...gaps.map((g) => h('li', {}, g)))),
+  ],
+});
 
 export const plan = (): Screen => ({ title: 'Primele 90 de zile', body: [empty('Conținut în lucru')] });
 

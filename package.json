@@ -13,6 +13,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:e2e": "node e2e/run.mjs",
+    "fetch-sources": "node --use-env-proxy scripts/fetch-sources.mjs",
     "icons": "node scripts/make-icons.mjs"
   },
   "devDependencies": {

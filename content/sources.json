@@ -1,1 +1,419 @@
-[]
+[
+  {
+    "id": "LIEC",
+    "title": "Lessons In Electric Circuits",
+    "author": "Tony R. Kuphaldt",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/index.htm",
+    "accessedAt": "2026-12-28",
+    "license": "Lessons In Electric Circuits copyright (C) 2000-2023 Tony R. Kuphaldt, under the terms and conditions of the CC BY License.",
+    "topics": [
+      "Curent continuu și alternativ",
+      "Siguranță electrică",
+      "Semiconductoare",
+      "Porți logice",
+      "Multimetru",
+      "Depanare",
+      "Simboluri de schemă"
+    ],
+    "status": "acceptată",
+    "reason": "În lista aprobată; 37 de pagini descărcate. Volumul I, capitolul 3 acoperă și siguranța electrică, inclusiv lock-out/tag-out. Capitolul 6 din volumul III este marcat de autor ca incomplet."
+  },
+  {
+    "id": "ESDA",
+    "title": "EOS/ESD Fundamentals Part 1: An Introduction to ESD",
+    "author": "EOS/ESD Association, Inc.",
+    "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+    "accessedAt": "2026-12-28",
+    "license": "© 2020, EOS/ESD Association, Inc., Rome, NY",
+    "topics": [
+      "ESD"
+    ],
+    "status": "acceptată",
+    "reason": "În lista aprobată; text descărcat și citit."
+  },
+  {
+    "id": "INGUN",
+    "title": "Design recommendations for PCBs",
+    "author": "INGUN",
+    "url": "https://ingun.com/media/5b/57/c3/1763296422/INGUN_Designempfehlung_fuer_Leiterplatten_EN.pdf",
+    "accessedAt": "2026-12-28",
+    "license": "Nu este scrisă pe pagină",
+    "topics": [
+      "Fixture",
+      "Puncte de test"
+    ],
+    "status": "acceptată",
+    "reason": "În lista aprobată; text descărcat și citit. Document de o pagină."
+  },
+  {
+    "id": "KEY-GOLD",
+    "title": "Identify Potential Golden Units using Part Average Testing and Process Capability Index Technique",
+    "author": "Keysight Technologies",
+    "url": "https://www.keysight.com/dk/en/assets/3121-1439/white-papers/Identify-Potential-Golden-Units-using-Part-Average-Testing-and-Process-Capability-Index-Technique.pdf",
+    "accessedAt": "2026-12-28",
+    "license": "© Keysight Technologies 2000–2026",
+    "topics": [
+      "Golden Sample"
+    ],
+    "status": "acceptată",
+    "reason": "În lista aprobată. Adresa trimite pagina de prezentare, nu PDF-ul; textul ei explică rolul și limitele unității etalon."
+  },
+  {
+    "id": "MT-YIELD",
+    "title": "What are throughput yield (YTP) and rolled throughput yield (YRT)?",
+    "author": "Minitab, LLC",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/six-sigma/supporting-topics/what-are-throughput-yield-ytp-and-rolled-throughput-yield-yrt/",
+    "accessedAt": "2026-12-28",
+    "license": "Copyright © 2026 Minitab, LLC. All rights Reserved.",
+    "topics": [
+      "Throughput yield",
+      "Rolled throughput yield"
+    ],
+    "status": "acceptată",
+    "reason": "În lista aprobată; text descărcat și citit. Spune „throughput yield”, nu FPY."
+  },
+  {
+    "id": "MT-CG",
+    "title": "A type 1 gage study assesses the capability of a measurement process",
+    "author": "Minitab, LLC",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+    "accessedAt": "2026-12-28",
+    "license": "Copyright © 2026 Minitab, LLC. All rights Reserved.",
+    "topics": [
+      "Cg și Cgk"
+    ],
+    "status": "acceptată",
+    "reason": "În lista aprobată; text descărcat și citit. Formulele sunt imagini: cer verificare umană."
+  },
+  {
+    "id": "MT-GRR",
+    "title": "Is my measurement system acceptable?",
+    "author": "Minitab, LLC",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/gage-r-r-and-wheeler-s-emp-studies/is-my-measurement-system-acceptable/",
+    "accessedAt": "2026-12-28",
+    "license": "Copyright © 2026 Minitab, LLC. All rights Reserved.",
+    "topics": [
+      "GR&R",
+      "Categorii distincte"
+    ],
+    "status": "acceptată",
+    "reason": "În lista aprobată; text descărcat și citit."
+  },
+  {
+    "id": "NIST-MPC",
+    "title": "e-Handbook of Statistical Methods: Gauge R & R studies",
+    "author": "NIST/SEMATECH",
+    "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc4.htm",
+    "accessedAt": "2026-12-28",
+    "license": "Nu este scrisă pe pagină",
+    "topics": [
+      "Repetabilitate",
+      "Reproductibilitate",
+      "Stabilitate",
+      "Bias"
+    ],
+    "status": "acceptată",
+    "reason": "În lista aprobată; 16 pagini descărcate."
+  },
+  {
+    "id": "OHTF",
+    "title": "OpenHTF 1.6.3",
+    "author": "Google",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "accessedAt": "2026-12-28",
+    "license": "Licensed under the Apache License, Version 2.0 (the \"License\");",
+    "topics": [
+      "Automatizarea testelor"
+    ],
+    "status": "acceptată",
+    "reason": "În lista aprobată. Documentația și exemplele vin din pachetul 1.6.3, versiunea care se va instala."
+  },
+  {
+    "id": "PVSIM",
+    "title": "PyVISA-sim",
+    "author": "PyVISA-sim Authors",
+    "url": "https://pyvisa.readthedocs.io/projects/pyvisa-sim/en/latest/",
+    "accessedAt": "2026-12-28",
+    "license": "© Copyright 2026, PyVISA-sim Authors.",
+    "topics": [
+      "Instrumente simulate"
+    ],
+    "status": "acceptată",
+    "reason": "În lista aprobată; text descărcat și citit."
+  },
+  {
+    "id": "PYVISA",
+    "title": "PyVISA 1.16.2: Communicating with your instrument",
+    "author": "PyVISA Authors",
+    "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/communication.html",
+    "accessedAt": "2026-12-28",
+    "license": "© Copyright 2026, PyVISA Authors.",
+    "topics": [
+      "Comenzi SCPI"
+    ],
+    "status": "acceptată",
+    "reason": "În lista aprobată; linkul pentru 1.10.0 a fost înlocuit cu 1.16.2, versiunea care se va instala."
+  },
+  {
+    "id": "NIST-CPK",
+    "title": "e-Handbook of Statistical Methods: Assessing Process Capability",
+    "author": "NIST/SEMATECH",
+    "url": "https://itl.nist.gov/div898/handbook/ppc/section4/ppc46.htm",
+    "accessedAt": "2026-12-28",
+    "license": "Nu este scrisă pe pagină",
+    "topics": [
+      "Cp și Cpk"
+    ],
+    "status": "acceptată",
+    "reason": "Citită integral la acest pas. Formulele există ca text."
+  },
+  {
+    "id": "JMP-CG",
+    "title": "The Type 1 Gauge Study Report",
+    "author": "JMP",
+    "url": "https://www.jmp.com/support/help/en/19.0/jmp/the-type-1-gauge-study-report.shtml",
+    "accessedAt": "2026-12-28",
+    "license": "Nu este scrisă pe pagină",
+    "topics": [
+      "Cg și Cgk"
+    ],
+    "status": "acceptată",
+    "reason": "Citită integral la acest pas. Confirmă pragul 1,33; formulele Cg și Cgk sunt imagini."
+  },
+  {
+    "id": "WEBDEV",
+    "title": "Learn PWA",
+    "author": "web.dev",
+    "url": "https://web.dev/learn/pwa/web-app-manifest",
+    "accessedAt": "2026-12-28",
+    "license": "Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License",
+    "topics": [
+      "Construcția aplicației"
+    ],
+    "status": "acceptată",
+    "reason": "Folosită doar la construcția aplicației, nu în lecții."
+  },
+  {
+    "id": "OSHA-EL",
+    "title": "Electrical Hazards",
+    "author": "OSHA",
+    "url": "https://osha.gov/etools/poultry-processing/plant-wide-hazards/electrical-hazards",
+    "accessedAt": "2026-12-28",
+    "license": "Necunoscută: pagina nu a putut fi descărcată",
+    "topics": [
+      "Siguranță electrică"
+    ],
+    "status": "blocată",
+    "reason": "Răspuns 403 la descărcare."
+  },
+  {
+    "id": "KEY-ICT",
+    "title": "In-Circuit Tests",
+    "author": "Keysight Technologies",
+    "url": "https://www.keysight.com/blogs/en/tech/educ/2024/in-circuit-test",
+    "accessedAt": "2026-12-28",
+    "license": "Necunoscută: pagina nu a putut fi descărcată",
+    "topics": [
+      "ICT",
+      "Flying probe",
+      "Linia PCBA"
+    ],
+    "status": "blocată",
+    "reason": "Răspuns 403 la descărcare."
+  },
+  {
+    "id": "GS-FCT",
+    "title": "The Status of In-Circuit Testing and Functional Testing",
+    "author": "GlobalSpec",
+    "url": "https://electronics360.globalspec.com/article/24029/the-status-of-in-circuit-testing-and-functional-testing",
+    "accessedAt": "2026-12-28",
+    "license": "Necunoscută: pagina nu a putut fi descărcată",
+    "topics": [
+      "ICT",
+      "FCT"
+    ],
+    "status": "blocată",
+    "reason": "Răspuns 403 la descărcare."
+  },
+  {
+    "id": "ASQ-FMEA",
+    "title": "Failure Mode and Effects Analysis (FMEA)",
+    "author": "ASQ",
+    "url": "https://asq.org/quality-resources/fmea",
+    "accessedAt": "2026-12-28",
+    "license": "Necunoscută: pagina nu a putut fi descărcată",
+    "topics": [
+      "PFMEA"
+    ],
+    "status": "blocată",
+    "reason": "Răspuns 403 la descărcare."
+  },
+  {
+    "id": "ASQ-PY",
+    "title": "Mistake Proofing",
+    "author": "ASQ",
+    "url": "https://www.asq.org/quality-resources/mistake-proofing",
+    "accessedAt": "2026-12-28",
+    "license": "Necunoscută: pagina nu a putut fi descărcată",
+    "topics": [
+      "Poka-Yoke"
+    ],
+    "status": "blocată",
+    "reason": "Răspuns 403 la descărcare."
+  },
+  {
+    "id": "ASQ-8D",
+    "title": "Eight Disciplines (8D)",
+    "author": "ASQ",
+    "url": "https://asq.org/quality-resources/eight-disciplines-8d",
+    "accessedAt": "2026-12-28",
+    "license": "Necunoscută: pagina nu a putut fi descărcată",
+    "topics": [
+      "8D",
+      "5 Why"
+    ],
+    "status": "blocată",
+    "reason": "Răspuns 403 la descărcare."
+  },
+  {
+    "id": "TEK",
+    "title": "XYZs of Oscilloscopes",
+    "author": "Tektronix",
+    "url": "https://www.tek.com/en/document/primer/xyzs-oscilloscopes-primer",
+    "accessedAt": "2026-12-28",
+    "license": "Necunoscută: pagina nu a putut fi descărcată",
+    "topics": [
+      "Osciloscop"
+    ],
+    "status": "blocată",
+    "reason": "Răspuns 403 la descărcare."
+  },
+  {
+    "id": "KEY-FPY",
+    "title": "Improving First Pass Yield (FPY) with PathWave Manufacturing Analytics: False Failure",
+    "author": "Keysight Technologies",
+    "url": "https://www.keysight.com/blogs/en/inds/2021/07/30/improving-first-pass-yield-fpy-with-pathwave-manufacturing-analytics-false-failure",
+    "accessedAt": "2026-12-28",
+    "license": "Necunoscută: pagina nu a putut fi descărcată",
+    "topics": [
+      "FPY",
+      "Retest",
+      "False fail"
+    ],
+    "status": "blocată",
+    "reason": "Sursă nouă, găsită la căutare. Răspuns 403 la descărcare."
+  },
+  {
+    "id": "NIST-CAL",
+    "title": "Recommended Calibration Interval; Metrological Traceability (TN 2156)",
+    "author": "NIST",
+    "url": "https://www.nist.gov/calibrations/recommended-calibration-interval",
+    "accessedAt": "2026-12-28",
+    "license": "This publication is available free of charge from: https://doi.org/10.6028/NIST.TN.2156",
+    "topics": [
+      "Calibrare",
+      "Trasabilitate"
+    ],
+    "status": "propusă",
+    "reason": "Definește calibrarea și trasabilitatea; spune de ce NIST nu recomandă un interval fix."
+  },
+  {
+    "id": "NASA-RISK",
+    "title": "Estimation and Evaluation of Measurement Decision Risk (NASA-HDBK-8739.19-4)",
+    "author": "NASA",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "accessedAt": "2026-12-28",
+    "license": "APPROVED FOR PUBLIC RELEASE – DISTRIBUTION UNLIMITED",
+    "topics": [
+      "False accept",
+      "False reject"
+    ],
+    "status": "propusă",
+    "reason": "Definește riscul de false accept și false reject. Nu tratează retestul din producția electronică."
+  },
+  {
+    "id": "DOD-PM",
+    "title": "Producibility and Manufacturability Engineering Guide, 2024",
+    "author": "U.S. Department of Defense",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "accessedAt": "2026-12-28",
+    "license": "Distribution Statement A. Approved for public release. Distribution is unlimited.",
+    "topics": [
+      "NPI și trecerea în producție",
+      "PFMEA",
+      "Poka-Yoke",
+      "5 Why",
+      "Lean"
+    ],
+    "status": "propusă",
+    "reason": "Ghid pentru apărare din SUA. Acoperă pregătirea producției și poate susține parțial PFMEA, Poka-Yoke și 5 Why. Nu descrie 8D."
+  },
+  {
+    "id": "NIST-FMEA",
+    "title": "Standards Related to Prognostics and Health Management for Manufacturing (NISTIR 8012)",
+    "author": "NIST",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ir/2014/nist.ir.8012.pdf",
+    "accessedAt": "2026-12-28",
+    "license": "This publication is available free of charge from http://dx.doi.org/10.6028/NIST.IR.8012",
+    "topics": [
+      "PFMEA"
+    ],
+    "status": "propusă",
+    "reason": "Explică RPN = S × O × D și de ce nu se folosește singur ca prag. Nu conține scalele de notare."
+  },
+  {
+    "id": "EPA-LEAN",
+    "title": "Environmental Professional's Guide to Lean and Six Sigma: Appendix C",
+    "author": "U.S. EPA",
+    "url": "https://www.epa.gov/sustainability/environmental-professionals-guide-lean-and-six-sigma-appendix-c",
+    "accessedAt": "2026-12-28",
+    "license": "Nu este scrisă pe pagină",
+    "topics": [
+      "Timp de ciclu",
+      "Takt time",
+      "Lean",
+      "Poka-Yoke"
+    ],
+    "status": "propusă",
+    "reason": "Glosar cu definiții scurte."
+  },
+  {
+    "id": "TMEP-SW",
+    "title": "Standardized Work",
+    "author": "University of Tennessee, Center for Industrial Services",
+    "url": "https://tmep.cis.tennessee.edu/standardized-work",
+    "accessedAt": "2026-12-28",
+    "license": "Nu este scrisă pe pagină",
+    "topics": [
+      "Instrucțiuni de lucru"
+    ],
+    "status": "propusă",
+    "reason": "Explică diferența dintre work instruction și standardized work."
+  },
+  {
+    "id": "MS-XL",
+    "title": "Excel: filter, PivotTable, AVERAGE, STDEV.S, histogram",
+    "author": "Microsoft Support",
+    "url": "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+    "accessedAt": "2026-12-28",
+    "license": "Nu este scrisă pe pagină",
+    "topics": [
+      "Excel pentru date de test"
+    ],
+    "status": "propusă",
+    "reason": "Documentația oficială, pentru toate funcțiile cerute la lecția 5.12."
+  },
+  {
+    "id": "SAP-PP",
+    "title": "SAP S/4HANA: production order confirmations; quality notifications",
+    "author": "SAP Learning",
+    "url": "https://learning.sap.com/courses/manage-production-orders-in-sap-s-4hana-manufacturing/posting-confirmations-for-production-orders",
+    "accessedAt": "2026-12-28",
+    "license": "Nu este scrisă pe pagină",
+    "topics": [
+      "SAP"
+    ],
+    "status": "propusă",
+    "reason": "Curs oficial SAP S/4HANA. Nu știm ce versiune folosește angajatorul."
+  }
+]

@@ -51,8 +51,12 @@ export function validateContent(raw: unknown): string[] {
   }
 
   const claims = new Set(c.claims.map((k) => k.id));
-  const sources = new Set(c.sources.map((s) => s.id));
-  for (const k of c.claims) if (!sources.has(k.sourceId)) errors.push(`afirmația ${k.id}: sursa ${k.sourceId} nu există`);
+  const status = new Map(c.sources.map((s) => [s.id, s.status]));
+  for (const k of c.claims) {
+    const st = status.get(k.sourceId);
+    if (!st) errors.push(`afirmația ${k.id}: sursa ${k.sourceId} nu există`);
+    else if (st !== 'acceptată') errors.push(`afirmația ${k.id}: sursa ${k.sourceId} este ${st}, nu acceptată`);
+  }
   for (const g of c.glossary) if (!claims.has(g.claimId)) errors.push(`glosar „${g.en}”: afirmația ${g.claimId} nu există`);
 
   for (const lesson of c.lessons) {

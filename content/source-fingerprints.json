@@ -1,0 +1,810 @@
+{
+  "LIEC": [
+    {
+      "file": "01.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/index.htm",
+      "sha256": "e4f8d8bcae7bd3909e69072244fc6aa9f54a30664ed2555384c9b026febb8d23",
+      "words": 1606,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "02.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+      "sha256": "5b90bb6ba49ac133c3bd325b6c2ae1c6269c1983d08739dfc78892c0a85c51b5",
+      "words": 9642,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "03.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+      "sha256": "c5b201a6f139c9a9a861bb0580d7ef68f2ebed280f5100252c979c4aa3c36691",
+      "words": 10671,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "04.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+      "sha256": "da5302de541de6f728573a072cda61a4a2ab88e9195c550e87ebfbbd1b69e394",
+      "words": 14531,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "05.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_4.html",
+      "sha256": "101690cf1c34b6a18509d1e52c103f642a06373387b8fa398d5a45cf30e815d9",
+      "words": 3555,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "06.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+      "sha256": "1bb43c83fedb8ca6e0d8daf948acbe8dbec848acb70c3cc8cd36340221030544",
+      "words": 8289,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "07.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+      "sha256": "24bca9d5e54b2df1aac10db7689fc8a48642b725c6233b7687f0fc79a34dd77b",
+      "words": 4065,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "08.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_8.html",
+      "sha256": "3f8875325a8e27f4a54b7ea8d4bc4fdeb672ca563197b2f7e55a9d19ebf93baa",
+      "words": 15307,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "09.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_11.html",
+      "sha256": "9bc65bc7c1f603c3e54b32a4c6accec99ff23b0d5dac67480871a2313516ab48",
+      "words": 5800,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "10.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_13.html",
+      "sha256": "65cddc340a5ec3ff88bc1832fc60fd76e0532704da722a257fc7626e47407922",
+      "words": 4735,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "11.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_15.html",
+      "sha256": "c213e0ea489e2845e4f6dbade3dd93415c1c330b921b7c9c80019015e225a9b4",
+      "words": 4298,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "12.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_16.html",
+      "sha256": "f20861c5e775347108a6db71a6489c1144e431657a0b024a5c696cd8905ee87c",
+      "words": 6160,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "13.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+      "sha256": "b6417e29cf3b4c4b94a53c2e6319261802f3c044c2b7974833d68a582d0f7679",
+      "words": 7511,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "14.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_3.html",
+      "sha256": "dc17301b45e81b07c6c326edd56cfbdbee0979554a600dc8875108218961bee1",
+      "words": 5479,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "15.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_4.html",
+      "sha256": "f93b8958ee80e806f6b8256f6c2b2b6fc66434ada242542dd306179a85db5389",
+      "words": 3568,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "16.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_9.html",
+      "sha256": "71beb4b63a25b4041856940745127504fb70075cc729f13ba7f3883599aee18c",
+      "words": 18517,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "17.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_12.html",
+      "sha256": "b446c954427226929073d31ea93dbcbfa7fa54094fffd75663eb042d981a11f7",
+      "words": 11299,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "18.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_1.html",
+      "sha256": "77084b93fcc1d52a94f9071f38def2eb7a5534177fa6fb98890d2446bc478e39",
+      "words": 6740,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "19.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_2.html",
+      "sha256": "247136ce4e9074b674b6350adb0eff6a3b2a70e2f212be25534466ba17d2c094",
+      "words": 23825,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "20.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+      "sha256": "77c7d312fae0f1227c0fe327af55a619fcbe3a7b7d7a541df201e0bd9c3b3b90",
+      "words": 23449,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "21.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+      "sha256": "df41b609836d5a1b4128a4479ae604cc975462d70ca266ecd8dc7c54f979f42d",
+      "words": 29362,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "22.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_6.html",
+      "sha256": "f30a959b4b9ab0e9a11738187dc91c1905be0c896a8db63f740b6ba3196a1fb7",
+      "words": 2363,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "23.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_8.html",
+      "sha256": "87943bfacfb037316c473346bae5d048bd3af49b4d4a2f6e36b0278965726382",
+      "words": 16117,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "24.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+      "sha256": "8713b29c3c4acbf0374318217f883a4c03685b14bfd9344bf077e443ff9dd1b9",
+      "words": 13627,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "25.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_1.html",
+      "sha256": "4f8deb127b483a692241940dbdb6e1b681ac6e3f32dbd833817645ca5677c02d",
+      "words": 6416,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "26.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
+      "sha256": "8b8c9cda3a7471e5f687a41333ba8da189dcc984dfdc235b4a83cc9f57c8f1b8",
+      "words": 12013,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "27.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_1.html",
+      "sha256": "d9225cd5dfd7099104fa41b87d8eeebb5507a3653a3a8491cc80b213d45d1935",
+      "words": 3000,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "28.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+      "sha256": "941f1eb87721d22238cc01603ea19e6e69605933dc4c8ca8d37867ae71b53bbb",
+      "words": 7784,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "29.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_3.html",
+      "sha256": "14c18111d0c05e68dc6eea89d2ecc49bf0e4d45d44de976a74edd211905dd9b0",
+      "words": 13375,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "30.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_4.html",
+      "sha256": "a861db86f620127d93943863dcbe0a219c376c5a35f7ec79c4005c3939b7e003",
+      "words": 11417,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "31.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_5.html",
+      "sha256": "d92bb8985f860d571bceeb32f7b66ee591ca90a14fd95f739b979fc75c67293d",
+      "words": 16971,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "32.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_6.html",
+      "sha256": "99b050868bcc86f19bd3b2bb7aadc1683470f74fdff87ecfd7b694737bc15ff2",
+      "words": 8635,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "33.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_7.html",
+      "sha256": "8f7468f1193be028d89a81829347bea26e89908cf795e8cf1075fd4791718fe2",
+      "words": 7946,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "34.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_1.html",
+      "sha256": "a2320a68ce0b32c78ba763a23cbd80c863af780e2394a2e9a38f4c24ba09005e",
+      "words": 1597,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "35.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_2.html",
+      "sha256": "a35bce819a17b4686986495d670e95d02e6caf8836c436c115ae20d1b1729901",
+      "words": 1065,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "36.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+      "sha256": "7d8453abef9090c943843c2c33a3242acd470f918dea344e16d9d2764aa7bd80",
+      "words": 6222,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "37.txt",
+      "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_9.html",
+      "sha256": "70ee397117a9d7b47800b69ac51f3c9cf014d5c2f8e6337cfd6c251c6dc75483",
+      "words": 340,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "ESDA": [
+    {
+      "file": "01.txt",
+      "url": "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/",
+      "sha256": "e918fcdd1782fd5976d834d9a4afbd86721a20e768d6f0143b5ffef3cc2a8825",
+      "words": 4143,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "INGUN": [
+    {
+      "file": "01.txt",
+      "url": "https://ingun.com/media/5b/57/c3/1763296422/INGUN_Designempfehlung_fuer_Leiterplatten_EN.pdf",
+      "sha256": "2d6cf223bf9b8d864c04499819e01b263b2eadc56eabdb35356dcb728f47c685",
+      "words": 280,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "KEY-GOLD": [
+    {
+      "file": "01.txt",
+      "url": "https://www.keysight.com/dk/en/assets/3121-1439/white-papers/Identify-Potential-Golden-Units-using-Part-Average-Testing-and-Process-Capability-Index-Technique.pdf",
+      "sha256": "aaca10af3eabe14552820586327d0f0c14066f1d2b21c531f7caa78268387f3c",
+      "words": 2291,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "MT-YIELD": [
+    {
+      "file": "01.txt",
+      "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/six-sigma/supporting-topics/what-are-throughput-yield-ytp-and-rolled-throughput-yield-yrt/",
+      "sha256": "96eb0daf3875123c8263337ed13db1ea89e9fe691ebe6bd8ac535c574b74db4a",
+      "words": 336,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "MT-CG": [
+    {
+      "file": "01.txt",
+      "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
+      "sha256": "cef2549a39292a9f3520477de2a4b4216e3570d0896ec4e775073804140e0eb6",
+      "words": 647,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "MT-GRR": [
+    {
+      "file": "01.txt",
+      "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/gage-r-r-and-wheeler-s-emp-studies/is-my-measurement-system-acceptable/",
+      "sha256": "95025db8d422beb20476e68e2554e0c900aa83ff963d60892ef449138496e2a7",
+      "words": 727,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "NIST-MPC": [
+    {
+      "file": "01.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc4.htm",
+      "sha256": "d750ada385e44dc994caa55bb943bbc0e0f9d79c4f760c7c49f9c2d52fc33112",
+      "words": 120,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "02.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc41.htm",
+      "sha256": "8553aa847b0a9e16370858bb91ce265043259fb23c1fc14dabd7724b46a59385",
+      "words": 135,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "03.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc42.htm",
+      "sha256": "47a7e421d8c36c6c4324cecdccbd45bfb3bccc336cb4e1fc554a1ded404f6a3f",
+      "words": 346,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "04.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc43.htm",
+      "sha256": "14e5366158b2e1f6aecbf126bfc039c73f0b64ef140bbd5bfc0a9a5af2426d7b",
+      "words": 185,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "05.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc44.htm",
+      "sha256": "189eb300247b6ccbb1ff1c450667ac587124bf090b5191a9b91388990c284eba",
+      "words": 613,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "06.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc441.htm",
+      "sha256": "fbbbc9b12af6e6bc41fdee3444ae1e1ec4ecd64871849a116ceefe054d1aea56",
+      "words": 683,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "07.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc442.htm",
+      "sha256": "7dc0c4c62ab83e0132238cc6068ba7eb18b12ff580b0d14352bdaa06a9ddd19b",
+      "words": 445,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "08.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc443.htm",
+      "sha256": "872f9f698f3fc9f58f0d35ccea335a72dc346541ee4f326d4a7e184913e74072",
+      "words": 403,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "09.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc45.htm",
+      "sha256": "4f69fc32044c423bb0e4c49d590da9460d119830e9e447c02b1ea74939a6c960",
+      "words": 156,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "10.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc451.htm",
+      "sha256": "f03669aa60a212e1682da4f9d1d78890d422b6e41542cecba48096e514754ee7",
+      "words": 287,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "11.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc452.htm",
+      "sha256": "a7602f294000cf995d0a22d0535c43d9c9b894ff68b1360d18df03b8bfd99f19",
+      "words": 481,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "12.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc453.htm",
+      "sha256": "35e795ec0302b8a395cd1f9ccb9b9d0f7bd53f72003059940b5f8ab349287f7c",
+      "words": 283,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "13.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc454.htm",
+      "sha256": "251a910200d3abe9a4e36f66cf720d294623e4b4d3ab784199d5ca50f644d102",
+      "words": 498,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "14.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc455.htm",
+      "sha256": "96009f8fbade8d6d57a3d472ec478f2770b1222ff93a62a0710a83967f7c3ed6",
+      "words": 497,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "15.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc456.htm",
+      "sha256": "91e64f9da652187f2a78d77ca0e1640153c684fe2f58d32cf72161d7db126794",
+      "words": 331,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "16.txt",
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section4/mpc46.htm",
+      "sha256": "bada5dc8cce0ec1ba1b4ef70725f8c9380e1b2165fd79cf315de2012f61b2f8a",
+      "words": 641,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "OHTF": [
+    {
+      "file": "01.txt",
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "part": "openhtf-1.6.3/README.md",
+      "sha256": "323d8743680b870e568abc60009a28c0bf899179f0dbe93fecb5cc9344c23c82",
+      "words": 918,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "02.txt",
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "part": "openhtf-1.6.3/examples/hello_world.py",
+      "sha256": "ff9c4881674dac4abb2a0c36057847077560c94c7479255b0dd952dcb34d3f74",
+      "words": 679,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "03.txt",
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "part": "openhtf-1.6.3/examples/measurements.py",
+      "sha256": "edc2324b484162b0a50426a8bb71008f69ed1a5ccb6f9256b773e62dfa87c286",
+      "words": 1136,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "04.txt",
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "part": "openhtf-1.6.3/examples/with_plugs.py",
+      "sha256": "51f37fe0b4a922f853e2dcb254a270ee2a15703348ad8ce1390809a906b06b35",
+      "words": 503,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "05.txt",
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "part": "openhtf-1.6.3/examples/example_plugs.py",
+      "sha256": "73ac7cc6c243bf6746fc7abe9cba88e9883235b292bbb98f37f1784093d22b44",
+      "words": 493,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "06.txt",
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "part": "openhtf-1.6.3/examples/phase_groups.py",
+      "sha256": "739f355ffbbed6157e1b910747fec85a5ef696de7841a9828ba92cd26de49651",
+      "words": 479,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "07.txt",
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "part": "openhtf-1.6.3/examples/repeat.py",
+      "sha256": "f77d52999de7ad449e9a067426dc19b2943a64a7c25d0369b437ba6696ed969d",
+      "words": 396,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "08.txt",
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "part": "openhtf-1.6.3/examples/resistor_tutorial/main_test.py",
+      "sha256": "87345f39fa4bef5176aad2f23bf63a3663174451f22204b2350c957b4e243526",
+      "words": 131,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "09.txt",
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "part": "openhtf-1.6.3/openhtf/core/measurements.py",
+      "sha256": "ca861f73d45c7e122d8035ca1d00a3be9cc7a656954a575c95d4a66e244e1d26",
+      "words": 3660,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "10.txt",
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "part": "openhtf-1.6.3/openhtf/core/phase_descriptor.py",
+      "sha256": "0fa70c02dbbe8f9a373071b13953e17a36e00ed0b00a2de903594d4893b94f8c",
+      "words": 2116,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "11.txt",
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "part": "openhtf-1.6.3/openhtf/core/test_descriptor.py",
+      "sha256": "9ab3ccb419af6c9257cc97a56953c1efe07e203dc7ed4b552d08dcaf497e8f31",
+      "words": 2594,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "12.txt",
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "part": "openhtf-1.6.3/openhtf/core/test_record.py",
+      "sha256": "717ab3766bf2e4c079fdd77a3735fa9b55e3c87bda31354fefa5c25922356d13",
+      "words": 1334,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "13.txt",
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "part": "openhtf-1.6.3/openhtf/output/callbacks/json_factory.py",
+      "sha256": "ff6dce979cd1423518c5cdea908a3f61876f0abea153f64ab7a85a2e21398d51",
+      "words": 526,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "14.txt",
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "part": "openhtf-1.6.3/openhtf/plugs/__init__.py",
+      "sha256": "6bbc9db508a7fbac2794f0f112c9364b886e65add0ed5ae1358274182e90aa7e",
+      "words": 1712,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "15.txt",
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "part": "openhtf-1.6.3/openhtf/util/validators.py",
+      "sha256": "d018518bbb3237385824114add5d4501ed272caf2dac907cd4e0a7fa1eba1df1",
+      "words": 2046,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "PVSIM": [
+    {
+      "file": "01.txt",
+      "url": "https://pyvisa.readthedocs.io/projects/pyvisa-sim/en/latest/",
+      "sha256": "8b07b4d07a58eabf6912d72e5099b160731d135fa5c20c81dffc7d15eeafa5aa",
+      "words": 179,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "02.txt",
+      "url": "https://pyvisa.readthedocs.io/projects/pyvisa-sim/en/latest/definitions.html",
+      "sha256": "0118cb42bced561ca11e1c6ad671ad0f14bfdd127464b1917d7609de0e079d41",
+      "words": 1107,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "PYVISA": [
+    {
+      "file": "01.txt",
+      "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/communication.html",
+      "sha256": "9a8655d41c88f89d8b4d72afb34ea21c6779f050eaea3018f27f6f73657f0805",
+      "words": 1720,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "02.txt",
+      "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/getting.html",
+      "sha256": "545696af45d02d8139a7c171b0718bc350266f194ae3a912ca35431b54a630da",
+      "words": 410,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "03.txt",
+      "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/configuring.html",
+      "sha256": "bf98d2ab127ca20bc2da2e2048acaa86deac1ef057c277ff465b0105c4ce3892",
+      "words": 472,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "04.txt",
+      "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/example.html",
+      "sha256": "4577a867ccb0871181b795e10a5aa83b4bfbffeabd6cdef607a39995ef4eb69a",
+      "words": 386,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "05.txt",
+      "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/names.html",
+      "sha256": "8a4235528a28cadbf81e0ffef4c28ceb3dafc9ad9924b96e5d692b2a4f134b58",
+      "words": 700,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "06.txt",
+      "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/rvalues.html",
+      "sha256": "1a75cd98d344fe873fcb3eadf267558a29d688f8aa42a06ad4b14980266ef3f7",
+      "words": 1399,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "NIST-CPK": [
+    {
+      "file": "01.txt",
+      "url": "https://itl.nist.gov/div898/handbook/ppc/section4/ppc46.htm",
+      "sha256": "53d92af6904c5945f8996796597552aecf0ad1fd650a2a28191fda519b18dec3",
+      "words": 375,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "02.txt",
+      "url": "https://itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm",
+      "sha256": "5195f2787ddeae965fa321836872c30c04b1144b7c836ccab6cc377cf8b6ebb3",
+      "words": 1686,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "JMP-CG": [
+    {
+      "file": "01.txt",
+      "url": "https://www.jmp.com/support/help/en/19.0/jmp/the-type-1-gauge-study-report.shtml",
+      "sha256": "ae910b343229381109b86f1a8508411dada0fa12cca204e6a2fa34cd200ec5b8",
+      "words": 651,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "WEBDEV": [
+    {
+      "file": "01.txt",
+      "url": "https://web.dev/learn/pwa/web-app-manifest",
+      "sha256": "dd5c77c86f9ae002ab8d66e7bb8277fc1d55b7505ac23e0012fcc5a36a9a8d63",
+      "words": 2832,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "02.txt",
+      "url": "https://web.dev/learn/pwa/service-workers",
+      "sha256": "b40245b4c0413b81f88406ef4a77ac4ec598c5154fbc7b0a25cdaea7837c454c",
+      "words": 1813,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "03.txt",
+      "url": "https://web.dev/learn/pwa/caching",
+      "sha256": "65c078e4065efaa67114237376889f813be6c63285c0ae5a8619f433070b87cb",
+      "words": 2038,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "04.txt",
+      "url": "https://web.dev/learn/pwa/update",
+      "sha256": "7871f47c20e51e28a861f5ac6608273982dd3c1188f874ceec08fc3485a44146",
+      "words": 2454,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "05.txt",
+      "url": "https://web.dev/learn/pwa/installation",
+      "sha256": "8ec3e6f8cc378d731e33aa0e96f1155b9b9abd8985493d091faafb8066102d55",
+      "words": 2233,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "06.txt",
+      "url": "https://web.dev/learn/pwa/offline-data",
+      "sha256": "32432e026b3bfe3410009d2369f6275ef64f0e243872fc0dcc9da8f2dd3319dc",
+      "words": 2206,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "07.txt",
+      "url": "https://web.dev/learn/pwa/architecture",
+      "sha256": "41076aa2f3cd67978119762ab9901f778a24928494b667101cb1ff6db2143790",
+      "words": 2251,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "NIST-CAL": [
+    {
+      "file": "01.txt",
+      "url": "https://www.nist.gov/calibrations/recommended-calibration-interval",
+      "sha256": "5c5acfc1782101d42a472fe0fe4eaa42b2620466869660f1c886616096809b4a",
+      "words": 577,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "02.txt",
+      "url": "https://www.nist.gov/calibrations/traceability",
+      "sha256": "cc8120ea516b79f77cfbe96d9fe86930a2a4b211fdcd7dedae07c71cf109832a",
+      "words": 1109,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "03.txt",
+      "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2156.pdf",
+      "sha256": "6f19cd4faa1a018666fc6ea160f7f6b663e2db892d44a8923afeb6d568cf5c56",
+      "words": 14965,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "NIST-FMEA": [
+    {
+      "file": "01.txt",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2014/nist.ir.8012.pdf",
+      "sha256": "77a8a0c75e73b9df2b98798ce16dfe97a576906c36ff7874eeafcfcc1be7a947",
+      "words": 15285,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "NASA-RISK": [
+    {
+      "file": "01.txt",
+      "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+      "sha256": "bca91ace6b829fb5b8536b88f0851a9d94a6e78320b50583fbf9f1e290bbb6d7",
+      "words": 74565,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "DOD-PM": [
+    {
+      "file": "01.txt",
+      "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+      "sha256": "5675f6ca74d376932080baadf0581fafa84a988e8e308c1e661e9e052da530eb",
+      "words": 50154,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "EPA-LEAN": [
+    {
+      "file": "01.txt",
+      "url": "https://www.epa.gov/sustainability/environmental-professionals-guide-lean-and-six-sigma-appendix-c",
+      "sha256": "c304e935b94cdfa9bbbe62613f0102defa8a351ca4398285d77e33970be267ff",
+      "words": 2129,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "TMEP-SW": [
+    {
+      "file": "01.txt",
+      "url": "https://tmep.cis.tennessee.edu/standardized-work",
+      "sha256": "b6fcaec4f8f7c372c777c1937e0ce52f5f6b02c28e2d4124b1a1c1b7accf9a44",
+      "words": 1122,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "MS-XL": [
+    {
+      "file": "01.txt",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+      "sha256": "825ff8a3cda60ac912e2ec23b6b9f6712c3a6eb849cca740d52c1a1a03fb3fb5",
+      "words": 3079,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "02.txt",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+      "sha256": "98f94ac64b1965375a66d259a80189e83551ac71435c11ef3ef99a4db4c3cdd5",
+      "words": 3446,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "03.txt",
+      "url": "https://support.microsoft.com/en-us/excel/functions/average-function",
+      "sha256": "af436a3e0ca380cd7a17f491d4b552921376444082902db8db5df8973cace50b",
+      "words": 1473,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "04.txt",
+      "url": "https://support.microsoft.com/en-us/excel/functions/stdev-s-function",
+      "sha256": "d48a3ff951ddc49e15f98fb9bec1489efd9632adc984d971db85544b43c68347",
+      "words": 1227,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "05.txt",
+      "url": "https://support.microsoft.com/en-us/excel/create-a-histogram",
+      "sha256": "29c23b618b312e465c494f94d0fbe23a98abc6d891d37bf350d77f0c74c0790b",
+      "words": 1632,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "SAP-PP": [
+    {
+      "file": "01.txt",
+      "url": "https://learning.sap.com/courses/manage-production-orders-in-sap-s-4hana-manufacturing/posting-confirmations-for-production-orders",
+      "sha256": "cea4a12fdf017324813ae61f34e695c1d9d4e146043e2b18706068c97dccb9c6",
+      "words": 1558,
+      "fetchedAt": "2026-12-28"
+    },
+    {
+      "file": "02.txt",
+      "url": "https://learning.sap.com/courses/implementing-sap-s-4hana-quality-management/processing-quality-notifications-in-production_cf013391-aec6-4e9f-add3-47c01589b395",
+      "sha256": "e5a9dfc2db17bd04a57929558ab8ae5999f63f09c2f03984158563602971b8d4",
+      "words": 1089,
+      "fetchedAt": "2026-12-28"
+    }
+  ]
+}

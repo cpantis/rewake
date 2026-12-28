@@ -59,5 +59,7 @@ Fiecare afirmație are: id, textul în română, sourceId, url, secțiunea, quot
 
 # Structură și comenzi
 - `content/modules.json`: modulele și titlurile lecțiilor. `content/lessons/<id>.json`: cardurile unei lecții. `content/claims/*.json`: afirmațiile din Regula 2. Schema: `src/content/schema.ts`.
+- `content/source-pages.json`: paginile de descărcat. `content/sources.json`: metadatele și starea fiecărei surse. O sursă `propusă` nu se folosește până nu o aprob eu.
+- `npm run fetch-sources` descarcă textul brut și notează amprentele în `content/source-fingerprints.json`. Paginile refuzate ajung în `content/blocked.md`; nu le ocoli.
 - Textele dintr-un card sunt blocuri: `claim`, `analogy`, `example`, `safety` sau `placeholder`. Nu există bloc de text liber.
 - `npm run dev`, `npm test`, `npm run build` (validează conținutul), `npm run test:e2e` (după build: offline, 360 px, desktop).

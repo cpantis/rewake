@@ -142,3 +142,5 @@ input[type='file']::file-selector-button { margin-right: 12px; }
   #toasts { bottom: 16px; }
 }
 @media (min-width: 900px) and (max-width: 1100px) { main { margin-left: 264px; } }
+.sources { gap: 16px; }
+.sources a { font-weight: 650; }

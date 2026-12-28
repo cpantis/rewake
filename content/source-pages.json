@@ -1,0 +1,182 @@
+{
+  "LIEC": [
+    "https://ibiblio.org/kuphaldt/electricCircuits/index.htm",
+    "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_4.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_8.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_11.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_13.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_15.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_16.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_3.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_4.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_9.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_12.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_1.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_2.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_4.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_6.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_8.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_1.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_1.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_3.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_4.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_5.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_6.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_7.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_1.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_2.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
+    "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_9.html"
+  ],
+  "OSHA-EL": [
+    "https://osha.gov/etools/poultry-processing/plant-wide-hazards/electrical-hazards"
+  ],
+  "ESDA": [
+    "https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/"
+  ],
+  "KEY-ICT": [
+    "https://www.keysight.com/blogs/en/tech/educ/2024/in-circuit-test"
+  ],
+  "GS-FCT": [
+    "https://electronics360.globalspec.com/article/24029/the-status-of-in-circuit-testing-and-functional-testing"
+  ],
+  "INGUN": [
+    "https://ingun.com/media/5b/57/c3/1763296422/INGUN_Designempfehlung_fuer_Leiterplatten_EN.pdf"
+  ],
+  "KEY-GOLD": [
+    "https://www.keysight.com/dk/en/assets/3121-1439/white-papers/Identify-Potential-Golden-Units-using-Part-Average-Testing-and-Process-Capability-Index-Technique.pdf"
+  ],
+  "MT-YIELD": [
+    "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/six-sigma/supporting-topics/what-are-throughput-yield-ytp-and-rolled-throughput-yield-yrt/"
+  ],
+  "MT-CG": [
+    "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/"
+  ],
+  "MT-GRR": [
+    "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/gage-r-r-and-wheeler-s-emp-studies/is-my-measurement-system-acceptable/"
+  ],
+  "NIST-MPC": [
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc4.htm",
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc41.htm",
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc42.htm",
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc43.htm",
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc44.htm",
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc441.htm",
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc442.htm",
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc443.htm",
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc45.htm",
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc451.htm",
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc452.htm",
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc453.htm",
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc454.htm",
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc455.htm",
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc456.htm",
+    "https://itl.nist.gov/div898/handbook/mpc/section4/mpc46.htm"
+  ],
+  "ASQ-FMEA": [
+    "https://asq.org/quality-resources/fmea"
+  ],
+  "ASQ-PY": [
+    "https://www.asq.org/quality-resources/mistake-proofing"
+  ],
+  "ASQ-8D": [
+    "https://asq.org/quality-resources/eight-disciplines-8d"
+  ],
+  "OHTF": [
+    {
+      "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+      "files": [
+        "openhtf-1.6.3/README.md",
+        "openhtf-1.6.3/examples/hello_world.py",
+        "openhtf-1.6.3/examples/measurements.py",
+        "openhtf-1.6.3/examples/with_plugs.py",
+        "openhtf-1.6.3/examples/example_plugs.py",
+        "openhtf-1.6.3/examples/phase_groups.py",
+        "openhtf-1.6.3/examples/repeat.py",
+        "openhtf-1.6.3/examples/resistor_tutorial/main_test.py",
+        "openhtf-1.6.3/openhtf/core/measurements.py",
+        "openhtf-1.6.3/openhtf/core/phase_descriptor.py",
+        "openhtf-1.6.3/openhtf/core/test_descriptor.py",
+        "openhtf-1.6.3/openhtf/core/test_record.py",
+        "openhtf-1.6.3/openhtf/output/callbacks/json_factory.py",
+        "openhtf-1.6.3/openhtf/plugs/__init__.py",
+        "openhtf-1.6.3/openhtf/util/validators.py"
+      ]
+    }
+  ],
+  "PVSIM": [
+    "https://pyvisa.readthedocs.io/projects/pyvisa-sim/en/latest/",
+    "https://pyvisa.readthedocs.io/projects/pyvisa-sim/en/latest/definitions.html"
+  ],
+  "PYVISA": [
+    "https://pyvisa.readthedocs.io/en/1.16.2/introduction/communication.html",
+    "https://pyvisa.readthedocs.io/en/1.16.2/introduction/getting.html",
+    "https://pyvisa.readthedocs.io/en/1.16.2/introduction/configuring.html",
+    "https://pyvisa.readthedocs.io/en/1.16.2/introduction/example.html",
+    "https://pyvisa.readthedocs.io/en/1.16.2/introduction/names.html",
+    "https://pyvisa.readthedocs.io/en/1.16.2/introduction/rvalues.html"
+  ],
+  "TEK": [
+    "https://www.tek.com/en/document/primer/xyzs-oscilloscopes-primer"
+  ],
+  "NIST-CPK": [
+    "https://itl.nist.gov/div898/handbook/ppc/section4/ppc46.htm",
+    "https://itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm"
+  ],
+  "JMP-CG": [
+    "https://www.jmp.com/support/help/en/19.0/jmp/the-type-1-gauge-study-report.shtml"
+  ],
+  "WEBDEV": [
+    "https://web.dev/learn/pwa/web-app-manifest",
+    "https://web.dev/learn/pwa/service-workers",
+    "https://web.dev/learn/pwa/caching",
+    "https://web.dev/learn/pwa/update",
+    "https://web.dev/learn/pwa/installation",
+    "https://web.dev/learn/pwa/offline-data",
+    "https://web.dev/learn/pwa/architecture"
+  ],
+  "NIST-CAL": [
+    "https://www.nist.gov/calibrations/recommended-calibration-interval",
+    "https://www.nist.gov/calibrations/traceability",
+    "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2156.pdf"
+  ],
+  "NIST-FMEA": [
+    "https://nvlpubs.nist.gov/nistpubs/ir/2014/nist.ir.8012.pdf"
+  ],
+  "NASA-RISK": [
+    "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf"
+  ],
+  "DOD-PM": [
+    "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf"
+  ],
+  "EPA-LEAN": [
+    "https://www.epa.gov/sustainability/environmental-professionals-guide-lean-and-six-sigma-appendix-c"
+  ],
+  "TMEP-SW": [
+    "https://tmep.cis.tennessee.edu/standardized-work"
+  ],
+  "MS-XL": [
+    "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-range-or-table-in-excel",
+    "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+    "https://support.microsoft.com/en-us/excel/functions/average-function",
+    "https://support.microsoft.com/en-us/excel/functions/stdev-s-function",
+    "https://support.microsoft.com/en-us/excel/create-a-histogram"
+  ],
+  "SAP-PP": [
+    "https://learning.sap.com/courses/manage-production-orders-in-sap-s-4hana-manufacturing/posting-confirmations-for-production-orders",
+    "https://learning.sap.com/courses/implementing-sap-s-4hana-quality-management/processing-quality-notifications-in-production_cf013391-aec6-4e9f-add3-47c01589b395"
+  ],
+  "KEY-FPY": [
+    "https://www.keysight.com/blogs/en/inds/2021/07/30/improving-first-pass-yield-fpy-with-pathwave-manufacturing-analytics-false-failure"
+  ]
+}
