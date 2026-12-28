@@ -1,0 +1,63 @@
+# Proiect
+PWA în limba română care învață de la zero electricitate, electronică și testare de producție (FCT, MSA, PFMEA, automatizare). Utilizator: un inginer de testare software, începător în electronică, care se pregătește pentru primele luni ca inginer de testare în producție. Termenii tehnici rămân în engleză, cu explicație în română la prima apariție.
+
+# Regula 1: nu inventezi
+- Orice afirmație tehnică (definiție, formulă, valoare, prag, procedură, regulă de siguranță) are o sursă din content/sources.json.
+- Nu folosi cunoștințele tale ca sursă. Dacă știi ceva, dar nu găsești în sursă, nu scrii.
+- Dacă sursa lipsește, adaugi subiectul în content/gaps.md și afișezi în aplicație „Fără sursă verificată”.
+- Nu inventezi URL-uri, titluri, autori, numere de pagină sau citate.
+- Dacă două surse se contrazic, le arăți pe ambele. Nu alegi tu în tăcere.
+- Nu afirmi nimic despre procesele, produsele sau standurile angajatorului. Le formulezi ca întrebări pentru mentor.
+
+# Regula 2: cum arată o afirmație
+Fiecare afirmație are: id, textul în română, sourceId, url, secțiunea, quote și checkedAt.
+- quote = fragment exact, în limba sursei, de maximum 25 de cuvinte, copiat din textul brut salvat, nu dintr-un rezumat.
+- Textul în română spune doar ce susține citatul.
+- Pentru formule, quote este propoziția care o introduce, iar câmpul formula o redă exact ca în sursă. Dacă formula este imagine, câmpul needsHumanCheck este true până o compar eu.
+
+# Regula 3: ce nu are nevoie de sursă
+- Analogiile, marcate vizibil „Analogie”.
+- Exemplele numerice, marcate „Exemplu cu valori alese”. Formula are sursă, iar rezultatul este calculat de cod și acoperit de un test.
+
+# Regula 4: siguranță
+- Exercițiile practice folosesc doar baterii sau surse de cel mult 12 V, cu limitare de curent. Aceasta este o limită a proiectului, nu o afirmație tehnică.
+- Nu dai niciodată pași de lucru pe rețeaua de 230 V.
+- Lecțiile de siguranță afișează: „La locul de muncă urmezi instruirea și procedurile angajatorului. Nu lucrezi pe un stand fără instruire și autorizare.”
+- OSHA este o sursă din SUA. Nu prezenta regulile ei ca lege în România.
+
+# Regula 5: drepturi de autor
+- Explici cu propriile cuvinte și trimiți la sursă. Nu copiezi paragrafe, figuri sau tabele.
+- Textul brut al surselor stă în sources-cache/, care este în .gitignore și nu se publică.
+
+# Regula 6: gata înseamnă verificat
+- O lecție este gata doar când npm run verify trece.
+- Nu slăbești verificatorul și nu ștergi teste ca să treacă.
+- La final raportezi: ce ai făcut, ce nu ai găsit, ce a rămas nesigur.
+
+# Regula 7: confidențialitate
+- Nu ceri și nu salvezi informații interne ale angajatorului: scheme, specificații, limite, rezultate de test, numere de serie, coduri de produs, fotografii, nume de colegi sau clienți.
+- Dacă lipesc așa ceva din greșeală, mă oprești, nu îl scrii în fișiere și îmi spui să îl elimin.
+- Toate exemplele folosesc plăci fictive.
+
+
+# Regula 8: depozitul este public
+- Nu scrii numele angajatorului, ID-ul anunțului de angajare sau alte date despre postul meu în fișiere, commituri ori aplicație. Scrii „angajatorul”.
+
+# Decizii de produs (completează documentul inițial)
+- Doar temă deschisă. Nu adaugi mod întunecat.
+- Acasă este un feed de carduri: titlu, 2–3 rânduri, schemă, „Mai mult” care deschide explicația pe loc.
+- Cardurile urmează ordinea lecțiilor, nu apar la întâmplare. Un card = o singură idee.
+- După cel mult 4 carduri urmează o întrebare. Întrebările greșite revin în feed în zilele următoare.
+- O sesiune are un final clar („Gata pe azi”). Fără scroll infinit.
+- Avertismentele de siguranță se văd întregi, niciodată sub „Mai mult”.
+- Preiei doar ideea de feed. Fără logo, culori sau alte elemente de identitate Facebook.
+
+# Găzduire: Vercel
+- Site static, rute cu `#`, fără backend. Antetele HTTP și CSP stau în `vercel.json`; testele e2e le aplică și local.
+- `sources-cache/` nu ajunge pe Vercel, deci acolo citatele nu pot fi verificate. `npm run verify` rulează local, pe textul brut, și scrie un raport cu amprentele conținutului și ale surselor. Build-ul de pe Vercel pică dacă acel raport lipsește sau nu corespunde conținutului. (Se construiește la Promptul 3.)
+- `sources-cache/` nu supraviețuiește unei sesiuni noi în cloud. Se descarcă din nou și se compară amprentele; paginile salvate manual se încarcă din nou de către mine.
+
+# Structură și comenzi
+- `content/modules.json`: modulele și titlurile lecțiilor. `content/lessons/<id>.json`: cardurile unei lecții. `content/claims/*.json`: afirmațiile din Regula 2. Schema: `src/content/schema.ts`.
+- Textele dintr-un card sunt blocuri: `claim`, `analogy`, `example`, `safety` sau `placeholder`. Nu există bloc de text liber.
+- `npm run dev`, `npm test`, `npm run build` (validează conținutul), `npm run test:e2e` (după build: offline, 360 px, desktop).

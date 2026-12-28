@@ -1,0 +1,262 @@
+[
+  {
+    "id": 1,
+    "title": "Electricitate și siguranță",
+    "lessons": [
+      {
+        "id": "1.1",
+        "title": "Siguranța întâi"
+      },
+      {
+        "id": "1.2",
+        "title": "Tensiune, curent, rezistență"
+      },
+      {
+        "id": "1.3",
+        "title": "Legea lui Ohm"
+      },
+      {
+        "id": "1.4",
+        "title": "Puterea"
+      },
+      {
+        "id": "1.5",
+        "title": "Serie și paralel"
+      },
+      {
+        "id": "1.6",
+        "title": "Legile lui Kirchhoff"
+      },
+      {
+        "id": "1.7",
+        "title": "Divizorul de tensiune"
+      },
+      {
+        "id": "1.8",
+        "title": "Curent continuu și alternativ"
+      },
+      {
+        "id": "1.9",
+        "title": "ESD"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Electronică",
+    "lessons": [
+      {
+        "id": "2.1",
+        "title": "Cum citești o schemă"
+      },
+      {
+        "id": "2.2",
+        "title": "Rezistorul"
+      },
+      {
+        "id": "2.3",
+        "title": "Condensatorul"
+      },
+      {
+        "id": "2.4",
+        "title": "Bobina"
+      },
+      {
+        "id": "2.5",
+        "title": "Dioda și LED-ul"
+      },
+      {
+        "id": "2.6",
+        "title": "Tranzistorul ca întrerupător"
+      },
+      {
+        "id": "2.7",
+        "title": "Amplificatorul operațional"
+      },
+      {
+        "id": "2.8",
+        "title": "Porți logice și niveluri"
+      },
+      {
+        "id": "2.9",
+        "title": "Surse de alimentare"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Măsurare și depanare",
+    "lessons": [
+      {
+        "id": "3.1",
+        "title": "Multimetrul: tensiune"
+      },
+      {
+        "id": "3.2",
+        "title": "Multimetrul: curent"
+      },
+      {
+        "id": "3.3",
+        "title": "Rezistență și continuitate"
+      },
+      {
+        "id": "3.4",
+        "title": "Osciloscopul"
+      },
+      {
+        "id": "3.5",
+        "title": "Sursa de laborator și limitarea curentului"
+      },
+      {
+        "id": "3.6",
+        "title": "Depanarea pas cu pas"
+      },
+      {
+        "id": "3.7",
+        "title": "Defect de produs sau eroare de măsurare?"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Testare în producție",
+    "lessons": [
+      {
+        "id": "4.1",
+        "title": "Linia PCBA, de la pastă la testul final"
+      },
+      {
+        "id": "4.2",
+        "title": "Defecte frecvente"
+      },
+      {
+        "id": "4.3",
+        "title": "ICT și bed-of-nails"
+      },
+      {
+        "id": "4.4",
+        "title": "Flying probe"
+      },
+      {
+        "id": "4.5",
+        "title": "FCT: ce verifică și ce nu poate spune"
+      },
+      {
+        "id": "4.6",
+        "title": "ICT sau FCT"
+      },
+      {
+        "id": "4.7",
+        "title": "Specificația de test"
+      },
+      {
+        "id": "4.8",
+        "title": "Limite și PASS/FAIL"
+      },
+      {
+        "id": "4.9",
+        "title": "Fixture-ul"
+      },
+      {
+        "id": "4.10",
+        "title": "FPY și rolled throughput yield"
+      },
+      {
+        "id": "4.11",
+        "title": "Retest, false fail și false pass"
+      },
+      {
+        "id": "4.12",
+        "title": "Timp de ciclu"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Măsurare capabilă și risc",
+    "lessons": [
+      {
+        "id": "5.1",
+        "title": "De ce verifici întâi aparatul"
+      },
+      {
+        "id": "5.2",
+        "title": "Repetabilitate, reproductibilitate, bias, stabilitate"
+      },
+      {
+        "id": "5.3",
+        "title": "Cg și Cgk"
+      },
+      {
+        "id": "5.4",
+        "title": "GR&R și pragurile"
+      },
+      {
+        "id": "5.5",
+        "title": "Categorii distincte"
+      },
+      {
+        "id": "5.6",
+        "title": "Calibrare"
+      },
+      {
+        "id": "5.7",
+        "title": "Golden Sample"
+      },
+      {
+        "id": "5.8",
+        "title": "PFMEA"
+      },
+      {
+        "id": "5.9",
+        "title": "Poka-Yoke"
+      },
+      {
+        "id": "5.10",
+        "title": "Cauza rădăcină: 5 Why și 8D"
+      },
+      {
+        "id": "5.11",
+        "title": "Cp și Cpk"
+      },
+      {
+        "id": "5.12",
+        "title": "Date de test în Excel"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Automatizarea testelor",
+    "lessons": [
+      {
+        "id": "6.1",
+        "title": "Ce este un stand automat"
+      },
+      {
+        "id": "6.2",
+        "title": "Comenzi către instrumente și *IDN?"
+      },
+      {
+        "id": "6.3",
+        "title": "Un multimetru simulat"
+      },
+      {
+        "id": "6.4",
+        "title": "Prima măsurătoare cu limite"
+      },
+      {
+        "id": "6.5",
+        "title": "Secvența de test în faze"
+      },
+      {
+        "id": "6.6",
+        "title": "Raportul cu număr de serie"
+      },
+      {
+        "id": "6.7",
+        "title": "Când pică testul: produs, stand sau limită?"
+      }
+    ]
+  }
+]

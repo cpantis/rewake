@@ -1,0 +1,70 @@
+{
+  "id": "1.2",
+  "status": "draft",
+  "cards": [
+    {
+      "id": "proba-1.2-1",
+      "kind": "learn",
+      "title": "Card de probă 1",
+      "teaser": [
+        {
+          "type": "placeholder"
+        }
+      ],
+      "more": [
+        {
+          "type": "placeholder"
+        }
+      ],
+      "figure": {
+        "type": "placeholder"
+      }
+    },
+    {
+      "id": "proba-1.2-2",
+      "kind": "learn",
+      "title": "Card de probă 2",
+      "teaser": [
+        {
+          "type": "placeholder"
+        }
+      ],
+      "more": [
+        {
+          "type": "placeholder"
+        }
+      ]
+    },
+    {
+      "id": "proba-1.2-3",
+      "kind": "learn",
+      "title": "Card de probă 3",
+      "teaser": [
+        {
+          "type": "placeholder"
+        }
+      ],
+      "more": [
+        {
+          "type": "placeholder"
+        }
+      ]
+    },
+    {
+      "id": "proba-1.2-q",
+      "kind": "question",
+      "prompt": "Întrebare de probă: alege varianta B.",
+      "options": [
+        "Varianta A",
+        "Varianta B",
+        "Varianta C"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "placeholder"
+        }
+      ]
+    }
+  ]
+}

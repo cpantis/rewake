@@ -1,0 +1,197 @@
+// Testează dist/ într-un browser real, cu antetele din vercel.json. Rulează întâi `npm run build`.
+import assert from 'node:assert/strict';
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { createServer } from 'node:http';
+import { tmpdir } from 'node:os';
+import { extname, join, normalize } from 'node:path';
+import { chromium } from 'playwright-core';
+
+const OUT = 'e2e/output';
+mkdirSync(OUT, { recursive: true });
+const rules = JSON.parse(readFileSync('vercel.json', 'utf8')).headers.map((r) => ({ re: new RegExp(`^${r.source}$`), headers: r.headers }));
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2' };
+
+async function serve(dir) {
+  const server = createServer((req, res) => {
+    const path = new URL(req.url, 'http://x').pathname;
+    try {
+      const file = normalize(path === '/' ? '/index.html' : path);
+      const body = readFileSync(join(dir, file));
+      if (TYPES[extname(file)]) res.setHeader('Content-Type', TYPES[extname(file)]);
+      for (const r of rules) if (r.re.test(path)) for (const { key, value } of r.headers) res.setHeader(key, value);
+      res.end(body);
+    } catch { res.writeHead(404).end(); }
+  });
+  await new Promise((ok) => server.listen(0, '127.0.0.1', ok));
+  return { url: `http://127.0.0.1:${server.address().port}/`, close: () => { server.closeAllConnections(); server.close(); } };
+}
+
+const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH ?? '/opt/pw-browsers/chromium' });
+const main = await serve('dist');
+const phone = { viewport: { width: 360, height: 740 }, deviceScaleFactor: 2, hasTouch: true, isMobile: true };
+const desktop = { viewport: { width: 1280, height: 860 }, deviceScaleFactor: 2 };
+
+async function open(options, url = main.url) {
+  const context = await browser.newContext({ locale: 'ro-RO', ...options });
+  context.setDefaultTimeout(8000);
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(String(e)));
+  page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+  await page.goto(url);
+  return { context, page, errors, done: async () => { assert.deepEqual(errors, []); await context.close(); } };
+}
+const go = async (page, hash) => { await page.evaluate((h) => { location.hash = h; }, hash); };
+const saved = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('rewake.progress.v1')));
+/** Citește feedul ca un om: fiecare final de card stă pe ecran până e numărat. */
+async function readAll(page) {
+  for (const id of await page.locator('.card:not(.card-question)').evaluateAll((els) => els.map((e) => e.dataset.card))) {
+    await page.locator(`[data-end="${id}"]`).evaluate((e) => e.scrollIntoView({ block: 'center' }));
+    await page.waitForFunction((k) => JSON.parse(localStorage.getItem('rewake.progress.v1') ?? '{"seen":{}}').seen[k], id);
+  }
+}
+const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/exercitii', '#/recapitulare', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/progres', '#/nu-exista'];
+
+const tests = {
+  async 'toate ecranele, fără depășire la 360 px și pe desktop'() {
+    await Promise.all([[phone, '360'], [desktop, 'desktop']].map(async ([device, name]) => {
+      const { page, done } = await open(device);
+      await page.getByText('merge acum și fără internet').waitFor();
+      await page.getByRole('button', { name: 'OK' }).click();
+      for (const route of ROUTES) {
+        await go(page, route);
+        await page.locator('h1').waitFor();
+        const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+        assert.ok(over <= 0, `${route} depășește cu ${over}px la ${name}`);
+        const small = await page.evaluate(() => [...document.querySelectorAll('button:not(#skip), nav a, .rows a')]
+          .filter((e) => e.offsetParent && e.getBoundingClientRect().height < 44).map((e) => e.textContent));
+        assert.deepEqual(small, [], `ținte prea mici pe ${route}`);
+        const file = route.replace(/\W+/g, '-').replace(/^-|-$/g, '') || 'acasa';
+        await page.evaluate(() => document.fonts.ready);
+        await page.screenshot({ path: `${OUT}/${name}-${file}.png` });
+      }
+      await done();
+    }));
+  },
+
+  async 'sesiune: citit, răspuns greșit, final, prelungire, ziua următoare'() {
+    const context = await browser.newContext(phone);
+    context.setDefaultTimeout(8000);
+    const page = await context.newPage();
+    await page.clock.install({ time: new Date('2026-12-28T10:00:00') });
+    const ticking = setInterval(() => page.clock.runFor(200).catch(() => {}), 100);
+    await page.goto(main.url);
+    await readAll(page);
+    assert.equal((await saved(page)).day.seen, 8);
+    await page.getByRole('heading', { name: 'Gata pe azi' }).waitFor();
+    const first = page.locator('.card-question').first();
+    await first.getByRole('button', { name: 'Varianta A' }).click();
+    await first.getByText('Răspunsul este: Varianta B').waitFor();
+    await first.screenshot({ path: `${OUT}/360-raspuns-gresit.png` });
+    await page.getByRole('button', { name: 'Mai vreau o sesiune' }).click();
+    await page.getByRole('heading', { name: 'Ai ajuns la zi' }).waitFor();
+    const ids = await page.locator('[data-card]').evaluateAll((e) => e.map((x) => x.dataset.card));
+    assert.equal(new Set(ids).size, ids.length, 'carduri dublate după prelungire');
+    clearInterval(ticking);
+    await page.clock.setFixedTime(new Date('2026-12-29T08:00:00'));
+    await page.reload();
+    assert.equal(await page.locator('.card .tag').first().textContent(), 'De reluat');
+    await context.close();
+  },
+
+  async 'offline după prima deschidere'() {
+    const site = await serve('dist');
+    const { context, page } = await open(phone, site.url);
+    await page.getByText('merge acum și fără internet').waitFor();
+    site.close(); // serverul chiar nu mai există
+    await context.setOffline(true);
+    await page.reload();
+    await page.locator('.card').first().waitFor();
+    await go(page, '#/lectie/1.2');
+    await page.getByRole('heading', { level: 1, name: /1\.2/ }).waitFor();
+    assert.ok(await page.evaluate(() => document.fonts.load('16px "Atkinson Hyperlegible Next Variable"', 'aș').then((f) => f.length > 0)));
+    await page.screenshot({ path: `${OUT}/360-offline.png` });
+    await context.close();
+  },
+
+  async 'versiune nouă fără pierderea progresului'() {
+    const dir = mkdtempSync(join(tmpdir(), 'rewake-'));
+    cpSync('dist', dir, { recursive: true });
+    const site = await serve(dir);
+    const { page, done } = await open(phone, site.url);
+    await page.getByText('merge acum și fără internet').waitFor();
+    await page.getByRole('button', { name: 'OK' }).click();
+    await page.locator('.card-question').first().getByRole('button', { name: 'Varianta B' }).click();
+    const before = await saved(page);
+    const html = readFileSync(join(dir, 'index.html'), 'utf8');
+    writeFileSync(join(dir, 'index.html'), html.replace('<html ', '<html data-v="2" '));
+    const sw = readFileSync(join(dir, 'sw.js'), 'utf8');
+    const changed = sw.replace(/(url:\s*"index\.html",\s*revision:\s*")\w+|(revision:\s*")\w+(",\s*url:\s*"index\.html")/, (_m, a, b, c) => (a ? `${a}v2` : `${b}v2${c}`));
+    assert.notEqual(changed, sw);
+    writeFileSync(join(dir, 'sw.js'), changed);
+    await page.reload();
+    await page.getByRole('button', { name: 'Actualizează' }).click();
+    await page.locator('html[data-v="2"]').waitFor({ state: 'attached' });
+    assert.deepEqual((await saved(page)).reviews, before.reviews);
+    await done();
+    site.close();
+    rmSync(dir, { recursive: true });
+  },
+
+  async 'export, import, fișier greșit, ștergere'() {
+    const { page, done } = await open(desktop);
+    await page.locator('.card-question').first().getByRole('button', { name: 'Varianta B' }).click();
+    const before = await saved(page);
+    await go(page, '#/progres');
+    const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Exportă progresul' }).click()]);
+    const file = await download.path();
+    page.on('dialog', (d) => d.accept());
+    await page.getByRole('button', { name: 'Șterge progresul' }).click();
+    assert.deepEqual((await saved(page)).reviews, {});
+    const input = page.getByLabel('Importă dintr-un fișier');
+    await input.setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{"a":1}') });
+    await page.getByText('nu este un export Rewake valid').waitFor();
+    await input.setInputFiles({ name: 'p.json', mimeType: 'application/json', buffer: readFileSync(file) });
+    await page.getByText('Progres importat').waitFor();
+    assert.deepEqual(await saved(page), before);
+    await done();
+  },
+
+  async 'tastatură'() {
+    const { page, done } = await open(desktop);
+    const focused = () => page.evaluate(() => document.activeElement.textContent);
+    await page.keyboard.press('Tab');
+    assert.equal(await focused(), 'Sari la conținut');
+    await page.keyboard.press('Enter');
+    assert.equal(await focused(), 'Azi');
+    const more = page.getByRole('button', { name: 'Mai mult' }).first();
+    for (let i = 0; i < 6 && !(await more.evaluate((e) => e === document.activeElement)); i++) await page.keyboard.press('Tab');
+    await page.keyboard.press('Enter');
+    assert.equal(await focused(), 'Mai puțin');
+    assert.ok(await page.locator('.more').first().isVisible());
+    await page.screenshot({ path: `${OUT}/desktop-mai-mult.png` });
+    await done();
+  },
+
+  async 'manifest instalabil, temă deschisă și pe telefon întunecat'() {
+    const { context, page, done } = await open({ ...phone, colorScheme: 'dark' });
+    assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).backgroundColor), 'rgb(233, 237, 234)');
+    await page.getByText('merge acum și fără internet').waitFor();
+    const cdp = await context.newCDPSession(page);
+    const { errors } = await cdp.send('Page.getAppManifest');
+    assert.deepEqual(errors, []);
+    const { installabilityErrors } = await cdp.send('Page.getInstallabilityErrors');
+    // Contextele de test sunt mereu incognito; orice altă eroare este reală.
+    assert.deepEqual(installabilityErrors.map((e) => e.errorId).filter((e) => e !== 'in-incognito'), []);
+    await done();
+  },
+};
+
+const results = await Promise.all(Object.entries(tests).map(async ([name, run]) => {
+  const start = Date.now();
+  try { await run(); return { name, ms: Date.now() - start }; } catch (error) { return { name, ms: Date.now() - start, error }; }
+}));
+await browser.close();
+main.close();
+for (const r of results) console.log(`${r.error ? 'PICAT' : 'OK   '} ${r.name} (${r.ms} ms)${r.error ? `\n${r.error.stack}` : ''}`);
+process.exit(results.some((r) => r.error) ? 1 : 0);
