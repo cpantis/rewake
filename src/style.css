@@ -144,3 +144,10 @@ input[type='file']::file-selector-button { margin-right: 12px; }
 @media (min-width: 900px) and (max-width: 1100px) { main { margin-left: 264px; } }
 .sources { gap: 16px; }
 .sources a { font-weight: 650; }
+.goal { padding: 4px 16px; }
+.job { border-top: 1px solid var(--line); padding-top: 12px; }
+.formula { font-size: 1.0625rem; }
+.solve-button { border-color: var(--copper); color: var(--copper); }
+.solve-button:hover { background: var(--copper-soft); }
+.card-exercise .badge { background: var(--copper); }
+@media (min-width: 640px) { .goal { padding-inline: 0; } }

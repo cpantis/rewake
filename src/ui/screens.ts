@@ -1,5 +1,5 @@
 import { content, gaps, lessonTitle } from '../content/index.ts';
-import type { Card } from '../content/schema.ts';
+import type { Card, Lesson } from '../content/schema.ts';
 import { buildFeed, dueQuestions, isDone, lessonProgress, nextLesson } from '../feed.ts';
 import { emptyProgress, extendSession, forDay, markSeen, parseProgress, recordAnswer } from '../progress.ts';
 import { getProgress, setProgress, storageFailed, today, update } from '../store.ts';
@@ -17,6 +17,8 @@ const card = (c: Card, lessonId: string, review = false): HTMLElement =>
     lessonId, review, claims, sources, lessonTitle: lessonTitle(lessonId),
     onAnswer: (id, correct) => update((p, d) => recordAnswer(p, id, correct, d)),
   });
+
+const goal = (l: Lesson | undefined): HTMLElement | null => (l?.goal ? h('p', { class: 'goal' }, h('strong', {}, 'La final vei ști: '), l.goal) : null);
 
 const empty = (text: string): HTMLElement => h('p', { class: 'panel empty' }, text);
 const meter = (done: number, total: number, label: string): HTMLElement =>
@@ -39,7 +41,12 @@ export function home(): Screen {
     const feed = buildFeed(content.lessons, getProgress(), today());
     // La prelungire, cardurile încă necitite sunt deja pe ecran.
     const shown = new Set([...list.querySelectorAll<HTMLElement>('[data-card]')].map((e) => e.dataset.card));
-    const added = feed.items.filter((i) => !shown.has(i.card.id)).map((i) => card(i.card, i.lessonId, i.review));
+    const added = feed.items.filter((i) => !shown.has(i.card.id)).flatMap((i) => {
+      const el = card(i.card, i.lessonId, i.review);
+      const l = content.lessons.find((x) => x.id === i.lessonId);
+      const intro = !i.review && l?.cards[0] === i.card ? goal(l) : null;
+      return intro ? [intro, el] : [el];
+    });
     const more = h('button', { type: 'button', class: 'primary', onclick: () => {
       update(extendSession);
       end.remove();
@@ -51,7 +58,7 @@ export function home(): Screen {
           h('a', { class: 'button', href: '#/module' }, 'Vezi modulele'));
     list.append(...added, end);
     refreshCount();
-    if (focus) (added[0]?.querySelector('h2') ?? end.querySelector('h2'))?.focus();
+    if (focus) (added.find((e) => e.dataset.card)?.querySelector('h2') ?? end.querySelector('h2'))?.focus();
     stop();
     stop = watchSeen(list, (id) => { update((p, d) => markSeen(p, id, d)); refreshCount(); });
   };
@@ -90,12 +97,17 @@ export function lesson(id: string): Screen | null {
   const i = all.findIndex((l) => l.id === id);
   const meta = all[i];
   if (!meta) return null;
-  const cards = content.lessons.find((l) => l.id === id)?.cards;
+  const written = content.lessons.find((l) => l.id === id);
+  const cards = written?.cards;
   const list = h('div', { class: 'feed' }, ...(cards?.map((c) => card(c, id)) ?? [empty('Conținut în lucru')]));
   const link = (l: typeof meta | undefined, label: string) => l ? h('a', { class: 'button', href: `#/lectie/${l.id}` }, `${label}: ${l.id}`) : h('span');
   return {
     title: `${id} ${meta.title}`,
-    body: [list, h('nav', { class: 'pager', 'aria-label': 'Lecții vecine' }, link(all[i - 1], 'Înapoi'), link(all[i + 1], 'Înainte'))],
+    body: [
+      ...(written?.status === 'draft' ? [h('p', { class: 'meta' }, 'Ciornă: textul așteaptă verificarea ta.')] : []),
+      ...[goal(written)].filter((e) => e !== null),
+      list, h('nav', { class: 'pager', 'aria-label': 'Lecții vecine' }, link(all[i - 1], 'Înapoi'), link(all[i + 1], 'Înainte')),
+    ],
     mounted: () => watchSeen(list, (c) => update((p, d) => markSeen(p, c, d))),
   };
 }

@@ -42,6 +42,13 @@ async function open(options, url = main.url) {
   return { context, page, errors, done: async () => { assert.deepEqual(errors, []); await context.close(); } };
 }
 const go = async (page, hash) => { await page.evaluate((h) => { location.hash = h; }, hash); };
+const lessons = ['1.1', '1.2'].map((id) => JSON.parse(readFileSync(`content/lessons/${id}.json`, 'utf8')));
+const allCards = lessons.flatMap((l) => l.cards);
+/** Prima întrebare din feed și textele ei, citite din conținut. */
+const Q = allCards.find((c) => c.kind === 'question');
+const RIGHT = Q.options[Q.answer];
+const WRONG = Q.options[(Q.answer + 1) % Q.options.length];
+const option = (page, name) => page.locator('.card-question').first().getByRole('button', { name });
 const saved = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('rewake.progress.v1')));
 /** Citește feedul ca un om: fiecare final de card stă pe ecran până e numărat. */
 async function readAll(page) {
@@ -85,13 +92,19 @@ const tests = {
     assert.equal((await saved(page)).day.seen, 8);
     await page.getByRole('heading', { name: 'Gata pe azi' }).waitFor();
     const first = page.locator('.card-question').first();
-    await first.getByRole('button', { name: 'Varianta A' }).click();
-    await first.getByText('Răspunsul este: Varianta B').waitFor();
+    await first.getByRole('button', { name: WRONG }).click();
+    await first.getByText(`Răspunsul este: ${RIGHT}`).waitFor();
     await first.screenshot({ path: `${OUT}/360-raspuns-gresit.png` });
-    await page.getByRole('button', { name: 'Mai vreau o sesiune' }).click();
+    // Încă o sesiune, apoi încă una, până la ultimul card scris.
+    const total = allCards.filter((c) => c.kind !== 'question').length;
+    for (let left = total - 8; left > 0; left -= 8) {
+      await page.getByRole('button', { name: 'Mai vreau o sesiune' }).click();
+      await readAll(page);
+    }
     await page.getByRole('heading', { name: 'Ai ajuns la zi' }).waitFor();
     const ids = await page.locator('[data-card]').evaluateAll((e) => e.map((x) => x.dataset.card));
     assert.equal(new Set(ids).size, ids.length, 'carduri dublate după prelungire');
+    assert.equal(ids.length, allCards.length, 'nu au apărut toate cardurile');
     clearInterval(ticking);
     await page.clock.setFixedTime(new Date('2026-12-29T08:00:00'));
     await page.reload();
@@ -121,7 +134,7 @@ const tests = {
     const { page, done } = await open(phone, site.url);
     await page.getByText('merge acum și fără internet').waitFor();
     await page.getByRole('button', { name: 'OK' }).click();
-    await page.locator('.card-question').first().getByRole('button', { name: 'Varianta B' }).click();
+    await option(page, RIGHT).click();
     const before = await saved(page);
     const html = readFileSync(join(dir, 'index.html'), 'utf8');
     writeFileSync(join(dir, 'index.html'), html.replace('<html ', '<html data-v="2" '));
@@ -140,7 +153,7 @@ const tests = {
 
   async 'export, import, fișier greșit, ștergere'() {
     const { page, done } = await open(desktop);
-    await page.locator('.card-question').first().getByRole('button', { name: 'Varianta B' }).click();
+    await option(page, RIGHT).click();
     const before = await saved(page);
     await go(page, '#/progres');
     const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Exportă progresul' }).click()]);
@@ -170,6 +183,25 @@ const tests = {
     assert.equal(await focused(), 'Mai puțin');
     assert.ok(await page.locator('.more').first().isVisible());
     await page.screenshot({ path: `${OUT}/desktop-mai-mult.png` });
+    await done();
+  },
+
+  async 'lecție reală: scheme, sursă, rezolvare ascunsă, exemplu calculat'() {
+    const { page, done } = await open(phone);
+    for (const l of lessons) {
+      await go(page, `#/lectie/${l.id}`);
+      await page.getByRole('heading', { level: 1, name: l.id }).waitFor();
+      await page.getByText('La final vei ști').waitFor();
+      const solve = page.getByRole('button', { name: 'Arată rezolvarea' });
+      assert.equal(await page.locator('.card-exercise .more').isVisible(), false);
+      await solve.click();
+      for (const b of await page.getByRole('button', { name: 'Mai mult' }).all()) await b.scrollIntoViewIfNeeded();
+      while (await page.getByRole('button', { name: 'Mai mult' }).count()) await page.getByRole('button', { name: 'Mai mult' }).first().click();
+      await page.waitForFunction(() => [...document.images].every((i) => i.complete && i.naturalWidth > 0));
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
+      await page.screenshot({ path: `${OUT}/360-lectie-${l.id}-deschisa.png`, fullPage: true });
+    }
+    await page.getByText('Tensiunea ei este 9 V').waitFor();
     await done();
   },
 

@@ -31,6 +31,7 @@ function renderBlock(block: Block, ctx: CardContext): HTMLElement {
     case 'placeholder': return h('p', { class: 'placeholder' }, 'Conținut în lucru');
     case 'analogy': return h('p', { class: 'marked' }, h('strong', {}, 'Analogie. '), block.text);
     case 'example': return h('p', { class: 'marked' }, h('strong', {}, 'Exemplu cu valori alese. '), exampleText(block));
+    case 'job': return h('p', { class: 'job' }, h('strong', {}, 'La job. '), block.text);
     case 'safety': return h('p', {}, block.text);
     case 'claim': {
       const claim = ctx.claims.get(block.claimId);
@@ -72,7 +73,7 @@ function renderQuestion(card: Question, ctx: CardContext, titleId: string): HTML
 export function renderCard(card: Card, ctx: CardContext): HTMLElement {
   const titleId = nextId();
   const title = h('h2', { id: titleId, tabindex: '-1' }, card.kind === 'question' ? card.prompt : card.title);
-  const tag = card.kind === 'question' ? (ctx.review ? 'De reluat' : 'Întrebare') : card.kind === 'safety' ? 'Siguranță' : null;
+  const tag = card.kind === 'question' ? (ctx.review ? 'De reluat' : 'Întrebare') : card.kind === 'exercise' ? 'Exercițiu' : card.kind === 'safety' ? 'Siguranță' : null;
   const el = h('article', { class: `card card-${card.kind}`, 'aria-labelledby': titleId, 'data-card': card.id },
     h('header', { class: 'card-head' },
       h('span', { class: 'badge', 'aria-hidden': 'true' }, ctx.lessonId),
@@ -82,6 +83,10 @@ export function renderCard(card: Card, ctx: CardContext): HTMLElement {
 
   if (card.kind === 'question') el.append(...renderQuestion(card, ctx, titleId));
   if (card.kind === 'safety') el.append(...card.body.map((b) => renderBlock(b, ctx)));
+  if (card.kind === 'exercise') {
+    el.append(h('p', {}, card.prompt),
+      ...disclosure('Arată rezolvarea', 'Ascunde rezolvarea', 'solve-button', h('div', { class: 'more' }, ...card.solution.map((b) => renderBlock(b, ctx)))));
+  }
   if (card.kind === 'learn') {
     el.append(...card.teaser.map((b) => renderBlock(b, ctx)));
     if (card.figure?.type === 'svg') el.append(h('img', { class: 'figure', src: card.figure.src, alt: card.figure.alt }));

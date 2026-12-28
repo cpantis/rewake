@@ -1,68 +1,265 @@
 {
   "id": "1.2",
   "status": "draft",
+  "goal": "ce sunt tensiunea, curentul și rezistența și de ce un circuit întrerupt nu funcționează.",
   "cards": [
     {
-      "id": "proba-1.2-1",
+      "id": "1.2-k-circuit",
       "kind": "learn",
-      "title": "Card de probă 1",
+      "title": "Circuitul este o buclă",
       "teaser": [
         {
-          "type": "placeholder"
-        }
-      ],
-      "more": [
-        {
-          "type": "placeholder"
+          "type": "claim",
+          "claimId": "1.2-circuit"
         }
       ],
       "figure": {
-        "type": "placeholder"
-      }
-    },
-    {
-      "id": "proba-1.2-2",
-      "kind": "learn",
-      "title": "Card de probă 2",
-      "teaser": [
-        {
-          "type": "placeholder"
-        }
-      ],
+        "type": "svg",
+        "src": "/figures/1.2-inchis.svg",
+        "alt": "Schemă cu o baterie și un bec legate într-o buclă închisă. Becul luminează.",
+        "claimIds": [
+          "1.2-circuit"
+        ]
+      },
       "more": [
         {
-          "type": "placeholder"
+          "type": "claim",
+          "claimId": "1.2-intrerupere"
         }
       ]
     },
     {
-      "id": "proba-1.2-3",
+      "id": "1.2-k-curent",
       "kind": "learn",
-      "title": "Card de probă 3",
+      "title": "Curentul: ce curge",
       "teaser": [
         {
-          "type": "placeholder"
+          "type": "claim",
+          "claimId": "1.2-curent"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-amper"
         }
       ],
       "more": [
         {
-          "type": "placeholder"
+          "type": "claim",
+          "claimId": "1.2-la-fel"
         }
       ]
     },
     {
-      "id": "proba-1.2-q",
+      "id": "1.2-k-tensiune",
+      "kind": "learn",
+      "title": "Tensiunea: ce împinge",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.2-tensiune"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-relativa"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.2-volti"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca diferența de înălțime dintre un rezervor și robinet: contează diferența, nu un singur loc."
+        }
+      ]
+    },
+    {
+      "id": "1.2-q-relativa",
       "kind": "question",
-      "prompt": "Întrebare de probă: alege varianta B.",
+      "prompt": "Un coleg scrie în raport: „am măsurat tensiunea în punctul A”. Ce lipsește?",
       "options": [
-        "Varianta A",
-        "Varianta B",
-        "Varianta C"
+        "Culoarea firului",
+        "Punctul față de care a măsurat",
+        "Nimic, un punct este suficient"
       ],
       "answer": 1,
       "explanation": [
         {
-          "type": "placeholder"
+          "type": "claim",
+          "claimId": "1.2-relativa"
+        }
+      ]
+    },
+    {
+      "id": "1.2-k-rezistenta",
+      "kind": "learn",
+      "title": "Rezistența: ce se opune",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.2-rezistenta"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-ohmi"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.2-materiale"
+        }
+      ]
+    },
+    {
+      "id": "1.2-k-legatura",
+      "kind": "learn",
+      "title": "Cum se leagă între ele",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.2-depinde"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Ca apa într-o țeavă: presiunea este tensiunea, debitul este curentul, îngustarea este rezistența."
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce mărimi măsurăm cel mai des pe stand?"
+        }
+      ]
+    },
+    {
+      "id": "1.2-k-open",
+      "kind": "learn",
+      "title": "Open sau short",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.2-open"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-short"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-short-pericol"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/1.2-intrerupt.svg",
+        "alt": "Aceeași schemă cu baterie și bec, dar cu un fir întrerupt. Becul este stins.",
+        "claimIds": [
+          "1.2-open",
+          "1.2-intrerupere"
+        ]
+      }
+    },
+    {
+      "id": "1.2-q-rupt",
+      "kind": "question",
+      "prompt": "Un fir din circuitul unui bec s-a rupt. Ce se întâmplă?",
+      "options": [
+        "Becul luminează mai slab",
+        "Se stinge doar dacă firul rupt este lângă bec",
+        "Becul se stinge, oriunde ar fi ruptura"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.2-intrerupere"
+        }
+      ]
+    },
+    {
+      "id": "1.2-k-volt",
+      "kind": "learn",
+      "title": "Ce înseamnă un volt",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.2-volt"
+        },
+        {
+          "type": "example",
+          "text": "O baterie dă {W} J de energie pentru {Q} C de sarcină. Tensiunea ei este {=}.",
+          "claimId": "1.2-volt",
+          "inputs": {
+            "W": 36,
+            "Q": 4
+          },
+          "unit": "V"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.2-coulomb"
+        }
+      ]
+    },
+    {
+      "id": "1.2-k-sens",
+      "kind": "learn",
+      "title": "În ce sens curge curentul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.2-conventional"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-electroni"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.2-la-fel-de-bun"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul ce notație apare în schemele voastre."
+        }
+      ]
+    },
+    {
+      "id": "1.2-e-bec",
+      "kind": "exercise",
+      "title": "Rupe firul, pe hârtie",
+      "prompt": "Desenează o baterie, un bec și firele dintre ele. Șterge o bucată de fir. Mai luminează becul? Unde apare acum toată tensiunea bateriei?",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "1.2-intrerupere"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-ruptura"
+        }
+      ]
+    },
+    {
+      "id": "1.2-q-amper",
+      "kind": "question",
+      "prompt": "Ce se măsoară în amperi?",
+      "options": [
+        "Curentul",
+        "Tensiunea",
+        "Rezistența"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.2-amper"
         }
       ]
     }

@@ -7,7 +7,10 @@ export interface Formula {
 }
 
 /** Cheia este id-ul afirmației care citează formula. Fiecare are cazuri de test în tests/formula-cases.ts. */
-export const formulas: Record<string, Formula> = {};
+export const formulas: Record<string, Formula> = {
+  // 1 volt = 1 joule pe 1 coulomb. W: energia în J, Q: sarcina în C.
+  '1.2-volt': { params: ['W', 'Q'], compute: ({ W, Q }) => W! / Q! },
+};
 
 const format = (n: number): string => new Intl.NumberFormat('ro-RO', { maximumSignificantDigits: 4, useGrouping: false }).format(n);
 

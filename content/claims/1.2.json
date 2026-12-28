@@ -1,0 +1,192 @@
+[
+  {
+    "id": "1.2-circuit",
+    "text": "Un circuit este o buclă neîntreruptă de material conductor, prin care electronii pot curge continuu.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "section": "Vol. I, cap. 1, Electric circuits",
+    "quote": "A circuit is an unbroken loop of conductive material that allows electrons to flow through continuously without beginning or end.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-intrerupere",
+    "text": "O întrerupere, oriunde ar fi, oprește curgerea electronilor în tot circuitul.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "section": "Vol. I, cap. 1, Electric circuits",
+    "quote": "Any break, anywhere in a circuit prevents electron flow throughout the circuit.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-curent",
+    "text": "Mișcarea continuă a electronilor liberi prin conductoarele unui circuit se numește curent (current).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Vol. I, cap. 2, How voltage, current, and resistance relate",
+    "quote": "This continuous movement of free electrons through the conductors of a circuit is called a current",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-amper",
+    "text": "Curentul se măsoară în amperi și se notează cu I.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Vol. I, cap. 2, How voltage, current, and resistance relate",
+    "quote": "Current measured in amps, symbolized by the letter \"I\".",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-tensiune",
+    "text": "Forța care pune electronii în mișcare într-un circuit se numește tensiune (voltage).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Vol. I, cap. 2, How voltage, current, and resistance relate",
+    "quote": "The force motivating electrons to \"flow\" in a circuit is called voltage.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-volti",
+    "text": "Tensiunea se măsoară în volți și se notează cu E sau V.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Vol. I, cap. 2, How voltage, current, and resistance relate",
+    "quote": "Voltage measured in volts, symbolized by the letters \"E\" or \"V\".",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-ohmi",
+    "text": "Rezistența se măsoară în ohmi și se notează cu R.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Vol. I, cap. 2, How voltage, current, and resistance relate",
+    "quote": "Resistance measured in ohms, symbolized by the letter \"R\".",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-depinde",
+    "text": "Cât curent trece depinde de tensiunea disponibilă și de rezistența din circuit.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Vol. I, cap. 2, How voltage, current, and resistance relate",
+    "quote": "The amount of current in a circuit depends on the amount of voltage available to motivate the electrons, and also the amount of resistance",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-coulomb",
+    "text": "Coulombul este unitatea pentru sarcina electrică, proporțională cu numărul de electroni.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Vol. I, cap. 2, How voltage, current, and resistance relate",
+    "quote": "the coulomb, which is a measure of electric charge proportional to the number of electrons in an imbalanced state",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-volt",
+    "text": "1 volt înseamnă 1 joule de energie potențială electrică pentru 1 coulomb de sarcină.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Vol. I, cap. 2, How voltage, current, and resistance relate",
+    "quote": "1 volt is equal to 1 joule of electric potential energy per (divided by) 1 coulomb of charge",
+    "checkedAt": "2026-12-28",
+    "formula": "1 volt is equal to 1 joule of electric potential energy per (divided by) 1 coulomb of charge"
+  },
+  {
+    "id": "1.2-relativa",
+    "text": "Tensiunea se măsoară mereu între două puncte.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "section": "Vol. I, cap. 1, Voltage and current",
+    "quote": "Voltage, as an expression of potential energy, is always relative between two locations, or points.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-la-fel",
+    "text": "Într-un singur circuit, curentul este același în orice punct.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "section": "Vol. I, cap. 1, Voltage and current",
+    "quote": "the amount of flow throughout a single circuit will be the same at any point",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-ruptura",
+    "text": "Dacă circuitul se întrerupe, toată tensiunea sursei apare între capetele întreruperii.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "section": "Vol. I, cap. 1, Voltage and current",
+    "quote": "If a circuit containing a voltage source is broken, the full voltage of that source will appear across the points of the break.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-rezistenta",
+    "text": "Rezistența (resistance) arată cât de mult se opune ceva curentului electric.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "section": "Vol. I, cap. 1, Resistance",
+    "quote": "Resistance is the measure of opposition to electric current.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-materiale",
+    "text": "Conductoarele au rezistență mică, iar izolatoarele au rezistență foarte mare.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "section": "Vol. I, cap. 1, Resistance",
+    "quote": "It can be said that conductors have low resistance and insulators have very high resistance.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-open",
+    "text": "Open circuit: calea electronilor este întreruptă undeva.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "section": "Vol. I, cap. 1, Resistance",
+    "quote": "An open circuit is one where the continuity has been broken by an interruption in the path for electrons to flow.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-short",
+    "text": "Short circuit (scurtcircuit): circuitul opune curentului o rezistență foarte mică sau deloc.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "section": "Vol. I, cap. 1, Resistance",
+    "quote": "A short circuit is an electric circuit offering little or no resistance to the flow of electrons.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-short-pericol",
+    "text": "La surse de tensiune mare, scurtcircuitele sunt periculoase: curenții mari pot degaja multă căldură.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "section": "Vol. I, cap. 1, Resistance",
+    "quote": "Short circuits are dangerous with high voltage power sources because the high currents encountered can cause large amounts of heat energy to be released.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-conventional",
+    "text": "Cei mai mulți ingineri desenează curentul în sens convențional (conventional flow).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "section": "Vol. I, cap. 1, Conventional versus electron flow",
+    "quote": "You will find conventional flow notation followed by most electrical engineers, and illustrated in most engineering textbooks.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-electroni",
+    "text": "Notația electron flow urmează mișcarea reală a electronilor prin circuit.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "section": "Vol. I, cap. 1, Conventional versus electron flow",
+    "quote": "In electron flow notation, we follow the actual motion of electrons in the circuit",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-la-fel-de-bun",
+    "text": "La analiza circuitelor poți folosi oricare variantă, cu același succes.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "section": "Vol. I, cap. 1, Conventional versus electron flow",
+    "quote": "You may follow an imagined direction of current (conventional flow) or the actual (electron flow) with equal success insofar as circuit analysis is concerned.",
+    "checkedAt": "2026-12-28"
+  }
+]

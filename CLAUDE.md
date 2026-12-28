@@ -61,9 +61,10 @@ Fiecare afirmație are: id, textul în română, sourceId, url, secțiunea, quot
 - `content/modules.json`: modulele și titlurile lecțiilor. `content/lessons/<id>.json`: cardurile unei lecții. `content/claims/*.json`: afirmațiile din Regula 2. Schema: `src/content/schema.ts`.
 - `content/source-pages.json`: paginile de descărcat. `content/sources.json`: metadatele și starea fiecărei surse. O sursă `propusă` nu se folosește până nu o aprob eu.
 - `npm run fetch-sources` descarcă textul brut și notează amprentele în `content/source-fingerprints.json`. Paginile refuzate ajung în `content/blocked.md`; nu le ocoli.
-- Textele dintr-un card sunt blocuri: `claim`, `analogy`, `example`, `safety` sau `placeholder`. Nu există bloc de text liber.
+- Textele dintr-un card sunt blocuri: `claim`, `analogy`, `example`, `job` („La job”: legătura cu munca și întrebări pentru mentor, fără numere), `safety` sau `placeholder`. Nu există bloc de text liber.
 - `npm run verify` aplică regulile din `src/content/verify.ts` pe textul brut și scrie `content/verify-report.json`. Rulează-l după orice schimbare de conținut și include raportul în commit; altfel build-ul pică.
 - La PDF-uri, `section` conține „pagina N”, numărul paginii din fișier. În română scrii 1000, nu 1.000.
 - O formulă are cod în `src/formulas.ts` și minimum trei cazuri în `tests/formula-cases.ts`, dintre care unul limită. Exemplele calculate folosesc `claimId`, `inputs` și `{=}`.
 - `humanCheckedAt` se completează doar după ce eu confirm că am comparat formula cu imaginea din sursă. Nu îl completezi din proprie inițiativă.
 - `npm run dev`, `npm test`, `npm run build` (validează conținutul), `npm run test:e2e` (după build: offline, 360 px, desktop).
+- O lecție are `goal` („La final vei ști: …”), cel mult 250 de cuvinte de explicație, un card `exercise` și trei întrebări. Rămâne `draft` („Ciornă” în aplicație) până o confirm eu.

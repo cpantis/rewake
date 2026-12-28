@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1.1-doua-puncte",
+    "text": "Te poți electrocuta doar când atingi două puncte ale unui circuit și tensiunea (voltage) se aplică pe corpul tău.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Shock current path",
+    "quote": "Electric shock can only occur when contact is made between two points of a circuit; when voltage is applied across a victim's body.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-pasare",
+    "text": "De aceea păsările stau în siguranță pe firele de înaltă tensiune: ating circuitul într-un singur punct.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Shock current path",
+    "quote": "This is why birds can safely rest on high-voltage power lines without getting shocked: they make contact with the circuit at only one point.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-un-fir",
+    "text": "Când circuitul este legat la pământ, cine atinge un singur fir face contact între două puncte.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Shock current path",
+    "quote": "connected to earth ground, and so the person touching a single wire is actually making contact between two points in the circuit",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-curentul",
+    "text": "Curentul electric (current) este cel care arde țesuturile, blochează mușchii și produce fibrilația inimii.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Ohm's Law (again!)",
+    "quote": "It is electric current that burns tissue, freezes muscles, and fibrillates hearts.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-tensiune-mare",
+    "text": "O tensiune mai mare permite curenți mai mari, deci mai periculoși.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Ohm's Law (again!)",
+    "quote": "Higher voltage allows for the production of higher, more dangerous currents.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-bijuterii",
+    "text": "Bijuteriile din metal nu se poartă când lucrezi lângă circuite electrice.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Ohm's Law (again!)",
+    "quote": "Metal jewelry is definitely bad to wear when working around electric circuits.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-30v",
+    "text": "Orice tensiune de peste 30 V este considerată, în general, capabilă să producă curenți periculoși.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Ohm's Law (again!)",
+    "quote": "Any voltage above 30 is generally considered to be capable of delivering dangerous shock currents.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-tresarire",
+    "text": "Și o tensiune mică te poate face să tresari și să atingi ceva mai periculos din apropiere.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Ohm's Law (again!)",
+    "quote": "They may be enough to startle the victim, causing them to jerk back and contact something more dangerous in the near vicinity.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-umezeala",
+    "text": "Umezeala crește riscul de șoc, pentru că scade rezistența pielii.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Common sources of hazard",
+    "quote": "Wet conditions increase risk of electric shock by lowering skin resistance.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-opreste",
+    "text": "Dacă se poate, oprești alimentarea circuitului înainte de orice lucrare la el.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Safe practices",
+    "quote": "If at all possible, shut off the power to a circuit before performing any work on it.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-zes",
+    "text": "Zero Energy State: sistemul este asigurat, fără energie potențială care să rănească pe cineva la lucru.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Safe practices",
+    "quote": "When a circuit, device, or system has been secured so that no potential energy exists to harm someone working on it.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-toate",
+    "text": "Un sistem este considerat sigur doar după ce ai asigurat toate sursele de energie periculoasă.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Safe practices",
+    "quote": "You must secure all sources of harmful energy before a system may be considered safe to work on.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-arc",
+    "text": "Contează și energia care nu este electrică, de exemplu presiunea unui arc.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Safe practices",
+    "quote": "ridding it of any sort of potential or stored energy, including but not limited to: Dangerous voltage Spring pressure",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-lacat",
+    "text": "Lock-out: îți pui lacătul personal pe fiecare dispozitiv de deconectare care ține de lucrarea ta.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Safe practices",
+    "quote": "the worker places a personal padlock or combination lock on every energy disconnect device relevant to his or her task on that system",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-eticheta",
+    "text": "Tag-out: eticheta de pe lacăt spune ce se lucrează, cât durează și cine lucrează.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Safe practices",
+    "quote": "a tag is hung on every one of those locks describing the nature and duration of the work to be done, and who is",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-verifica",
+    "text": "După blocare verifici întotdeauna, cu un aparat, că circuitul este în Zero Energy State.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Safe practices",
+    "quote": "Always verify that a circuit has been secured in a Zero Energy State with test equipment after \"locking it out.\"",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-aparat",
+    "text": "Testezi și aparatul, înainte și după verificare.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Safe practices",
+    "quote": "Be sure to test your meter before and after checking the circuit to verify that it is working properly.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-urgenta",
+    "text": "Dacă cineva este inconștient sau prins de curent, primul lucru este să oprești alimentarea, de la întrerupător sau de la siguranța automată.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Emergency response",
+    "quote": "the very first thing to do is shut off the power by opening the appropriate disconnect switch or circuit breaker",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-nu-atinge",
+    "text": "Nu atinge victima cât timp este sub tensiune: te poți electrocuta și tu.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Emergency response",
+    "quote": "If someone touches another person being shocked, there may be enough voltage dropped across the body of the victim to shock the would-be rescuer",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-medic",
+    "text": "Victima are nevoie imediat de ajutor medical.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Emergency response",
+    "quote": "Victims need immediate medical response",
+    "checkedAt": "2026-12-28"
+  }
+]

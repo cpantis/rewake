@@ -7,4 +7,13 @@ export interface FormulaCase {
 }
 
 /** Cheia este id-ul afirmației. `npm run verify` le rulează: cel puțin trei, dintre care unul limită. */
-export const formulaCases: Record<string, FormulaCase[]> = {};
+export const formulaCases: Record<string, FormulaCase[]> = {
+  '1.2-volt': [
+    { inputs: { W: 1, Q: 1 }, expected: 1 },
+    // Exemplul din sursă: bateria de 9 V dă 9 J pentru fiecare coulomb.
+    { inputs: { W: 9, Q: 1 }, expected: 9 },
+    { inputs: { W: 36, Q: 4 }, expected: 9 },
+    { inputs: { W: 0, Q: 2 }, expected: 0, limit: true },
+    { inputs: { W: 5, Q: 0 }, expected: Infinity, limit: true },
+  ],
+};

@@ -48,6 +48,8 @@ export const blockSchema = z.discriminatedUnion('type', [
     unit: z.string().optional(),
   }),
   z.strictObject({ type: z.literal('safety'), text }),
+  // „La job”: legătura cu munca și întrebări pentru mentor. Nu afirmă nimic tehnic.
+  z.strictObject({ type: z.literal('job'), text }),
   placeholder,
 ]);
 
@@ -62,6 +64,7 @@ export const cardSchema = z.discriminatedUnion('kind', [
   z.strictObject({ id, kind: z.literal('learn'), title: text, teaser: blocks, figure: figureSchema.optional(), more: blocks.optional() }),
   // Fără `more`: siguranța se vede mereu întreagă.
   z.strictObject({ id, kind: z.literal('safety'), title: text, body: blocks }),
+  z.strictObject({ id, kind: z.literal('exercise'), title: text, prompt: text, solution: blocks }),
   z.strictObject({
     id,
     kind: z.literal('question'),
@@ -75,6 +78,8 @@ export const cardSchema = z.discriminatedUnion('kind', [
 export const lessonSchema = z.strictObject({
   id: lessonId,
   status: z.enum(['draft', 'published']),
+  /** Continuă „La final vei ști”. */
+  goal: text.optional(),
   cards: z.array(cardSchema).min(1),
 });
 

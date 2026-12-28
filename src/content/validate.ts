@@ -22,6 +22,7 @@ export function cardBlocks(card: Card): Block[] {
   switch (card.kind) {
     case 'learn': return [...card.teaser, ...(card.more ?? [])];
     case 'safety': return card.body;
+    case 'exercise': return card.solution;
     case 'question': return card.explanation;
   }
 }
@@ -61,6 +62,7 @@ export function validateContent(raw: unknown): string[] {
 
   for (const lesson of c.lessons) {
     if (!known.includes(lesson.id)) errors.push(`lecția ${lesson.id} nu apare în modules.json`);
+    if (lesson.status === 'published' && !lesson.goal) errors.push(`lecția ${lesson.id}: lipsește „La final vei ști”`);
     let run = 0;
     for (const card of lesson.cards) {
       run = card.kind === 'question' ? 0 : run + 1;
@@ -68,6 +70,7 @@ export function validateContent(raw: unknown): string[] {
         errors.push(`lecția ${lesson.id}: peste ${MAX_CARDS_WITHOUT_QUESTION} carduri fără întrebare, la ${card.id}`);
       }
       if (card.kind === 'question' && card.answer >= card.options.length) errors.push(`${card.id}: răspunsul corect nu există între variante`);
+      if (card.kind === 'exercise' && card.solution.some((b) => b.type === 'safety')) errors.push(`${card.id}: avertisment de siguranță ascuns în rezolvare`);
       if (card.kind === 'learn' && card.more?.some((b) => b.type === 'safety')) errors.push(`${card.id}: avertisment de siguranță ascuns sub „Mai mult”`);
       for (const b of cardBlocks(card)) {
         if (b.type === 'claim' && !claims.has(b.claimId)) errors.push(`${card.id}: afirmația ${b.claimId} nu există`);

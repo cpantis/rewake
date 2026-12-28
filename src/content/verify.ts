@@ -75,6 +75,7 @@ function checkCard(card: Card, claims: Map<string, Claim>, ctx: VerifyContext): 
   const blocks = cardBlocks(card);
   for (const b of blocks) {
     if (b.type === 'analogy' && numbersNotInQuote(b.text, []).length) out.push('analogie cu numere: numerele au nevoie de sursă');
+    if (b.type === 'job' && numbersNotInQuote(b.text, []).length) out.push('„La job” cu numere: numerele au nevoie de sursă');
     if (b.type === 'safety' && !PROJECT_SAFETY.includes(b.text)) out.push('text de siguranță care nu este regulă a proiectului și nu are citat');
     if (b.type === 'example') { const e = checkExample(b, ctx); if (e) out.push(e); }
   }
@@ -89,7 +90,7 @@ function checkCard(card: Card, claims: Map<string, Claim>, ctx: VerifyContext): 
   // Variantele greșite pot conține orice număr; titlul, întrebarea și răspunsul corect, nu.
   const free: [string, string | undefined][] = card.kind === 'question'
     ? [['întrebarea', card.prompt], ['răspunsul corect', card.options[card.answer]]]
-    : [['titlul', card.title], ['descrierea schemei', card.kind === 'learn' && card.figure?.type === 'svg' ? card.figure.alt : undefined]];
+    : [['titlul', card.title], ['cerința', card.kind === 'exercise' ? card.prompt : undefined], ['descrierea schemei', card.kind === 'learn' && card.figure?.type === 'svg' ? card.figure.alt : undefined]];
   for (const [name, text] of free) {
     const bad = text ? numbersNotInQuote(text, quotes) : [];
     if (bad.length) out.push(`${name} conține ${bad.join(', ')}, care nu apare în citatele cardului`);
@@ -149,6 +150,7 @@ export function verifyContent(raw: unknown, ctx: VerifyContext): Result {
     }
   }
   for (const l of c.lessons) {
+    if (l.goal && numbersNotInQuote(l.goal, []).length) issues.push({ rule: '7 text legat', where: `lecția ${l.id}`, message: '„La final vei ști” conține numere' });
     for (const card of l.cards) for (const message of checkCard(card, claims, ctx)) issues.push({ rule: '7 text legat', where: card.id, message });
   }
   for (const g of c.glossary) {

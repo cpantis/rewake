@@ -27,9 +27,9 @@ const withFormula = ctx({
 });
 const P = { type: 'placeholder' };
 const question = (extra = {}) => ({ id: 'q', kind: 'question', prompt: 'Î', options: ['a', 'b'], answer: 0, explanation: [P], ...extra });
-const content = (claims: unknown[], cards: unknown[] = [question()], status = 'draft') => ({
+const content = (claims: unknown[], cards: unknown[] = [question()], status = 'draft', lesson = {}) => ({
   modules: [{ id: 1, title: 'M', lessons: [{ id: '1.1', title: 'L' }] }],
-  lessons: [{ id: '1.1', status, cards }], claims, sources: [source('S', 'acceptată'), source('NOU', 'propusă')], glossary: [],
+  lessons: [{ id: '1.1', status, goal: 'ceva.', cards, ...lesson }], claims, sources: [source('S', 'acceptată'), source('NOU', 'propusă')], glossary: [],
 });
 const run = (claims: unknown[], cards?: unknown[], c = ctx(), status?: string) => verifyContent(content(claims, cards, status), c);
 const rules = (r: ReturnType<typeof run>) => r.issues.map((i) => i.rule);
@@ -141,4 +141,17 @@ it('build-ul cere dovada și o respinge după orice schimbare', () => {
     writeFileSync(join(root, 'content/lessons/1.1.json'), '{}');
     expect(checkReceipt(root)).toContain('s-a schimbat');
   } finally { rmSync(root, { recursive: true }); }
+});
+
+describe('exerciții, „La job” și „La final vei ști”', () => {
+  const claim = { type: 'claim', claimId: 'cgk' };
+  const exercise = (extra = {}) => ({ id: 'e', kind: 'exercise', title: 'T', prompt: 'Cerință.', solution: [claim], ...extra });
+  const q = question({ explanation: [claim] });
+  it('acceptă un exercițiu cu rezolvare din sursă', () => expect(run([good], [exercise(), q]).issues).toEqual([]));
+  it('respinge o rezolvare fără afirmație', () => expect(rules(run([good], [exercise({ solution: [{ type: 'job', text: 'Întreabă mentorul.' }] }), q]))).not.toEqual([]));
+  it('respinge un număr fără sursă în cerință', () => expect(rules(run([good], [exercise({ prompt: 'Folosește 7 V.' }), q]))).toEqual(['7 text legat']));
+  it('respinge numere în „La job”', () => expect(rules(run([good], [question({ explanation: [claim, { type: 'job', text: 'Standul are 48 V.' }] })]))).not.toEqual([]));
+  it('respinge siguranță ascunsă în rezolvare', () => expect(rules(run([good], [exercise({ solution: [claim, { type: 'safety', text: PROJECT_SAFETY[0]! }] }), q]))).toContain('structură'));
+  it('respinge numere în „La final vei ști”', () => expect(rules(verifyContent(content([good], [q], 'draft', { goal: 'de ce 5 V.' }), ctx()))).toEqual(['7 text legat']));
+  it('o lecție publicată are „La final vei ști”', () => expect(rules(verifyContent(content([good], [q], 'published', { goal: undefined }), ctx()))).toEqual(['structură']));
 });
