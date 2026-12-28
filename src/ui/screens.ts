@@ -124,6 +124,7 @@ const toolRow = ([id, c]: [string, { title: string; tag: string }]): HTMLElement
 export const practice = (): Screen => ({
   title: 'Exerciții și simulatoare',
   body: [
+    h('ul', { class: 'panel rows menu' }, h('li', {}, h('a', { href: '#/exercitiul-zilei' }, h('span', {}, 'Exercițiul zilei'), h('span', { class: 'meta' }, '10 minute')))),
     h('section', { class: 'panel' }, h('h2', {}, 'Simulatoare'), h('ul', { class: 'rows' }, ...Object.entries(simulators).map(toolRow))),
     h('section', { class: 'panel' }, h('h2', {}, 'Calculatoare și foi de lucru'),
       h('ul', { class: 'rows' }, ...Object.entries(sheets).map(toolRow))),
@@ -168,8 +169,6 @@ export const sourcesScreen = (): Screen => ({
       h('ul', { class: 'plain' }, ...gaps.map((g) => h('li', {}, g)))),
   ],
 });
-
-export const plan = (): Screen => ({ title: 'Primele 90 de zile', body: [empty('Conținut în lucru')] });
 
 export const MORE: { path: string; label: string; icon: IconName }[] = [
   { path: 'glosar', label: 'Glosar', icon: 'glossary' },
@@ -224,6 +223,7 @@ export function progressScreen(): Screen {
           ? h('button', { type: 'button', onclick: () => void install() }, 'Instalează aplicația')
           : h('p', {}, 'Din meniul browserului alege „Instalează aplicația” sau „Adaugă la ecranul principal”.')),
       h('section', { class: 'panel' }, h('h2', {}, 'Ștergere'),
+        h('p', {}, 'Jurnalul, planul și competențele au copia și ștergerea lor, în ', h('a', { href: '#/90-zile' }, 'Primele 90 de zile'), '.'),
         h('button', { type: 'button', class: 'danger', onclick: erase }, 'Șterge progresul')),
     ],
   };

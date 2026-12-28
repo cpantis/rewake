@@ -1,0 +1,231 @@
+{
+ "competencies": [
+  {
+   "id": "fct",
+   "title": "Test funcțional (FCT)",
+   "lessons": [
+    "4.3",
+    "4.5",
+    "4.6"
+   ],
+   "gaps": [
+    "ce măsoară un FCT, pas cu pas"
+   ]
+  },
+  {
+   "id": "specificatii",
+   "title": "Specificații de test, limite, PASS/FAIL",
+   "lessons": [
+    "4.7",
+    "4.8"
+   ],
+   "gaps": []
+  },
+  {
+   "id": "echipamente",
+   "title": "Echipamente de test și fixture-uri",
+   "lessons": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "4.9",
+    "6.1",
+    "6.2"
+   ],
+   "gaps": []
+  },
+  {
+   "id": "npi",
+   "title": "Produse noi (NPI) și transferuri de produse",
+   "lessons": [],
+   "gaps": [
+    "NPI și transferul unui produs în producție"
+   ]
+  },
+  {
+   "id": "depanare",
+   "title": "Depanare (troubleshooting)",
+   "lessons": [
+    "3.6",
+    "3.7",
+    "4.2",
+    "6.7"
+   ],
+   "gaps": []
+  },
+  {
+   "id": "indicatori",
+   "title": "FPY, rata de retest, timp de ciclu",
+   "lessons": [
+    "4.10",
+    "4.11",
+    "4.12"
+   ],
+   "gaps": [
+    "definiția exactă a FPY",
+    "efectul retestării până la PASS și rata de retest"
+   ]
+  },
+  {
+   "id": "msa",
+   "title": "MSA, GR&R, capabilitatea testului",
+   "lessons": [
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5",
+    "5.11"
+   ],
+   "gaps": [
+    "formula numărului de categorii distincte"
+   ]
+  },
+  {
+   "id": "calibrare",
+   "title": "Calibrare și Golden Sample",
+   "lessons": [
+    "5.6",
+    "5.7"
+   ],
+   "gaps": [
+    "cât de des se verifică un Golden Sample"
+   ]
+  },
+  {
+   "id": "automatizare",
+   "title": "Poka-Yoke și automatizarea testelor",
+   "lessons": [
+    "5.9",
+    "6.3",
+    "6.4",
+    "6.5",
+    "6.6"
+   ],
+   "gaps": []
+  },
+  {
+   "id": "cauza",
+   "title": "Cauza rădăcină (Root Cause Analysis)",
+   "lessons": [
+    "5.10",
+    "5.12"
+   ],
+   "gaps": [
+    "8D, pașii și ordinea lor"
+   ]
+  },
+  {
+   "id": "pfmea",
+   "title": "PFMEA / FMEA",
+   "lessons": [
+    "5.8"
+   ],
+   "gaps": [
+    "scalele de notare din PFMEA"
+   ]
+  },
+  {
+   "id": "documentatie",
+   "title": "Documentație și instrucțiuni de lucru",
+   "lessons": [],
+   "gaps": [
+    "cum se scriu și se modifică instrucțiunile de lucru"
+   ]
+  },
+  {
+   "id": "instruire",
+   "title": "Instruirea altor persoane (training)",
+   "lessons": [],
+   "gaps": [
+    "cum instruiești alte persoane pe un stand de test"
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "title": "Zilele 1–30: observ și întreb",
+   "activities": [
+    "Fac instruirile de siguranță și aflu ce am voie să ating.",
+    "Aflu regulile ESD de la locul meu de muncă.",
+    "Urmăresc, însoțit, drumul unei plăci pe linie.",
+    "Adun cuvintele noi și le caut în lecții.",
+    "Pun mentorului primele întrebări din listă."
+   ]
+  },
+  {
+   "title": "Zilele 31–60: lucrez cu ajutor",
+   "activities": [
+    "Citesc o specificație de test împreună cu mentorul.",
+    "Urmăresc un defect de la FAIL până la cauză.",
+    "Particip la un studiu MSA.",
+    "Reiau lecțiile la care mă simt nesigur."
+   ]
+  },
+  {
+   "title": "Zilele 61–90: propun o îmbunătățire mică, susținută de date",
+   "activities": [
+    "Aleg o problemă mică, împreună cu mentorul.",
+    "Întreb ce date pot folosi și cine mi le poate da.",
+    "Întreb cine trebuie să aprobe schimbarea.",
+    "Compar situația dinainte cu cea de după.",
+    "Prezint rezultatul și ce a rămas nesigur."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "text": "Ce instruiri și autorizări îmi trebuie înainte să ating un stand?",
+   "lessons": [
+    "1.1",
+    "1.9"
+   ]
+  },
+  {
+   "text": "Ce produse testăm și ce înseamnă prescurtările folosite în echipă?",
+   "lessons": [
+    "4.1"
+   ]
+  },
+  {
+   "text": "Cine dezvoltă testele și fixture-urile și în ce software?",
+   "lessons": [
+    "4.9",
+    "6.1"
+   ]
+  },
+  {
+   "text": "Cum calculați FPY și cum numărați retestările?",
+   "lessons": [
+    "4.10",
+    "4.11"
+   ]
+  },
+  {
+   "text": "Ce praguri folosiți la Cg/Cgk, GR&R și Cpk?",
+   "lessons": [
+    "5.3",
+    "5.4",
+    "5.11"
+   ]
+  },
+  {
+   "text": "Folosiți un Golden Sample? Dacă da, cum și când îl verificați?",
+   "lessons": [
+    "5.7"
+   ]
+  },
+  {
+   "text": "Cine aprobă schimbarea unei limite de test?",
+   "lessons": [
+    "4.8"
+   ]
+  },
+  {
+   "text": "Unde sunt instrucțiunile de lucru și cum se modifică?",
+   "lessons": []
+  }
+ ]
+}

@@ -2,7 +2,7 @@ import { z } from 'zod';
 import { cardBlocks } from './blocks.ts';
 import { codeRegion } from './code.ts';
 import {
-  claimSchema, flashcardsSchema, glossarySchema, lessonSchema, modulesSchema, sourceSchema,
+  claimSchema, flashcardsSchema, glossarySchema, lessonSchema, modulesSchema, planSchema, sourceSchema,
   type Content,
 } from './schema.ts';
 
@@ -15,6 +15,7 @@ const contentSchema = z.strictObject({
   sources: z.array(sourceSchema),
   glossary: glossarySchema,
   flashcards: flashcardsSchema.optional(),
+  plan: planSchema.optional(),
   lab: z.record(z.string(), z.string()).optional(),
 });
 
@@ -54,6 +55,11 @@ export function validateContent(raw: unknown): string[] {
     else if (st !== 'acceptată') errors.push(`afirmația ${k.id}: sursa ${k.sourceId} este ${st}, nu acceptată`);
   }
   for (const g of c.glossary) if (!claims.has(g.claimId)) errors.push(`glosar „${g.en}”: afirmația ${g.claimId} nu există`);
+
+  for (const d of duplicates((c.plan?.competencies ?? []).map((k) => k.id))) errors.push(`competență cu id dublat: ${d}`);
+  for (const k of c.plan?.competencies ?? []) if (!k.lessons.length && !k.gaps.length) errors.push(`competența ${k.id}: nici lecție, nici „Fără sursă verificată”`);
+  const written = new Set(c.lessons.map((l) => l.id));
+  for (const l of [...(c.plan?.competencies ?? []), ...(c.plan?.questions ?? [])].flatMap((k) => k.lessons)) if (!written.has(l)) errors.push(`planul trimite la lecția ${l}, care nu este scrisă`);
 
   const byId = new Map(c.claims.map((k) => [k.id, k]));
   const taught = new Set(c.lessons.flatMap((l) => l.cards.flatMap((card) => (card.kind === 'learn' ? cardBlocks(card) : []))).flatMap((b) => (b.type === 'claim' ? [b.claimId] : [])));

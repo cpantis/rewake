@@ -15,6 +15,7 @@ export function loadRawContent(root: string) {
     sources: read(join(dir, 'sources.json')),
     glossary: read(join(dir, 'glossary.json')),
     flashcards: read(join(dir, 'flashcards.json')),
+    plan: read(join(dir, 'plan.json')),
     lab: Object.fromEntries(LAB_FILES.map((f) => [f, readFileSync(join(root, 'lab', f), 'utf8')])),
   };
 }

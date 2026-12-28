@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { LAB_FILES } from './code.ts';
+import { MAX_ACTIVITIES } from './limits.ts';
 
 const id = z.string().regex(/^[a-z0-9][a-z0-9.-]*$/);
 const lessonId = z.string().regex(/^\d\.\d{1,2}$/);
@@ -107,6 +108,15 @@ export const flashcardsSchema = z.array(z.discriminatedUnion('kind', [
   z.strictObject({ claimId: id, kind: z.enum(['value', 'term']), hide: text }),
 ]));
 
+
+const refs = z.array(lessonId);
+/** „Primele 90 de zile”: harta competențelor, propunerea de plan și întrebările pentru mentor. Fără afirmații tehnice. */
+export const planSchema = z.strictObject({
+  competencies: z.array(z.strictObject({ id, title: text, lessons: refs, gaps: z.array(text) })).min(1),
+  stages: z.array(z.strictObject({ title: text, activities: z.array(text).min(1).max(MAX_ACTIVITIES) })).length(3),
+  questions: z.array(z.strictObject({ text: text.regex(/\?$/), lessons: refs })).min(1),
+});
+
 export const glossarySchema = z.array(z.strictObject({ en: text, ro: text, claimId: id }));
 
 export type Claim = z.infer<typeof claimSchema>;
@@ -116,6 +126,7 @@ export type Card = z.infer<typeof cardSchema>;
 export type Question = Extract<Card, { kind: 'question' }>;
 export type Lesson = z.infer<typeof lessonSchema>;
 export type Module = z.infer<typeof modulesSchema>[number];
+export type Plan = z.infer<typeof planSchema>;
 export type Flashcard = z.infer<typeof flashcardsSchema>[number];
 export type GlossaryEntry = z.infer<typeof glossarySchema>[number];
 
@@ -126,6 +137,7 @@ export interface Content {
   sources: Source[];
   glossary: GlossaryEntry[];
   flashcards?: Flashcard[];
+  plan?: Plan;
   /** Fișierele din lab/, doar la validare; în aplicație vin din index.ts. */
   lab?: Record<string, string>;
 }

@@ -15,7 +15,7 @@ const dateRo = (d: string): string => d.split('-').reverse().join('.');
 const lessonLinks = (ids: string[]): HTMLElement => h('ul', { class: 'rows' }, ...ids.map((id) =>
   h('li', {}, h('a', { href: `#/lectie/${id}` }, h('span', { class: 'num' }, id), h('span', {}, lessonTitle(id))))));
 
-function flashcard(f: Flashcard, lessonId: string): HTMLElement {
+export function flashcard(f: Flashcard, lessonId: string): HTMLElement {
   const claim = claims.get(f.claimId)!;
   const front = h('p', { class: 'front' });
   if (f.kind === 'formula') front.append(keepUnits(claim.text));

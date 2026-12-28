@@ -14,3 +14,6 @@ Fiecare rând care începe cu „- ” apare în aplicație, pe ecranul Surse.
 - tabelul complet al codului culorilor pentru rezistoare
 - cum verifici un condensator cu un aparat
 - cum verifici o bobină cu un aparat
+- NPI și transferul unui produs în producție
+- cum se scriu și se modifică instrucțiunile de lucru
+- cum instruiești alte persoane pe un stand de test

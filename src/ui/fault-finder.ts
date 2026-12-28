@@ -6,8 +6,8 @@ const volts = (n: number): string => `${new Intl.NumberFormat('ro-RO', { maximum
 const ORDER = [1, 3, 0, 4, 2];
 
 /** Alegi un punct, vezi tensiunea, restrângi zona. Valorile vin din fault-model.ts. */
-export function faultFinder(): HTMLElement {
-  let round = 0;
+export function faultFinder(start = 0): HTMLElement {
+  let round = start;
   let measured = new Set<number>();
   let message = '';
   let solved = false;

@@ -62,7 +62,7 @@ async function readAll(page) {
     await page.waitForFunction((k) => JSON.parse(localStorage.getItem('rewake.progress.v1') ?? '{"seen":{}}').seen[k], id);
   }
 }
-const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/lectie/6.4', '#/exercitii', '#/calculator/specificatie', '#/calculator/depanare', '#/calculator/circuit', '#/calculator/stand', '#/calculator/limite', '#/calculator/masurare', '#/calculator/cg', '#/calculator/grr', '#/recapitulare', '#/test', '#/test/5', '#/fisa', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/progres', '#/nu-exista'];
+const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/lectie/6.4', '#/exercitii', '#/calculator/specificatie', '#/calculator/depanare', '#/calculator/circuit', '#/calculator/stand', '#/calculator/limite', '#/calculator/masurare', '#/calculator/cg', '#/calculator/grr', '#/recapitulare', '#/test', '#/test/5', '#/fisa', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/90-zile/competente', '#/90-zile/plan', '#/90-zile/intrebari', '#/90-zile/jurnal', '#/90-zile/nu-exista', '#/exercitiul-zilei', '#/progres', '#/nu-exista'];
 
 const tests = {
   async 'toate ecranele, fără depășire la 360 px și pe desktop'() {
@@ -384,6 +384,106 @@ const tests = {
     await page.getByRole('heading', { name: 'Lecții de reluat' }).waitFor();
     await done();
     void context;
+  },
+
+  async 'primele 90 de zile: competențe, plan, întrebări, jurnal, offline'() {
+    const { page, context, done } = await open(phone);
+    await page.getByText('merge acum și fără internet').waitFor();
+    await page.getByRole('button', { name: 'OK' }).click();
+    await page.reload();
+    await context.setOffline(true);
+    const stored = () => page.evaluate(() => JSON.parse(localStorage.getItem('rewake.90zile.v1')));
+    const full = (name) => page.screenshot({ path: `${OUT}/360-${name}.png`, fullPage: true });
+
+    await go(page, '#/90-zile/competente');
+    await page.getByText('Siguranța și ESD vin înaintea').waitFor();
+    assert.equal(await page.locator('select').count(), 13);
+    await page.locator('#nivel-msa').selectOption({ label: 'înțeleg' });
+    assert.deepEqual((await stored()).levels, { msa: 1 });
+    await full('competente');
+
+    await go(page, '#/90-zile/plan');
+    await page.getByText('Propunere de învățare, nu planul angajatorului').waitFor();
+    const second = page.locator('[data-stage="1"]');
+    await second.getByRole('button', { name: 'Adaugă o activitate' }).click();
+    await page.keyboard.type('Activitatea mea');
+    await second.getByText('Cel mult 5 activități').waitFor();
+    await second.getByRole('button', { name: 'Scoate activitatea 1' }).click();
+    await second.getByRole('checkbox').first().check();
+    await page.reload();
+    assert.equal(await second.locator('textarea').last().inputValue(), 'Activitatea mea');
+    assert.equal(await second.getByRole('checkbox').first().isChecked(), true);
+    await full('plan');
+    page.once('dialog', (d) => d.accept());
+    await page.getByRole('button', { name: 'Pune la loc propunerea' }).click();
+    assert.equal((await stored()).stages, null);
+
+    await go(page, '#/90-zile/intrebari');
+    await page.getByLabel('Cine aprobă schimbarea unei limite de test?').check();
+    assert.equal((await stored()).asked.length, 1);
+    await full('intrebari');
+
+    await go(page, '#/90-zile/jurnal');
+    await page.getByText('Fără date interne: valori, scheme, coduri, fotografii, nume').waitFor();
+    await page.getByRole('button', { name: 'Salvează nota' }).click();
+    await page.getByText('Scrie ceva').waitFor();
+    await page.getByLabel('Ce am învățat').fill('Diferența dintre <b>toleranță</b> și limita de test.');
+    await page.getByLabel('Pe cine întreb').fill('mentorul');
+    // Ciorna rezistă la ieșirea din ecran.
+    await go(page, '#/90-zile');
+    await page.getByRole('link', { name: 'Jurnal' }).click();
+    assert.equal(await page.getByLabel('Pe cine întreb').inputValue(), 'mentorul');
+    await page.getByRole('button', { name: 'Salvează nota' }).click();
+    await page.locator('.entry').getByText('<b>toleranță</b>').waitFor();
+    await full('jurnal');
+    const [txt] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Exportă jurnalul' }).click()]);
+    assert.match(readFileSync(await txt.path(), 'utf8'), /Pe cine întreb: mentorul/);
+    await go(page, '#/90-zile');
+    const [copy] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Exportă copia' }).click()]);
+    const backup = await copy.path();
+
+    await go(page, '#/90-zile/jurnal');
+    await page.evaluate(() => localStorage.setItem('rewake.90zile.v1.deteriorat', 'x'));
+    page.once('dialog', (d) => d.dismiss());
+    await page.getByRole('button', { name: 'Șterge tot jurnalul' }).click();
+    assert.equal((await stored()).journal.length, 1);
+    page.once('dialog', (d) => d.accept());
+    await page.getByRole('button', { name: 'Șterge tot jurnalul' }).click();
+    await page.getByText('Jurnal șters.').waitFor();
+    const left = await page.evaluate(() => JSON.stringify({ ...localStorage }));
+    assert.ok(!left.includes('toleranță') && !left.includes('deteriorat'));
+    assert.equal((await stored()).levels.msa, 1);
+
+    await go(page, '#/90-zile');
+    page.once('dialog', (d) => d.accept());
+    await page.locator('#import-90').setInputFiles({ name: 'copie.json', mimeType: 'application/json', buffer: readFileSync(backup) });
+    await page.getByText('Copie importată.').waitFor();
+    assert.equal((await stored()).journal.length, 1);
+    await page.locator('#import-90').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{"version":1}') });
+    await page.getByText('nu este o copie validă').waitFor();
+    assert.equal((await stored()).journal.length, 1);
+    await done();
+  },
+
+  async 'exercițiul zilei: cartonaș, calcul, depanare'() {
+    const { page, done } = await open(phone, `${main.url}#/exercitiul-zilei`);
+    assert.equal(await page.locator('.card-flash').count(), 1);
+    const prompt = await page.locator('form p').first().textContent();
+    await page.getByLabel(/Răspunsul tău/).fill('abc');
+    await page.getByRole('button', { name: 'Verifică' }).click();
+    await page.getByText('Scrie doar un număr').waitFor();
+    await page.getByLabel(/Răspunsul tău/).fill('123456');
+    await page.keyboard.press('Enter');
+    await page.getByText('Nu încă.').waitFor();
+    await page.locator('form').getByRole('button', { name: 'Arată răspunsul' }).click();
+    const answer = (await page.locator('form .result strong').first().textContent()).match(/[\d,]+/)[0];
+    await page.getByLabel(/Răspunsul tău/).fill(answer.replace(/,$/, ''));
+    await page.getByRole('button', { name: 'Verifică' }).click();
+    await page.getByText(/^Corect:/).waitFor();
+    await page.screenshot({ path: `${OUT}/360-zilnic.png`, fullPage: true });
+    await page.reload();
+    assert.equal(await page.locator('form p').first().textContent(), prompt);
+    await done();
   },
 
   async 'testul pe modul se încheie când expiră timpul'() {
