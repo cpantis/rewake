@@ -1,9 +1,6 @@
 {
-  "contentHash": "691727887a602f378a7f67bc0f1206efb9dc9845b721bd4dd93408aa19e48ad6",
+  "contentHash": "3c2f3cd1661b695ed053df633baad5f71a1244bc5008bdddda52019ab0bc0167",
   "claims": 180,
-  "waitingForHuman": [
-    "5.3-cg",
-    "5.3-cgk"
-  ],
+  "waitingForHuman": [],
   "verifiedAt": "2026-12-28"
 }

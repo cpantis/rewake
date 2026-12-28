@@ -26,7 +26,7 @@
     "quote": "Minitab calculates the Cg metric to compare the study variation (the spread of the gage's measurements) with a percentage of the tolerance.",
     "checkedAt": "2026-12-28",
     "formula": "Cg = (K / 100 × Tolerance) / (L × s)",
-    "needsHumanCheck": true
+    "humanCheckedAt": "2026-12-28"
   },
   {
     "id": "5.3-k",
@@ -64,7 +64,7 @@
     "quote": "Cgk compares the Study Variation to the tolerance, but it also considers whether the measurements are \"on target\".",
     "checkedAt": "2026-12-28",
     "formula": "Cgk = (K / 200 × Tolerance − |X̄g − Xm|) / (L × s)",
-    "needsHumanCheck": true
+    "humanCheckedAt": "2026-12-28"
   },
   {
     "id": "5.3-lk",
