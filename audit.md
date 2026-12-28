@@ -2,7 +2,7 @@
 
 Auditor: Claude, 28 decembrie 2026, pe conținutul din `claude/serene-pasteur-krl6dx` (commit `96feb64`). Nimic nu a fost corectat. Singurul fișier scris este acesta.
 
-> **Audit în lucru.** Module terminate: 1, 5. Restul sunt neauditate, nu „corecte”.
+> **Audit în lucru.** Module terminate: 1, 5, 4. Restul sunt neauditate, nu „corecte”.
 
 ## Rezumat
 
@@ -10,13 +10,13 @@ Auditor: Claude, 28 decembrie 2026, pe conținutul din `claude/serene-pasteur-kr
 |---|---:|---:|---:|---:|---:|
 | 1. Electricitate și siguranță | 126 | 122 | 4 | 0 | 0 |
 | 5. Măsurare capabilă și risc | 117 | 114 | 3 | 0 | 0 |
-| 4. Testare în producție | 82 | neauditat | | | |
+| 4. Testare în producție | 82 | 77 | 5 | 0 | 0 |
 | 3. Măsurare și depanare | 92 | neauditat | | | |
 | 2. Electronică | 116 | neauditat | | | |
 | 6. Automatizarea testelor | 55 | neauditat | | | |
-| **Total auditat** | **243** | **236** | **7** | **0** | **0** |
+| **Total auditat** | **325** | **313** | **12** | **0** | **0** |
 
-În afara verdictelor pe afirmații: **4** probleme de siguranță și **15** alte probleme în texte, întrebări, cartonașe, scheme și ecrane (grave: 2, medii: 5, mici: 12).
+În afara verdictelor pe afirmații: **4** probleme de siguranță și **21** alte probleme în texte, întrebări, cartonașe, scheme și ecrane (grave: 2, medii: 7, mici: 16).
 
 Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de caractere dinainte și de după el, din textul brut descărcat, și am căutat separat în sursă când contextul nu ajungea. Rezultatul verificatorului automat nu a contat pentru niciun verdict.
 
@@ -61,6 +61,16 @@ Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de car
 | `5.9-cheie` | PARȚIAL | Ghidul DoD pune piesele cu cheie la „ușurarea asamblării”, imediat după punctul despre Poka-Yoke, nu ca exemplu de Poka-Yoke. Textul o prezintă drept exemplu al definiției. | „Ghidul DoD recomandă piese cu cheie, care se montează doar într-o anumită poziție.” Legătura cu Poka-Yoke se face prin definiție, nu prin „Exemplu:”. |
 | `5.9-simetrie` | PARȚIAL | „Alt exemplu” o prezintă ca Poka-Yoke. În sursă este o recomandare separată, pentru inspecție mai ușoară, și are condiția „where possible”. O orientare uniformă nu face greșeala imposibilă. | „Unde se poate, componentele se orientează cu pinul 1 sau polaritatea în aceeași direcție, ca inspecția să fie mai ușoară.” |
 
+### Modulul 4. Testare în producție
+
+| id | verdict | motiv | corectura propusă |
+|---|---|---|---|
+| `4.1-optional` | PARȚIAL | În sursă, fraza descrie doar asamblarea capsulelor flip chip BGA de la Texas Instruments. Textul o prezintă ca regulă pentru orice linie. | „Pentru capsulele flip chip BGA, Texas Instruments consideră opționale inspecția pastei, curățarea și inspecția cu raze X; depind de materiale și de proces.” |
+| `4.7-spec` | PARȚIAL | Sursa începe cu „**Usually**, measurements are declared along with a specification”. Textul spune „Fiecare măsurătoare”. În OpenHTF există și măsurători fără specificație. | „De obicei, o măsurătoare vine cu o specificație, care spune ce valoare înseamnă PASS.” |
+| `4.8-fail` | PARȚIAL | Este comportamentul unui program, OpenHTF. Textul îl prezintă ca regulă generală a testelor, fără să numească sursa. Titlul cardului și întrebarea `4.8-q-fail` moștenesc problema. | „În OpenHTF, dacă o singură măsurătoare iese din specificație, tot testul este FAIL.” Pentru standul real: întrebare pentru mentor. |
+| `4.9-pas75` | PARȚIAL | Sursa spune că nu mai este nevoie de ghidarea **receptaculelor** („additional guidance of receptacles”). Textul spune „nicio ghidare”, deși aceeași pagină cere placă de ghidare pentru punctele de 0,4–0,5 mm, indiferent de pas. | „De la 75 mil (1,91 mm) în sus, contactarea obișnuită este posibilă fără ghidare suplimentară pentru receptacule.” |
+| `4.12-instabil` | PARȚIAL | Citatul este un punct dintr-o listă de simptome ale unei firme fără lucru standardizat („timpii sunt inegali **și** supraveghetorii nu pot spune…”). Textul îl transformă într-o regulă cauzală și adaugă „mult”. | „Printre semnele că lipsește lucrul standardizat: timpii de ciclu sunt inegali, iar supraveghetorii nu pot spune dacă procesul merge normal.” |
+
 ## Alte probleme: texte, întrebări, cartonașe, scheme, ecrane
 
 ### Modulul 1. Electricitate și siguranță
@@ -88,10 +98,22 @@ Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de car
 | 5.7-e-decizie | mică | Cerința cere ordinea verificărilor. Rezolvarea nu dă nicio ordine, iar sursa nu o susține. | cere doar o listă de cauze posibile. |
 | 5.12-q-gol | mică | „…iar media scade” este adevărat doar dacă media este pozitivă. Citatul spune doar că zerourile sunt incluse. | precizează în enunț „tensiuni pozitive”. |
 
+### Modulul 4. Testare în producție
+
+| unde | gravitate | problemă | corectura propusă |
+|---|---|---|---|
+| 4.3 și 4.5, toate cardurile bazate pe TI-BSCAN | medie | Avertismentul că documentul este vechi apare doar în lecția 4.6, sub „Mai mult”. În 4.3 și 4.5, afirmații ca „acele sunt mai greu de făcut și mai scumpe” sunt la prezent, fără an. | arată anul sursei pe primul card din 4.3 și 4.5, vizibil. |
+| 4.9, cardurile „Ținta”, „Distanța dintre puncte”, „Loc liber lângă componente” | medie | Pragurile de 0,6 mm, 50 mil, 1 mm și 2 mm sunt date fără să se spună că sunt recomandările INGUN. Precizarea apare o singură dată, sub „Mai mult”, pe primul card. | adaugă „INGUN recomandă” în fiecare afirmație cu prag sau mută precizarea la vedere. |
+| 4.6-an | mică | Documentul din august 1996 retipărește o lucrare prezentată în octombrie–noiembrie 1994, scris pe aceeași pagină. Comparația este deci cu doi ani mai veche decât se spune. | „…dintr-un document din 1996, care retipărește o lucrare din 1994.” |
+| 4.6-tabel.svg, descrierea | mică | Descrierea spune că limita FCT este izolarea defectului. În imagine, la „Limită” scrie „test tot mai lung și mai greu”. Afirmația `4.5-greu`, pe care se sprijină rândul, nu este legată de schemă. | aliniază descrierea cu imaginea și adaugă `4.5-greu` la afirmațiile schemei. |
+| 4.1-e-ordine | mică | Cerința întreabă ce se întâmplă dacă pasta lipsește de pe un pad. Rezolvarea nu răspunde. | scoate a doua cerință sau adaugă o afirmație cu sursă. |
+| 4.3-cuie.svg | mică | „Ace cu arc”: în afirmațiile cardului și în citatele lor apar doar „probes” și „nails”, fără arc. | „Ace care ating placa de jos”, sau o afirmație cu sursă despre arc. |
+
 ## Întrebări marcate cu `doubt`
 
 - `1.9-q-latent`: **răspuns corect, se poate confirma**, cu o completare. „Poate avea un defect…” este compatibil cu ambele surse, fiindcă și ESDA spune „may be partially degraded”. Explicația nu arată însă controversa; adaugă `1.9-disputa` la explicație.
 - `5.2-q-reprod`: **răspuns corect, se poate confirma.** Ghidul DoD spune la pagina 78 „differing inspection technicians”, iar la pagina 118 leagă termenul direct de operatori. Niciuna dintre celelalte variante nu devine corectă în sensul NIST. Precizează în enunț „după ghidul DoD”.
+- `4.7-q-spec`: **răspunsul este corect dintre variantele date**, dar „în primul rând” nu are sursă, fiindcă citatul nu ierarhizează nimic. Schimbă întrebarea în „Care dintre acestea lipsește?”, apoi se poate confirma.
 
 ## Calcule și scheme
 
@@ -100,10 +122,13 @@ Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de car
 - Formulele Cg și Cgk (`5.3-cg`, `5.3-cgk`) sunt imagini la sursă. Am descărcat imaginile de la Minitab și le-am comparat vizual: sunt redate corect. Pagina JMP are aceeași structură.
 - `placi-simulate.csv`, recalculat: 100 de plăci, suma 504,734 V, media 5,04734 V, abaterea standard 0,1155 V. Standul B are 4 din cele 5 plăci FAIL. Rezolvarea din 5.12 este corectă.
 - Modulul 5: am privit toate cele 8 scheme. `5.2`, `5.3`, `5.4`, `5.5` și `5.11` corespund; observații la `5.6`, `5.9` și `5.10`.
+- Modulul 4: am privit toate cele 11 scheme. Corespund textului, cu observații la `4.3-cuie.svg` și la descrierea lui `4.6-tabel.svg`.
 
 ## Afirmații SUSȚINUTE
 
 **Modulul 1** (122): `1.1-doua-puncte`, `1.1-pasare`, `1.1-curentul`, `1.1-tensiune-mare`, `1.1-bijuterii`, `1.1-30v`, `1.1-tresarire`, `1.1-umezeala`, `1.1-opreste`, `1.1-zes`, `1.1-toate`, `1.1-arc`, `1.1-lacat`, `1.1-eticheta`, `1.1-verifica`, `1.1-aparat`, `1.1-urgenta`, `1.1-nu-atinge`, `1.1-medic`, `1.2-circuit`, `1.2-intrerupere`, `1.2-curent`, `1.2-amper`, `1.2-tensiune`, `1.2-volti`, `1.2-ohmi`, `1.2-depinde`, `1.2-volt`, `1.2-relativa`, `1.2-ruptura`, `1.2-rezistenta`, `1.2-materiale`, `1.2-open`, `1.2-short`, `1.2-short-pericol`, `1.2-conventional`, `1.2-electroni`, `1.2-la-fel-de-bun`, `1.3-lege`, `1.3-curent`, `1.3-rezistenta`, `1.3-proportional`, `1.3-alta`, `1.3-triunghi`, `1.3-exemplu`, `1.3-kilo`, `1.3-filament`, `1.3-neliniar`, `1.4-ce`, `1.4-formula`, `1.4-impreuna`, `1.4-deschis`, `1.4-dublu`, `1.4-caldura`, `1.4-nominal`, `1.4-sfert`, `1.4-marime`, `1.4-exemplu`, `1.4-ars`, `1.5-serie`, `1.5-paralel`, `1.5-zigzag`, `1.5-dreptunghi`, `1.5-s-curent`, `1.5-s-total`, `1.5-s-tensiune`, `1.5-p-tensiune`, `1.5-p-curent`, `1.5-p-total`, `1.5-greseala`, `1.5-exemplu`, `1.6-kvl`, `1.6-algebrica`, `1.6-bucla`, `1.6-oriunde`, `1.6-orice`, `1.6-necunoscuta`, `1.6-kcl`, `1.6-tevi`, `1.7-ce`, `1.7-formula`, `1.7-mare`, `1.7-raport`, `1.7-pot`, `1.7-mijloc`, `1.7-invers`, `1.7-unu`, `1.7-masura`, `1.8-dc`, `1.8-ac`, `1.8-baterie`, `1.8-sinus`, `1.8-perioada`, `1.8-frecventa`, `1.8-invers`, `1.8-europa`, `1.8-varf`, `1.8-rms`, `1.8-sinusrms`, `1.8-forma`, `1.9-clanta`, `1.9-sarcina`, `1.9-esd`, `1.9-contact`, `1.9-semne`, `1.9-mers`, `1.9-mocheta`, `1.9-100v`, `1.9-atinge`, `1.9-catastrofal`, `1.9-detectat`, `1.9-latent`, `1.9-greu`, `1.9-disputa`, `1.9-nesimtit`, `1.9-luni`, `1.9-bratara`, `1.9-rezistor`, `1.9-incetineste`, `1.9-scaun`, `1.9-ambalaj`, `1.9-punga`
 
 **Modulul 5** (114): `5.1-variatie`, `5.1-cilindru`, `5.1-mica`, `5.1-reject`, `5.1-accept`, `5.1-rework`, `5.1-client`, `5.1-inceput`, `5.1-cerut`, `5.1-apoi`, `5.2-repet`, `5.2-reprod`, `5.2-zile`, `5.2-bias`, `5.2-biascauze`, `5.2-sistematic`, `5.2-drift`, `5.2-driftcum`, `5.2-luni`, `5.3-tip`, `5.3-cine`, `5.3-cg`, `5.3-k`, `5.3-l`, `5.3-s`, `5.3-cgk`, `5.3-lk`, `5.3-scade`, `5.3-prag`, `5.3-prag-jmp`, `5.4-ce`, `5.4-compara`, `5.4-sv10`, `5.4-sv30`, `5.4-svpeste`, `5.4-aiag`, `5.4-c1`, `5.4-c9`, `5.4-cpeste`, `5.4-coloana`, `5.4-varianta`, `5.4-random`, `5.4-oameni`, `5.4-wheeler`, `5.4-s1`, `5.4-s2`, `5.4-negativ`, `5.5-cinci`, `5.5-deosebi`, `5.5-rez`, `5.5-cifre`, `5.5-buna`, `5.5-slaba`, `5.5-inutil`, `5.5-laborator`, `5.6-def`, `5.6-ajuta`, `5.6-bias`, `5.6-mediu`, `5.6-interval`, `5.6-cerinte`, `5.6-stabil`, `5.6-lant`, `5.6-nuajunge`, `5.7-script`, `5.7-aproape`, `5.7-degradare`, `5.7-inlocuire`, `5.7-cum`, `5.7-neclar`, `5.8-fmea`, `5.8-devreme`, `5.8-pfmea`, `5.8-pas`, `5.8-sursemsa`, `5.8-s`, `5.8-o`, `5.8-d`, `5.8-rpn`, `5.8-prag`, `5.9-def`, `5.9-semnal`, `5.9-epa`, `5.9-error`, `5.9-mistake`, `5.9-sinonime`, `5.10-radacina`, `5.10-reactiv`, `5.10-proactiv`, `5.10-why`, `5.10-os`, `5.10-grup`, `5.10-pareto`, `5.10-masurare`, `5.11-capabil`, `5.11-cp`, `5.11-unu`, `5.11-centru`, `5.11-cpk`, `5.11-esantion`, `5.11-normal`, `5.11-proces`, `5.12-filtru`, `5.12-aditiv`, `5.12-amestec`, `5.12-pivot`, `5.12-cap`, `5.12-count`, `5.12-media`, `5.12-gol`, `5.12-abatere`, `5.12-stdevs`, `5.12-histo`, `5.12-meniu`
+
+**Modulul 4** (77): `4.1-pasta`, `4.1-stencil`, `4.1-lipici`, `4.1-plasare`, `4.1-fiducial`, `4.1-reflow`, `4.1-wave`, `4.1-flux`, `4.1-indoire`, `4.2-scop`, `4.2-lista`, `4.2-bga`, `4.2-reflow`, `4.2-gol`, `4.2-aoi`, `4.2-raze`, `4.2-limita`, `4.2-open`, `4.3-baza`, `4.3-nume`, `4.3-mic`, `4.3-acces`, `4.3-complex`, `4.3-virtual`, `4.3-fara`, `4.3-efort`, `4.5-intrari`, `4.5-greu`, `4.5-izolare`, `4.5-tinta`, `4.6-an`, `4.6-inceput`, `4.7-dut`, `4.7-test`, `4.7-nume`, `4.7-ordine`, `4.7-sarcina`, `4.7-sarcina2`, `4.7-nominal`, `4.7-standard`, `4.7-validare`, `4.8-toleranta`, `4.8-test`, `4.8-inauntru`, `4.8-afara`, `4.8-mult`, `4.8-perceput`, `4.8-eroare`, `4.9-gauri`, `4.9-departe`, `4.9-pad`, `4.9-ghidare`, `4.9-pas`, `4.9-componente`, `4.9-inalte`, `4.9-sprijin`, `4.9-altfel`, `4.10-ytp`, `4.10-numara`, `4.10-exemplu`, `4.10-yrt`, `4.10-produs`, `4.10-rezultat`, `4.11-producator`, `4.11-consumator`, `4.11-bani`, `4.11-secvential`, `4.11-respinge`, `4.11-scade`, `4.11-creste`, `4.11-repeta`, `4.12-ciclu`, `4.12-lead`, `4.12-takt`, `4.12-ritm`, `4.12-strangulare`, `4.12-schimbare`
 
