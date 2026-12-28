@@ -1,0 +1,74 @@
+[
+  {
+    "id": "6.5-faze",
+    "text": "Un test OpenHTF este împărțit în blocuri logice, numite faze (phases).",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "README.md, Phase",
+    "quote": "OpenHTF tests are broken down into logical blocks called _phases_.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.5-functii",
+    "text": "O fază este, de obicei, o funcție Python obișnuită, cu câteva date în plus.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "README.md, Phase",
+    "quote": "Phases are no more than normal Python callables (usually functions) combined with the needed metadata.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.5-ordine",
+    "text": "Scrii funcțiile, apoi spui în ce ordine rulează.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "README.md, Phase",
+    "quote": "writing a bunch of phase functions and specifying the order in which they should be executed",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.5-plug",
+    "text": "Un plug este codul prin care OpenHTF lucrează cu un anumit tip de hardware.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "README.md, Plug",
+    "quote": "a piece of code written to enable OpenHTF to interact with a particular type of hardware",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.5-viata",
+    "text": "Plug-urile sunt create la începutul testului și închise la final, prin tearDown().",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "openhtf/plugs/__init__.py",
+    "quote": "Plugs are all instantiated at the beginning of a test, and all plugs' tearDown() methods are called at the end of a test.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.5-grup",
+    "text": "Un PhaseGroup te ajută să fii mai sigur că fazele de încheiere (teardown) rulează și după o eroare.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "examples/phase_groups.py",
+    "quote": "PhaseGroups are used to control phase shortcutting due to terminal errors to better guarantee when teardown phases run.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.5-intrat",
+    "text": "Dacă pregătirea (setup) a mers, încheierea rulează chiar dacă pică o fază principală.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "examples/phase_groups.py",
+    "quote": "The PhaseGroup was entered because the setup phases ran without error, so the teardown phases are run.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.5-neintrat",
+    "text": "Dacă pică pregătirea, încheierea este sărită și ea.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "examples/phase_groups.py",
+    "quote": "The PhaseGroup is not entered, so the teardown phases are also skipped.",
+    "checkedAt": "2026-12-28"
+  }
+]

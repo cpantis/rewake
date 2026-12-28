@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { LAB_FILES } from './code.ts';
 
 const read = (p: string): unknown => JSON.parse(readFileSync(p, 'utf8'));
 const readDir = (p: string): unknown[] => readdirSync(p).filter((f) => f.endsWith('.json')).sort().map((f) => read(join(p, f)));
@@ -13,5 +14,6 @@ export function loadRawContent(root: string) {
     claims: readDir(join(dir, 'claims')).flat(),
     sources: read(join(dir, 'sources.json')),
     glossary: read(join(dir, 'glossary.json')),
+    lab: Object.fromEntries(LAB_FILES.map((f) => [f, readFileSync(join(root, 'lab', f), 'utf8')])),
   };
 }

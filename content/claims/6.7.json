@@ -1,0 +1,56 @@
+[
+  {
+    "id": "6.7-eroare",
+    "text": "Dacă testul se oprește din cauza unei excepții, rularea este ERROR. Este FAIL doar dacă ai declarat dinainte acel tip de excepție.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "openhtf/core/test_descriptor.py, TestOptions",
+    "quote": "if the raised exception matches one of the types in this list. Otherwise, the run is marked as ERROR",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.7-tace",
+    "text": "Dacă citirea dă timeout de la primul octet, instrumentul nu a răspuns.",
+    "sourceId": "PYVISA",
+    "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/communication.html",
+    "section": "Communicating with your instrument",
+    "quote": "If read_bytes() times out on the first read, it actually means that the instrument did not answer.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.7-lent",
+    "text": "Unele aparate răspund încet. Mărești timpul de așteptare sau pui o pauză între scriere și citire.",
+    "sourceId": "PYVISA",
+    "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/communication.html",
+    "section": "Communicating with your instrument",
+    "quote": "Some instruments may be slow in answering and may require you to either increase the timeout or specify a delay between the write and read",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.7-panou",
+    "text": "Dacă aparatul are ecran, te uiți dacă arată o eroare.",
+    "sourceId": "PYVISA",
+    "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/communication.html",
+    "section": "Communicating with your instrument",
+    "quote": "If your instrument has a front panel, you can check for errors",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.7-repornire",
+    "text": "După o eroare de comunicare, unele aparate merg din nou doar după repornire.",
+    "sourceId": "PYVISA",
+    "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/communication.html",
+    "section": "Communicating with your instrument",
+    "quote": "Some instruments do not react well to a communication error, and you may have to restart it to get it to work again.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.7-repeta",
+    "text": "Uneori vrei să repeți o fază, după o eroare temporară sau un rezultat nedorit.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "examples/repeat.py",
+    "quote": "In some cases it's desirable to repeat a phase if there is a temporary error or an undesired result.",
+    "checkedAt": "2026-12-28"
+  }
+]

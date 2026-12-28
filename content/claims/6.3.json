@@ -1,0 +1,83 @@
+[
+  {
+    "id": "6.3-simulat",
+    "text": "PyVISA-sim simulează aparate, ca să îți încerci programul fără instrumente reale.",
+    "sourceId": "PVSIM",
+    "url": "https://pyvisa.readthedocs.io/projects/pyvisa-sim/en/latest/",
+    "section": "Prima pagină",
+    "quote": "It allows you to simulate devices and therefore test your applications without having real instruments connected.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.3-sim",
+    "text": "Alegi simularea scriind @sim când pornești PyVISA.",
+    "sourceId": "PVSIM",
+    "url": "https://pyvisa.readthedocs.io/projects/pyvisa-sim/en/latest/",
+    "section": "Prima pagină",
+    "quote": "You can select the PyVISA-sim backend using @sim when instantiating the visa Resource Manager",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.3-acelasi",
+    "text": "În afară de @sim, codul este același ca pentru aparatele reale.",
+    "sourceId": "PVSIM",
+    "url": "https://pyvisa.readthedocs.io/projects/pyvisa-sim/en/latest/",
+    "section": "Prima pagină",
+    "quote": "Except for @sim, the code is exactly what you would write in order to use the NI-VISA backend for PyVISA.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.3-yaml",
+    "text": "Îți poți descrie propriul instrument într-un fișier YAML simplu.",
+    "sourceId": "PVSIM",
+    "url": "https://pyvisa.readthedocs.io/projects/pyvisa-sim/en/latest/definitions.html",
+    "section": "Building your own simulated instruments",
+    "quote": "it allows you to write your own in simple YAML files",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.3-dialog",
+    "text": "Un dialog (dialogue) este o întrebare care poate avea un răspuns.",
+    "sourceId": "PVSIM",
+    "url": "https://pyvisa.readthedocs.io/projects/pyvisa-sim/en/latest/definitions.html",
+    "section": "Building your own simulated instruments",
+    "quote": "A dialogue is a query which may be followed by a response.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.3-mut",
+    "text": "Dacă nu scrii răspunsul, aparatul simulat tace.",
+    "sourceId": "PVSIM",
+    "url": "https://pyvisa.readthedocs.io/projects/pyvisa-sim/en/latest/definitions.html",
+    "section": "Building your own simulated instruments",
+    "quote": "If the response (r) is not provided, no response will be given by the device.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.3-memorie",
+    "text": "O proprietate (property) este un dialog care ține minte o valoare.",
+    "sourceId": "PVSIM",
+    "url": "https://pyvisa.readthedocs.io/projects/pyvisa-sim/en/latest/definitions.html",
+    "section": "Building your own simulated instruments",
+    "quote": "Consider it as a dialogue with some memory.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.3-limite",
+    "text": "Îi poți pune o valoare minimă și una maximă.",
+    "sourceId": "PVSIM",
+    "url": "https://pyvisa.readthedocs.io/projects/pyvisa-sim/en/latest/definitions.html",
+    "section": "Building your own simulated instruments",
+    "quote": "You can define the minimum (min) and maximum (max) values",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.3-aleator",
+    "text": "Răspunsurile pot fi și valori aleatoare.",
+    "sourceId": "PVSIM",
+    "url": "https://pyvisa.readthedocs.io/projects/pyvisa-sim/en/latest/definitions.html",
+    "section": "Building your own simulated instruments",
+    "quote": "Both dialogs and properties can be configured to output random values.",
+    "checkedAt": "2026-12-28"
+  }
+]

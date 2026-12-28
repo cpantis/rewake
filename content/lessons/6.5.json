@@ -1,0 +1,198 @@
+{
+  "id": "6.5",
+  "status": "draft",
+  "goal": "cum împarți testul în faze și cum te asiguri că partea de încheiere rulează.",
+  "cards": [
+    {
+      "id": "6.5-k-faze",
+      "kind": "learn",
+      "title": "Testul este o listă de pași",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.5-faze"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.5-ordine"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/6.5-faze.svg",
+        "alt": "Faze în ordine: setup, main, teardown. O săgeată arată că, la o eroare în main, se ajunge tot la teardown.",
+        "claimIds": [
+          "6.5-grup",
+          "6.5-intrat"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "6.5-functii"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.7-ordine"
+        }
+      ]
+    },
+    {
+      "id": "6.5-k-plug",
+      "kind": "learn",
+      "title": "Cine vorbește cu aparatul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.5-plug"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "6.5-viata"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca un fixture din pytest: primești obiectul gata pregătit, iar curățenia se face la final."
+        }
+      ]
+    },
+    {
+      "id": "6.5-k-pornire",
+      "kind": "learn",
+      "title": "O fază scurtă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.5-functii"
+        }
+      ],
+      "more": [
+        {
+          "type": "code",
+          "file": "placa.py",
+          "region": "pornire"
+        }
+      ]
+    },
+    {
+      "id": "6.5-q-faze",
+      "kind": "question",
+      "prompt": "Ce este o fază în OpenHTF?",
+      "options": [
+        "Un fir de alimentare",
+        "Un raport",
+        "Un pas al testului, scris de obicei ca funcție"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.5-faze"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.5-functii"
+        }
+      ]
+    },
+    {
+      "id": "6.5-k-grup",
+      "kind": "learn",
+      "title": "Încheierea contează",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.5-grup"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.5-intrat"
+        }
+      ],
+      "more": [
+        {
+          "type": "code",
+          "file": "placa.py",
+          "region": "secventa"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca blocul finally: rulează și când ceva a mers prost."
+        }
+      ]
+    },
+    {
+      "id": "6.5-k-neintrat",
+      "kind": "learn",
+      "title": "Atenție la pregătire",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.5-neintrat"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce face standul vostru dacă testul se oprește la mijloc? Cine sau ce oprește alimentarea plăcii?"
+        }
+      ]
+    },
+    {
+      "id": "6.5-q-intrat",
+      "kind": "question",
+      "prompt": "Pregătirea a mers, dar măsurarea a dat eroare. Ce se întâmplă cu fazele de încheiere din grup?",
+      "options": [
+        "Rulează",
+        "Sunt sărite",
+        "Se repetă la nesfârșit"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.5-intrat"
+        }
+      ]
+    },
+    {
+      "id": "6.5-e-ordine",
+      "kind": "exercise",
+      "title": "Pune fazele în ordine",
+      "prompt": "Pentru o placă fictivă ai fazele: oprește alimentarea, măsoară ieșirea, pornește alimentarea, citește consumul. Scrie care intră în setup, care în main și care în teardown.",
+      "solution": [
+        {
+          "type": "example",
+          "text": "Setup: pornește alimentarea. Main: măsoară ieșirea, citește consumul. Teardown: oprește alimentarea."
+        },
+        {
+          "type": "claim",
+          "claimId": "6.5-ordine"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.5-grup"
+        }
+      ]
+    },
+    {
+      "id": "6.5-q-neintrat",
+      "kind": "question",
+      "prompt": "Pică chiar faza de pregătire. Ce face PhaseGroup cu încheierea?",
+      "options": [
+        "O rulează oricum",
+        "O sare",
+        "O mută la începutul testului următor"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.5-neintrat"
+        }
+      ]
+    }
+  ]
+}

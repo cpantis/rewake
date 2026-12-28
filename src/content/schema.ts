@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { LAB_FILES } from './code.ts';
 
 const id = z.string().regex(/^[a-z0-9][a-z0-9.-]*$/);
 const lessonId = z.string().regex(/^\d\.\d{1,2}$/);
@@ -52,6 +53,8 @@ export const blockSchema = z.discriminatedUnion('type', [
   z.strictObject({ type: z.literal('job'), text }),
   // Subiect fără sursă, din content/gaps.md. Se afișează „Fără sursă verificată”.
   z.strictObject({ type: z.literal('gap'), topic: text }),
+  // Cod importat din lab/ (vezi src/content/code.ts); `region` este fragmentul marcat în fișier.
+  z.strictObject({ type: z.literal('code'), file: z.enum(LAB_FILES), region: z.string().regex(/^\w+$/).optional() }),
   placeholder,
 ]);
 
@@ -113,4 +116,6 @@ export interface Content {
   claims: Claim[];
   sources: Source[];
   glossary: GlossaryEntry[];
+  /** Fișierele din lab/, doar la validare; în aplicație vin din index.ts. */
+  lab?: Record<string, string>;
 }

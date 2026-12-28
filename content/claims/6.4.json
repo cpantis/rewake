@@ -1,0 +1,65 @@
+[
+  {
+    "id": "6.4-masurare",
+    "text": "OpenHTF adună datele despre placă sub formă de măsurători (measurements).",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "README.md, Measurement",
+    "quote": "OpenHTF gathers data about a DUT in the form of _measurements_.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.4-auto",
+    "text": "Poți seta măsurătorile astfel încât OpenHTF să le compare singur cu criteriile de PASS și FAIL.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "openhtf/core/measurements.py",
+    "quote": "OpenHTF framework will automatically check them against Pass/Fail criteria",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.4-interval",
+    "text": "Regula in_range verifică dacă un număr este într-un interval.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "openhtf/util/validators.py",
+    "quote": "Validator to verify a numeric value is within a range.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.4-minim",
+    "text": "Limita de jos face parte din interval.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "openhtf/util/validators.py",
+    "quote": "Should return the minimum, inclusive value of the range.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.4-maxim",
+    "text": "La fel și limita de sus.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "openhtf/util/validators.py",
+    "quote": "Should return the maximum, inclusive value of the range.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.4-imediat",
+    "text": "O măsurătoare simplă este verificată imediat ce primește o valoare.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "openhtf/core/measurements.py",
+    "quote": "Validation of undimensioned measurements happens when they are set",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.4-unset",
+    "text": "Rezultatul unei măsurători poate fi PASS, FAIL sau UNSET, adică fără valoare.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "openhtf/core/measurements.py",
+    "quote": "outcome fields for all measurements may be PASS, FAIL, or UNSET",
+    "checkedAt": "2026-12-28"
+  }
+]

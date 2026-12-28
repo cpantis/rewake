@@ -9,3 +9,9 @@ sources-cache/
 
 # Capturi din testele e2e
 e2e/output/
+
+# Laboratorul Python: mediul local și rapoartele generate
+lab/.venv/
+lab/rapoarte/
+__pycache__/
+.pytest_cache/

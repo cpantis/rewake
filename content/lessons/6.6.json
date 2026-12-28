@@ -1,0 +1,181 @@
+{
+  "id": "6.6",
+  "status": "draft",
+  "goal": "ce conține raportul unui test și cum îl legi de o placă anume.",
+  "cards": [
+    {
+      "id": "6.6-k-dutid",
+      "kind": "learn",
+      "title": "Fiecare placă are identitate",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.6-dutid"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.6-cere"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "6.6-operator"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.6-program"
+        },
+        {
+          "type": "code",
+          "file": "ruleaza.py",
+          "region": "serie"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca un ID de build: fără el, nu știi la ce se referă rezultatul."
+        }
+      ]
+    },
+    {
+      "id": "6.6-k-record",
+      "kind": "learn",
+      "title": "O rulare, un raport",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.6-record"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/6.6-raport.svg",
+        "alt": "O foaie de raport cu rubricile: DUT ID, măsurători și rezultat.",
+        "claimIds": [
+          "6.6-dutid",
+          "6.6-camp"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "6.6-json"
+        },
+        {
+          "type": "code",
+          "file": "placa.py",
+          "region": "raport"
+        }
+      ]
+    },
+    {
+      "id": "6.6-q-dutid",
+      "kind": "question",
+      "prompt": "De ce pui un DUT ID în raport?",
+      "options": [
+        "Ca să meargă testul mai repede",
+        "Ca să știi despre ce placă este vorba",
+        "Ca să ascunzi rezultatul"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.6-dutid"
+        }
+      ]
+    },
+    {
+      "id": "6.6-k-camp",
+      "kind": "learn",
+      "title": "Nu doar PASS sau FAIL",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.6-camp"
+        }
+      ],
+      "more": [
+        {
+          "type": "code",
+          "file": "PLACA-FICTIVA-001.txt"
+        },
+        {
+          "type": "analogy",
+          "text": "Un log care spune doar „failed” nu te ajută. Vrei și valoarea primită, și regula."
+        }
+      ]
+    },
+    {
+      "id": "6.6-k-retest",
+      "kind": "learn",
+      "title": "Aceeași placă, mai multe rulări",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.6-record"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.1-run"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: cum ajunge numărul de serie în raport, unde se păstrează rapoartele și ce se întâmplă când o placă este testată din nou?"
+        }
+      ]
+    },
+    {
+      "id": "6.6-q-record",
+      "kind": "question",
+      "prompt": "Ai testat aceeași placă de mai multe ori. Ce descrie un test record?",
+      "options": [
+        "Toate rulările la un loc",
+        "Istoria plăcii de la început",
+        "O singură rulare"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.6-record"
+        }
+      ]
+    },
+    {
+      "id": "6.6-e-citeste",
+      "kind": "exercise",
+      "title": "Citește raportul",
+      "prompt": "Deschide „Mai mult” la cardul „Nu doar PASS sau FAIL”. Găsește placa, faza în care s-a măsurat, valoarea citită și rezultatul. Ce informație ai mai vrea în raport?",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "6.6-dutid"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.6-camp"
+        }
+      ]
+    },
+    {
+      "id": "6.6-q-camp",
+      "kind": "question",
+      "prompt": "Ce găsești în raport despre o măsurătoare?",
+      "options": [
+        "Descrierea, rezultatul și valoarea",
+        "Doar PASS sau FAIL",
+        "Doar numele operatorului"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.6-camp"
+        }
+      ]
+    }
+  ]
+}

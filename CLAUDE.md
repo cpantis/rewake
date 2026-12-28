@@ -61,12 +61,13 @@ Fiecare afirmație are: id, textul în română, sourceId, url, secțiunea, quot
 - `content/modules.json`: modulele și titlurile lecțiilor. `content/lessons/<id>.json`: cardurile unei lecții. `content/claims/*.json`: afirmațiile din Regula 2. Schema: `src/content/schema.ts`.
 - `content/source-pages.json`: paginile de descărcat. `content/sources.json`: metadatele și starea fiecărei surse. O sursă `propusă` nu se folosește până nu o aprob eu.
 - `npm run fetch-sources` descarcă textul brut și notează amprentele în `content/source-fingerprints.json`. Paginile refuzate ajung în `content/blocked.md`; nu le ocoli.
-- Textele dintr-un card sunt blocuri: `claim`, `analogy`, `example`, `job` („La job”: legătura cu munca și întrebări pentru mentor, fără numere), `gap` (subiect din `content/gaps.md`, afișat „Fără sursă verificată”), `safety` sau `placeholder`. Nu există bloc de text liber.
+- Textele dintr-un card sunt blocuri: `claim`, `analogy`, `example`, `job` („La job”: legătura cu munca și întrebări pentru mentor, fără numere), `gap` (subiect din `content/gaps.md`, afișat „Fără sursă verificată”), `safety`, `code` sau `placeholder`. Nu există bloc de text liber.
 - `npm run verify` aplică regulile din `src/content/verify.ts` pe textul brut și scrie `content/verify-report.json`. Rulează-l după orice schimbare de conținut și include raportul în commit; altfel build-ul pică.
 - La PDF-uri, `section` conține „pagina N”, numărul paginii din fișier. În română scrii 1000, nu 1.000.
 - O formulă are cod în `src/formulas.ts` și minimum trei cazuri în `tests/formula-cases.ts`, dintre care unul limită. Exemplele calculate folosesc `claimId`, `inputs` și `{=}`.
 - `humanCheckedAt` se completează doar după ce eu confirm că am comparat formula cu imaginea din sursă. Nu îl completezi din proprie inițiativă.
 - Calculatoarele și foaia de lucru pentru specificație (`src/spec-check.ts`, nu salvează nimic): calculul în `src/calc.ts`, ecranul în `src/ui/calculators.ts`. Unul fără exemplu publicat cu care să fie comparat afișează „Calculator nevalidat”. Datele simulate vin din `scripts/make-sample-data.mjs`, cu seed fix.
 - Exercițiul de depanare (3.6): modelul plăcii fictive în `src/fault-model.ts`, ecranul în `src/ui/fault-finder.ts`. Valorile se calculează, nu se scriu de mână.
+- `lab/`: proiect Python separat, cu instrumente simulate; pornirea este în `lab/README.md`. Codul din lecții este bloc `code` cu `file` și `region`, importat din `lab/` între marcajele `# [start:nume]` și `# [stop:nume]`, niciodată scris de mână. După o schimbare în `lab/`: `ruleaza.py --salveaza`, `pytest`, apoi `npm run verify`.
 - `npm run dev`, `npm test`, `npm run build` (validează conținutul), `npm run test:e2e` (după build: offline, 360 px, desktop).
 - O lecție are `goal` („La final vei ști: …”), cel mult 250 de cuvinte de explicație, un card `exercise` și trei întrebări. Rămâne `draft` („Ciornă” în aplicație) până o confirm eu.

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "6.6-dutid",
+    "text": "DUT ID este un identificator unic al plăcii testate.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "examples/hello_world.py",
+    "quote": "prompts the operator for a DUT ID, a unique identifier",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.6-cere",
+    "text": "OpenHTF cere un DUT ID la testare.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "examples/hello_world.py",
+    "quote": "OpenHTF requires that a DUT ID is set",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.6-operator",
+    "text": "Îl poate introduce operatorul.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "examples/hello_world.py",
+    "quote": "simplest way to get one is to prompt the user for it",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.6-program",
+    "text": "Îl poate da și programul.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "examples/hello_world.py",
+    "quote": "It may be set programmatically",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.6-json",
+    "text": "Rezultatul trebuie scris undeva. Un fișier JSON local este o cale comodă.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "examples/hello_world.py",
+    "quote": "and a local JSON file is a convenient way to do this",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.6-record",
+    "text": "Raportul (test record) descrie o singură rulare a testului.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "openhtf/core/test_record.py",
+    "quote": "The record of a single run of a test.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.6-camp",
+    "text": "Măsurătorile ajung în raport cu tot cu descriere, rezultat și valori.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "openhtf/core/measurements.py",
+    "quote": "contain both descriptor fields, outcome (PASS/FAIL/UNSET), and the values themselves",
+    "checkedAt": "2026-12-28"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "6.1-esenta",
+    "text": "Un test pune DUT-ul la treabă în diferite feluri și observă rezultatul.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "README.md, Plug",
+    "quote": "interact with a DUT to exercise it in various ways and observe the result",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.1-aparate",
+    "text": "Uneori programul comunică direct cu placa. Alteori comunică cu un aparat de test la care placa este conectată.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "README.md, Plug",
+    "quote": "communicating with a piece of test equipment to which the DUT is attached in some way",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.1-statie",
+    "text": "Un stand (test station) testează, în timp, mai multe plăci.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "README.md, Station",
+    "quote": "the idea of physical test stations that process multiple DUTs over time",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.1-openhtf",
+    "text": "OpenHTF este o bibliotecă Python care scurtează codul repetitiv din pregătirea și rularea testelor.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "README.md, Overview",
+    "quote": "is a Python library that provides a set of convenient abstractions designed to remove as much boilerplate as possible from hardware test setup and execution",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.1-unde",
+    "text": "Este gândită și pentru bancul de laborator, și pentru producție.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "README.md, Overview",
+    "quote": "useful in a variety of hardware testing scenarios, from the lab bench to the manufacturing floor",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.1-face",
+    "text": "Ea se ocupă de pregătire, rulare și încheiere, ține datele adunate și dă PASS sau FAIL.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "README.md, Test",
+    "quote": "OpenHTF manages the setup, execution, and teardown of the test, keeps track of anything gathered, and provides a pass/fail result",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.1-run",
+    "text": "O execuție completă a unui test se numește test run.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "README.md, Test",
+    "quote": "A single start-to-finish execution of a specific test.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.1-reteta",
+    "text": "Definiția testului, pe care o poți rula de multe ori, se numește test recipe.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "README.md, Test",
+    "quote": "A test definition that may be executed multiple times",
+    "checkedAt": "2026-12-28"
+  }
+]

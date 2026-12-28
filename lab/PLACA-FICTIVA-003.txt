@@ -1,0 +1,6 @@
+PLACA-FICTIVA-003: ERROR
+  porneste_placa: PASS
+  masoara_iesirea: ERROR
+    iesire: fără valoare -> UNSET
+  opreste_placa: PASS
+  cauza: VisaIOError

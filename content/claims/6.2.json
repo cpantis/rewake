@@ -1,0 +1,92 @@
+[
+  {
+    "id": "6.2-lista",
+    "text": "PyVISA, o bibliotecă Python, îți poate da lista instrumentelor disponibile.",
+    "sourceId": "PYVISA",
+    "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/communication.html",
+    "section": "Communicating with your instrument",
+    "quote": "you can list the available resources using the list_resources method",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.2-adresa",
+    "text": "Ca să deschizi un instrument, ai nevoie de numele lui VISA (resource name).",
+    "sourceId": "PYVISA",
+    "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/names.html",
+    "section": "VISA resource names",
+    "quote": "you must tell this function the VISA resource name of the instrument you want to connect to",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.2-incepe",
+    "text": "De obicei, numele începe cu tipul conexiunii, urmat de „::”.",
+    "sourceId": "PYVISA",
+    "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/names.html",
+    "section": "VISA resource names",
+    "quote": "it starts with the bus type, followed by a double colon",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.2-tipuri",
+    "text": "De exemplu: GPIB, USB sau ASRL, pentru interfața serială ori paralelă.",
+    "sourceId": "PYVISA",
+    "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/names.html",
+    "section": "VISA resource names",
+    "quote": "things like \"GPIB\", \"USB\", \"ASRL\" (for serial/parallel interface) are possible",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.2-idn",
+    "text": "*IDN? este mesajul standard prin care întrebi instrumentul: „ce ești?”",
+    "sourceId": "PYVISA",
+    "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/communication.html",
+    "section": "Communicating with your instrument",
+    "quote": "Which is the standard GPIB message for “what are you?”",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.2-query",
+    "text": "query trimite un mesaj, apoi citește răspunsul.",
+    "sourceId": "PYVISA",
+    "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/communication.html",
+    "section": "Communicating with your instrument",
+    "quote": "query is a short form for a write operation to send a message, followed by a read",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.2-sfarsit",
+    "text": "Instrumentul trebuie să știe unde se termină comanda. De aceea setezi caracterul de final (termination).",
+    "sourceId": "PYVISA",
+    "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/communication.html",
+    "section": "Communicating with your instrument",
+    "quote": "properly configure the instrument so that it understands the message sent by the computer (in particular how to identifies the end of the commands)",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.2-manual",
+    "text": "Valoarea potrivită o cauți întâi în manualul aparatului.",
+    "sourceId": "PYVISA",
+    "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/communication.html",
+    "section": "Communicating with your instrument",
+    "quote": "The first place to look for the values you should set for your instrument is the manual.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.2-timeout",
+    "text": "Dacă setările sunt greșite, primești probabil o eroare de timeout.",
+    "sourceId": "PYVISA",
+    "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/communication.html",
+    "section": "Communicating with your instrument",
+    "quote": "you are likely to see a VisaIOError reporting a timeout",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "6.2-scpi",
+    "text": "Unele aparate acceptă și un set mai vechi de comenzi, și comenzi SCPI.",
+    "sourceId": "PYVISA",
+    "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/communication.html",
+    "section": "Communicating with your instrument",
+    "quote": "some instrument supports both a legacy set of commands and SCPI commands",
+    "checkedAt": "2026-12-28"
+  }
+]

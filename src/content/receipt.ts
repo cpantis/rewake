@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { LAB_FILES } from './code.ts';
 
 export const RECEIPT = 'content/verify-report.json';
 
@@ -8,7 +9,7 @@ export const RECEIPT = 'content/verify-report.json';
 const INPUTS = [
   'content/modules.json', 'content/lessons', 'content/claims', 'content/glossary.json', 'content/sources.json', 'content/source-fingerprints.json',
   'content/gaps.md', 'public/figures', 'public/date', 'src/formulas.ts', 'src/calc.ts', 'src/sample-data.ts', 'tests/formula-cases.ts',
-  'src/content/schema.ts', 'src/content/validate.ts', 'src/content/verify.ts', 'src/content/text-match.ts',
+  ...LAB_FILES.map((f) => `lab/${f}`), 'src/content/code.ts', 'src/content/schema.ts', 'src/content/validate.ts', 'src/content/verify.ts', 'src/content/text-match.ts',
 ];
 
 const list = (root: string, path: string): string[] => {

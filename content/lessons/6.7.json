@@ -1,0 +1,220 @@
+{
+  "id": "6.7",
+  "status": "draft",
+  "goal": "cum deosebești o placă defectă de o problemă a standului sau de o limită nepotrivită.",
+  "cards": [
+    {
+      "id": "6.7-k-trei",
+      "kind": "learn",
+      "title": "Nu orice test căzut este o placă rea",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.8-eroare"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/6.7-ramuri.svg",
+        "alt": "Un test care nu a trecut se ramifică în: produs, stand, limită.",
+        "claimIds": [
+          "6.7-eroare"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.1-reject"
+        },
+        {
+          "type": "analogy",
+          "text": "Un pipeline roșu poate avea la bază un bug, un mediu picat sau un assert greșit."
+        }
+      ]
+    },
+    {
+      "id": "6.7-k-fail",
+      "kind": "learn",
+      "title": "FAIL: valoarea există",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.8-fail"
+        }
+      ],
+      "more": [
+        {
+          "type": "code",
+          "file": "PLACA-FICTIVA-002.txt"
+        }
+      ]
+    },
+    {
+      "id": "6.7-k-eroare",
+      "kind": "learn",
+      "title": "ERROR: testul nu s-a terminat",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.7-eroare"
+        }
+      ],
+      "more": [
+        {
+          "type": "code",
+          "file": "PLACA-FICTIVA-003.txt"
+        }
+      ]
+    },
+    {
+      "id": "6.7-q-eroare",
+      "kind": "question",
+      "prompt": "Multimetrul nu răspunde, iar programul se oprește cu o excepție nedeclarată. Ce rezultat dă OpenHTF?",
+      "options": [
+        "PASS",
+        "ERROR",
+        "FAIL"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.7-eroare"
+        }
+      ]
+    },
+    {
+      "id": "6.7-k-stand",
+      "kind": "learn",
+      "title": "Verifici standul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.7-tace"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.7-panou"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "6.7-lent"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.7-repornire"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.7-baterie"
+        }
+      ]
+    },
+    {
+      "id": "6.7-k-limita",
+      "kind": "learn",
+      "title": "Verifici limita și măsurarea",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.8-perceput"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.7-bias"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.1-mica"
+        },
+        {
+          "type": "analogy",
+          "text": "Când un assert pică mereu, te întrebi și dacă valoarea așteptată este corectă."
+        }
+      ]
+    },
+    {
+      "id": "6.7-k-repeta",
+      "kind": "learn",
+      "title": "Repetarea nu este un diagnostic",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.7-repeta"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.11-repeta"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce fac când pică un test, în ce ordine verific placa, standul și limita, și când am voie să retestez?"
+        }
+      ]
+    },
+    {
+      "id": "6.7-q-tace",
+      "kind": "question",
+      "prompt": "Citirea dă timeout de la primul octet. Ce știi sigur?",
+      "options": [
+        "Instrumentul nu a răspuns",
+        "Placa este defectă",
+        "Limita este prea strânsă"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.7-tace"
+        }
+      ]
+    },
+    {
+      "id": "6.7-e-clasifica",
+      "kind": "exercise",
+      "title": "Produs, stand sau limită?",
+      "prompt": "Pentru fiecare caz fictiv, scrie ce verifici întâi. A: tensiunea este clar peste limită, iar placa de verificare trece. B: programul se oprește cu timeout la toate plăcile. C: multe plăci bune pică foarte aproape de limită.",
+      "solution": [
+        {
+          "type": "example",
+          "text": "Întâi verifici: la A, placa; la B, standul; la C, limita și măsurarea. Este punctul de pornire, nu concluzia."
+        },
+        {
+          "type": "claim",
+          "claimId": "4.8-fail"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.7-tace"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.1-reject"
+        }
+      ]
+    },
+    {
+      "id": "6.7-q-limita",
+      "kind": "question",
+      "prompt": "O placă bună este văzută ca fiind în afara toleranței. Cum se numește?",
+      "options": [
+        "False accept",
+        "Test run",
+        "False reject"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.1-reject"
+        }
+      ]
+    }
+  ]
+}

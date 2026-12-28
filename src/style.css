@@ -64,6 +64,9 @@ main > .meta, .today, .message { padding: 0 16px; }
 .more { display: grid; gap: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
 .marked { background: var(--board-soft); padding: 12px; border-radius: 6px; }
 .formula { font-size: 1.25rem; font-weight: 650; margin-top: 8px; }
+.code { margin: 0; display: grid; gap: 4px; min-width: 0; }
+.code figcaption { font-size: .875rem; color: var(--copper); font-weight: 650; }
+.code pre { margin: 0; padding: 12px; background: var(--page); border-radius: 6px; overflow-x: auto; font: .8125rem/1.5 ui-monospace, Menlo, Consolas, monospace; }
 .proof { background: var(--page); padding: 12px; border-radius: 6px; display: grid; gap: 8px; }
 .end-mark { display: block; height: 1px; margin-top: -13px; }
 

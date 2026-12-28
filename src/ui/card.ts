@@ -1,4 +1,5 @@
 import type { Block, Card, Claim, Question, Source } from '../content/schema.ts';
+import { labCode } from '../content/index.ts';
 import { exampleText, plainFormula } from '../formulas.ts';
 import { h } from './dom.ts';
 
@@ -36,6 +37,9 @@ export function renderBlock(block: Block, ctx: Pick<CardContext, 'claims' | 'sou
     case 'example': return h('p', { class: 'marked' }, h('strong', {}, 'Exemplu cu valori alese. '), keepUnits(exampleText(block)));
     case 'gap': return h('p', { class: 'placeholder' }, h('strong', {}, 'Fără sursă verificată: '), block.topic);
     case 'job': return h('p', { class: 'job' }, h('strong', {}, 'La job. '), block.text);
+    case 'code': return h('figure', { class: 'code' },
+      h('figcaption', {}, block.file.endsWith('.txt') ? 'Ieșirea reală a laboratorului' : `Cod din lab/${block.file}`),
+      h('pre', { tabindex: '0' }, h('code', {}, labCode(block.file, block.region))));
     case 'safety': return h('p', {}, keepUnits(block.text));
     case 'claim': {
       const claim = ctx.claims.get(block.claimId);

@@ -1,0 +1,199 @@
+{
+  "id": "6.4",
+  "status": "draft",
+  "goal": "cum scrii o măsurătoare cu unitate și limite și cum decide programul PASS sau FAIL.",
+  "cards": [
+    {
+      "id": "6.4-k-masurare",
+      "kind": "learn",
+      "title": "Măsurătoarea are nume și reguli",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.4-masurare"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.7-nume"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.7-spec"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca un assert cu etichetă: nu verifică doar o condiție, ci păstrează și valoarea."
+        }
+      ]
+    },
+    {
+      "id": "6.4-k-auto",
+      "kind": "learn",
+      "title": "Programul compară singur",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.4-auto"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/6.4-limite.svg",
+        "alt": "O axă cu limita de jos și limita de sus. O valoare între ele este PASS, una în afară este FAIL.",
+        "claimIds": [
+          "6.4-interval",
+          "6.4-auto"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "6.4-interval"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.4-imediat"
+        }
+      ]
+    },
+    {
+      "id": "6.4-k-cod",
+      "kind": "learn",
+      "title": "Prima ta măsurătoare",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.4-interval"
+        }
+      ],
+      "more": [
+        {
+          "type": "code",
+          "file": "placa.py",
+          "region": "masurare"
+        },
+        {
+          "type": "example",
+          "text": "Placa fictivă are limitele 4,75 V și 5,25 V. În cod scrii punct, nu virgulă. Citirea de 5,02 V este PASS, iar cea de 5,61 V este FAIL."
+        }
+      ]
+    },
+    {
+      "id": "6.4-q-interval",
+      "kind": "question",
+      "prompt": "Citirea este peste limita de sus. Ce rezultat are măsurătoarea?",
+      "options": [
+        "PASS",
+        "FAIL",
+        "UNSET"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.4-auto"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.4-interval"
+        }
+      ]
+    },
+    {
+      "id": "6.4-k-margine",
+      "kind": "learn",
+      "title": "Exact pe limită",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.4-minim"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.4-maxim"
+        }
+      ]
+    },
+    {
+      "id": "6.4-k-unset",
+      "kind": "learn",
+      "title": "Când lipsește valoarea",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.4-unset"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Un test care nu a ajuns la assert nu este un test trecut."
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: unde sunt scrise limitele unui test la voi, cine le aprobă și cum văd ce versiune rulează pe stand?"
+        }
+      ]
+    },
+    {
+      "id": "6.4-q-margine",
+      "kind": "question",
+      "prompt": "Citirea este exact cât limita de jos. Ce spune in_range?",
+      "options": [
+        "PASS, limita face parte din interval",
+        "FAIL, trebuie să fie mai mare",
+        "ERROR, nu poate decide"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.4-minim"
+        }
+      ]
+    },
+    {
+      "id": "6.4-e-limite",
+      "kind": "exercise",
+      "title": "Prezici, apoi verifici",
+      "prompt": "Uită-te la limitele din cod, la cardul „Prima ta măsurătoare”. Alege o citire bună, una exact pe limită și una în afară. Scrie rezultatul fiecăreia înainte să rulezi laboratorul.",
+      "solution": [
+        {
+          "type": "example",
+          "text": "5,00 V este PASS, 4,75 V este PASS, iar 5,30 V este FAIL."
+        },
+        {
+          "type": "claim",
+          "claimId": "6.4-interval"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.4-minim"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.4-maxim"
+        }
+      ]
+    },
+    {
+      "id": "6.4-q-unset",
+      "kind": "question",
+      "prompt": "Măsurătoarea nu a primit nicio valoare. Cum apare?",
+      "options": [
+        "PASS",
+        "FAIL",
+        "UNSET"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.4-unset"
+        }
+      ]
+    }
+  ]
+}

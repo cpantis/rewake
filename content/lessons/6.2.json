@@ -1,0 +1,193 @@
+{
+  "id": "6.2",
+  "status": "draft",
+  "goal": "cum trimiți o comandă unui instrument și cum îl întrebi cine este.",
+  "cards": [
+    {
+      "id": "6.2-k-adresa",
+      "kind": "learn",
+      "title": "Fiecare aparat are un nume",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.2-adresa"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.2-incepe"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "6.2-tipuri"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.2-lista"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca un URL: prima parte spune pe ce cale ajungi, restul spune la cine."
+        }
+      ]
+    },
+    {
+      "id": "6.2-k-idn",
+      "kind": "learn",
+      "title": "„Cine ești?”",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.2-idn"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/6.2-dialog.svg",
+        "alt": "Calculatorul trimite întrebarea *IDN? către instrument, iar instrumentul trimite înapoi numele lui.",
+        "claimIds": [
+          "6.2-idn",
+          "6.2-query"
+        ]
+      },
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Ca o cerere la /version înainte să rulezi testele: afli dacă vorbești cu cine trebuie."
+        }
+      ]
+    },
+    {
+      "id": "6.2-k-query",
+      "kind": "learn",
+      "title": "Trimiți, apoi citești",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.2-query"
+        }
+      ],
+      "more": [
+        {
+          "type": "code",
+          "file": "salut.py",
+          "region": "idn"
+        }
+      ]
+    },
+    {
+      "id": "6.2-q-idn",
+      "kind": "question",
+      "prompt": "Trimiți *IDN? către un aparat. Ce afli?",
+      "options": [
+        "Dacă placa este bună",
+        "Ce aparat este",
+        "Ce tensiune are la ieșire"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.2-idn"
+        }
+      ]
+    },
+    {
+      "id": "6.2-k-sfarsit",
+      "kind": "learn",
+      "title": "Unde se termină mesajul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.2-sfarsit"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "6.2-manual"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.2-timeout"
+        }
+      ]
+    },
+    {
+      "id": "6.2-k-scpi",
+      "kind": "learn",
+      "title": "Ce limbă vorbește aparatul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.2-scpi"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce instrumente are standul, cum sunt conectate la calculator și unde găsesc manualele lor de programare?"
+        }
+      ]
+    },
+    {
+      "id": "6.2-q-query",
+      "kind": "question",
+      "prompt": "Ce face query?",
+      "options": [
+        "Doar trimite un mesaj",
+        "Doar citește un răspuns",
+        "Trimite un mesaj și citește răspunsul"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.2-query"
+        }
+      ]
+    },
+    {
+      "id": "6.2-e-rand",
+      "kind": "exercise",
+      "title": "Citește codul",
+      "prompt": "Deschide „Mai mult” la cardul „Trimiți, apoi citești”. Găsește în cod: numele instrumentului, caracterul de final și comanda trimisă. Spune cu voce tare ce face fiecare.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "6.2-adresa"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.2-sfarsit"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.2-idn"
+        }
+      ]
+    },
+    {
+      "id": "6.2-q-timeout",
+      "kind": "question",
+      "prompt": "Aparatul este pornit, dar primești timeout la prima comandă. Ce verifici?",
+      "options": [
+        "Setările de comunicare, cu manualul aparatului",
+        "Limitele testului",
+        "Numărul de serie al plăcii"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.2-timeout"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.2-manual"
+        }
+      ]
+    }
+  ]
+}

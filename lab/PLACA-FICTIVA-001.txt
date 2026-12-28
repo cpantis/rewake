@@ -1,0 +1,5 @@
+PLACA-FICTIVA-001: PASS
+  porneste_placa: PASS
+  masoara_iesirea: PASS
+    iesire: 5.02 V -> PASS
+  opreste_placa: PASS

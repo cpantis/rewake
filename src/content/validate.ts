@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { codeRegion } from './code.ts';
 import {
   claimSchema, glossarySchema, lessonSchema, modulesSchema, sourceSchema,
   type Block, type Card, type Content,
@@ -12,6 +13,7 @@ const contentSchema = z.strictObject({
   claims: z.array(claimSchema),
   sources: z.array(sourceSchema),
   glossary: glossarySchema,
+  lab: z.record(z.string(), z.string()).optional(),
 });
 
 function duplicates(ids: string[]): string[] {
@@ -74,6 +76,7 @@ export function validateContent(raw: unknown): string[] {
       if (card.kind === 'learn' && card.more?.some((b) => b.type === 'safety')) errors.push(`${card.id}: avertisment de siguranță ascuns sub „Mai mult”`);
       for (const b of cardBlocks(card)) {
         if (b.type === 'claim' && !claims.has(b.claimId)) errors.push(`${card.id}: afirmația ${b.claimId} nu există`);
+        if (b.type === 'code' && codeRegion(c.lab?.[b.file], b.region) === null) errors.push(`${card.id}: codul ${b.file}${b.region ? `, fragmentul „${b.region}”,` : ''} nu există în lab/`);
         if (b.type === 'placeholder' && lesson.status === 'published') errors.push(`${card.id}: lecție publicată cu text în lucru`);
       }
       if (card.kind === 'learn' && card.figure?.type === 'svg') {

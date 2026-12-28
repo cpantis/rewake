@@ -1,0 +1,187 @@
+{
+  "id": "6.1",
+  "status": "draft",
+  "goal": "din ce este făcut un stand automat și ce face programul lui.",
+  "cards": [
+    {
+      "id": "6.1-k-esenta",
+      "kind": "learn",
+      "title": "Programul pune întrebări plăcii",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.1-esenta"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.7-dut"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca un test de integrare: trimiți ceva la intrare și verifici ce iese."
+        }
+      ]
+    },
+    {
+      "id": "6.1-k-lant",
+      "kind": "learn",
+      "title": "Program, aparate, placă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.1-aparate"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/6.1-lant.svg",
+        "alt": "Blocuri legate în lanț: programul de test, aparatele de test și placa testată, DUT.",
+        "claimIds": [
+          "6.1-aparate"
+        ]
+      },
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Aparatele sunt pentru program ce este un driver de browser pentru un test web: mâinile și ochii lui."
+        }
+      ]
+    },
+    {
+      "id": "6.1-k-statie",
+      "kind": "learn",
+      "title": "Același stand, multe plăci",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.1-statie"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "6.1-run"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.1-reteta"
+        }
+      ]
+    },
+    {
+      "id": "6.1-q-aparate",
+      "kind": "question",
+      "prompt": "Cum află programul tensiunea de pe placă, dacă nu poate vorbi direct cu ea?",
+      "options": [
+        "Întreabă un aparat de test la care placa este conectată",
+        "O citește din schema electrică",
+        "O ghicește din testul trecut"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.1-aparate"
+        }
+      ]
+    },
+    {
+      "id": "6.1-k-openhtf",
+      "kind": "learn",
+      "title": "Unealta din acest modul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.1-openhtf"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "6.1-unde"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.1-face"
+        }
+      ]
+    },
+    {
+      "id": "6.1-k-siguranta",
+      "kind": "learn",
+      "title": "În laborator, totul este simulat",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.3-simulat"
+        },
+        {
+          "type": "safety",
+          "text": "La locul de muncă urmezi instruirea și procedurile angajatorului. Nu lucrezi pe un stand fără instruire și autorizare."
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce program rulează testele la voi, cu ce aparate vorbește și cine are voie să îl modifice?"
+        }
+      ]
+    },
+    {
+      "id": "6.1-q-run",
+      "kind": "question",
+      "prompt": "Același test a rulat pe plăci diferite. Cum se numește fiecare execuție completă?",
+      "options": [
+        "Test recipe",
+        "Test station",
+        "Test run"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.1-run"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.1-reteta"
+        }
+      ]
+    },
+    {
+      "id": "6.1-e-schita",
+      "kind": "exercise",
+      "title": "Desenează lanțul",
+      "prompt": "Pe hârtie, desenează un stand pentru o placă fictivă. Pune programul, aparatele și placa. Pe fiecare săgeată scrie ce trece: o comandă, o tensiune sau un răspuns.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "6.1-aparate"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.1-esenta"
+        }
+      ]
+    },
+    {
+      "id": "6.1-q-statie",
+      "kind": "question",
+      "prompt": "Ce este un stand, în sensul din lecție?",
+      "options": [
+        "O singură placă testată",
+        "Locul unde trec la test, pe rând, mai multe plăci",
+        "Un fișier cu rezultate"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.1-statie"
+        }
+      ]
+    }
+  ]
+}

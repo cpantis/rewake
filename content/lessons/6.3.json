@@ -1,0 +1,193 @@
+{
+  "id": "6.3",
+  "status": "draft",
+  "goal": "cum înlocuiești un multimetru real cu unul simulat, ca să exersezi fără hardware.",
+  "cards": [
+    {
+      "id": "6.3-k-simulat",
+      "kind": "learn",
+      "title": "Un aparat care nu există",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.3-simulat"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "6.3-sim"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.3-acelasi"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca un mock pentru un serviciu extern: programul nu simte diferența, iar tu alegi răspunsurile."
+        }
+      ]
+    },
+    {
+      "id": "6.3-k-yaml",
+      "kind": "learn",
+      "title": "Aparatul este un fișier",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.3-yaml"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.3-dialog"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/6.3-dialog.svg",
+        "alt": "Un multimetru simulat primește întrebarea :VOLT? și dă răspunsul scris în fișier.",
+        "claimIds": [
+          "6.3-dialog"
+        ]
+      },
+      "more": [
+        {
+          "type": "code",
+          "file": "instrumente.yaml",
+          "region": "multimetru"
+        }
+      ]
+    },
+    {
+      "id": "6.3-q-dialog",
+      "kind": "question",
+      "prompt": "În fișierul simulatorului, ce este un dialog?",
+      "options": [
+        "O întrebare care poate avea un răspuns",
+        "O fereastră pe ecran",
+        "O listă de plăci"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.3-dialog"
+        }
+      ]
+    },
+    {
+      "id": "6.3-k-mut",
+      "kind": "learn",
+      "title": "Poți simula și un aparat mut",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.3-mut"
+        }
+      ],
+      "more": [
+        {
+          "type": "code",
+          "file": "instrumente.yaml",
+          "region": "mut"
+        }
+      ]
+    },
+    {
+      "id": "6.3-k-memorie",
+      "kind": "learn",
+      "title": "O sursă care ține minte",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.3-memorie"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "6.3-limite"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.3-aleator"
+        }
+      ]
+    },
+    {
+      "id": "6.3-k-atentie",
+      "kind": "learn",
+      "title": "Ce nu îți arată simularea",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "6.3-simulat"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Un mock verifică codul tău, nu serviciul real. La fel, aici exersezi programul, nu măsurarea."
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: puteți rula testele și fără stand, pe instrumente simulate? Unde încerc o modificare înainte să ajungă pe linie?"
+        }
+      ]
+    },
+    {
+      "id": "6.3-q-acelasi",
+      "kind": "question",
+      "prompt": "Treci de la aparatul simulat la cel real. Ce se schimbă în modul în care pornești PyVISA?",
+      "options": [
+        "Tot codul",
+        "Limitele testului",
+        "Dispare @sim"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.3-acelasi"
+        }
+      ]
+    },
+    {
+      "id": "6.3-e-yaml",
+      "kind": "exercise",
+      "title": "Schimbă răspunsul",
+      "prompt": "Pornește laboratorul după instrucțiunile din dosarul lab/ al proiectului. În instrumente.yaml, schimbă răspunsul la întrebarea :VOLT?, apoi rulează ruleaza.py. Fără calculator la îndemână? Scrie pe hârtie ce crezi că se schimbă în raport.",
+      "solution": [
+        {
+          "type": "example",
+          "text": "Dacă scrii 5.61 la multimetrul plăcii bune, măsurătoarea ei iese din limite, iar rezultatul devine FAIL."
+        },
+        {
+          "type": "claim",
+          "claimId": "6.3-yaml"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.3-dialog"
+        }
+      ]
+    },
+    {
+      "id": "6.3-q-mut",
+      "kind": "question",
+      "prompt": "Ce faci ca aparatul simulat să nu răspundă la o întrebare?",
+      "options": [
+        "Ștergi tot fișierul",
+        "Lași întrebarea fără răspuns în fișier",
+        "Scrii zero ca răspuns"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "6.3-mut"
+        }
+      ]
+    }
+  ]
+}

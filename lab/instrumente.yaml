@@ -1,0 +1,74 @@
+# Instrumente simulate cu PyVISA-sim. Comenzile sunt alese pentru acest laborator,
+# nu sunt ale unui aparat real. Niciun aparat nu știe ce fac celelalte.
+spec: "1.1"
+
+devices:
+  sursa:
+    eom:
+      ASRL INSTR:
+        q: "\n"
+        r: "\n"
+    error: ERROR
+    dialogues:
+      - q: "*IDN?"
+        r: "REWAKE,SURSA-SIM,0,1"
+    properties:
+      tensiune:
+        default: 0.0
+        getter:
+          q: ":VOLT?"
+          r: "{:.2f}"
+        setter:
+          q: ":VOLT {:.2f}"
+          r: OK
+        specs:
+          min: 0
+          max: 12
+          type: float
+
+  # [start:multimetru]
+  multimetru_placa_buna:
+    eom:
+      ASRL INSTR:
+        q: "\n"
+        r: "\n"
+    dialogues:
+      - q: "*IDN?"
+        r: "REWAKE,DMM-SIM,0,1"
+      - q: ":VOLT?"
+        r: "5.02"
+  # [stop:multimetru]
+
+  multimetru_placa_defecta:
+    eom:
+      ASRL INSTR:
+        q: "\n"
+        r: "\n"
+    dialogues:
+      - q: "*IDN?"
+        r: "REWAKE,DMM-SIM,0,1"
+      - q: ":VOLT?"
+        r: "5.61"
+
+  # [start:mut]
+  multimetru_mut:
+    eom:
+      ASRL INSTR:
+        q: "\n"
+        r: "\n"
+    dialogues:
+      - q: "*IDN?"
+        r: "REWAKE,DMM-SIM,0,1"
+      # Fără „r”, aparatul nu răspunde.
+      - q: ":VOLT?"
+  # [stop:mut]
+
+resources:
+  ASRL1::INSTR:
+    device: sursa
+  ASRL2::INSTR:
+    device: multimetru_placa_buna
+  ASRL3::INSTR:
+    device: multimetru_placa_defecta
+  ASRL4::INSTR:
+    device: multimetru_mut

@@ -1,6 +1,6 @@
 // Testează dist/ într-un browser real, cu antetele din vercel.json. Rulează întâi `npm run build`.
 import assert from 'node:assert/strict';
-import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { tmpdir } from 'node:os';
 import { extname, join, normalize } from 'node:path';
@@ -42,7 +42,8 @@ async function open(options, url = main.url) {
   return { context, page, errors, done: async () => { assert.deepEqual(errors, []); await context.close(); } };
 }
 const go = async (page, hash) => { await page.evaluate((h) => { location.hash = h; }, hash); };
-const lessons = [...Array.from({ length: 9 }, (_, i) => `1.${i + 1}`), ...Array.from({ length: 9 }, (_, i) => `2.${i + 1}`), ...Array.from({ length: 7 }, (_, i) => `3.${i + 1}`), '4.1', '4.2', '4.3', '4.5', '4.6', ...Array.from({ length: 6 }, (_, i) => `4.${i + 7}`), ...Array.from({ length: 12 }, (_, i) => `5.${i + 1}`)].map((id) => JSON.parse(readFileSync(`content/lessons/${id}.json`, 'utf8')));
+const lessons = JSON.parse(readFileSync('content/modules.json', 'utf8')).flatMap((m) => m.lessons.map((l) => `content/lessons/${l.id}.json`))
+  .filter((f) => existsSync(f)).map((f) => JSON.parse(readFileSync(f, 'utf8')));
 const allCards = lessons.flatMap((l) => l.cards);
 /** Prima întrebare din feed și textele ei, citite din conținut. */
 const Q = allCards.find((c) => c.kind === 'question');
@@ -61,7 +62,7 @@ async function readAll(page) {
     await page.waitForFunction((k) => JSON.parse(localStorage.getItem('rewake.progress.v1') ?? '{"seen":{}}').seen[k], id);
   }
 }
-const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/exercitii', '#/calculator/specificatie', '#/calculator/depanare', '#/calculator/cg', '#/calculator/grr', '#/recapitulare', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/progres', '#/nu-exista'];
+const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/lectie/6.4', '#/exercitii', '#/calculator/specificatie', '#/calculator/depanare', '#/calculator/cg', '#/calculator/grr', '#/recapitulare', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/progres', '#/nu-exista'];
 
 const tests = {
   async 'toate ecranele, fără depășire la 360 px și pe desktop'() {

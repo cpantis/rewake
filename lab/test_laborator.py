@@ -1,0 +1,44 @@
+"""Verifică laboratorul: cele trei cazuri, limitele și fișierul folosit în lecții."""
+
+import pytest
+
+import ruleaza
+import salut
+from placa import AICI, Instrument, Sursa
+
+
+@pytest.fixture(scope="module")
+def iesire(tmp_path_factory):
+    return ruleaza.ruleaza(tmp_path_factory.mktemp("rapoarte"))
+
+
+def test_idn():
+    assert salut.intreaba() == "REWAKE,DMM-SIM,0,1"
+
+
+def test_cele_trei_cazuri(iesire):
+    assert [text.splitlines()[0] for text in iesire.values()] == [
+        "PLACA-FICTIVA-001: PASS",
+        "PLACA-FICTIVA-002: FAIL",
+        "PLACA-FICTIVA-003: ERROR",
+    ]
+
+
+def test_oprirea_ruleaza_si_dupa_eroare(iesire):
+    assert all("opreste_placa: PASS" in text for text in iesire.values())
+
+
+def test_iesirea_din_lectii_este_cea_reala(iesire):
+    for serie, text in iesire.items():
+        assert (AICI / f"{serie}.txt").read_text() == text
+
+
+def test_sursa_refuza_peste_limita():
+    sursa = Sursa()
+    try:
+        with pytest.raises(RuntimeError):
+            sursa.seteaza(13)
+        sursa.seteaza(12)
+        assert float(sursa.cere(":VOLT?")) == 12
+    finally:
+        sursa.tearDown()
