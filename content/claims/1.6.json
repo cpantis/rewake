@@ -1,0 +1,84 @@
+[
+  {
+    "id": "1.6-kvl",
+    "text": "Legea tensiunilor (KVL): într-o buclă, suma algebrică a tensiunilor este zero.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "The algebraic sum of all voltages in a loop must equal zero",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.6-algebrica",
+    "text": "„Algebrică” înseamnă că ții cont și de semn, nu doar de valoare.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "By algebraic, I mean accounting for signs (polarities) as well as magnitudes.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.6-bucla",
+    "text": "Bucla (loop) pornește dintr-un punct, trece prin altele și se întoarce de unde a plecat.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "any path traced from one point in a circuit around to other points in that circuit, and finally back to the initial point",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.6-oriunde",
+    "text": "Nu contează din ce punct începi și în ce sens mergi.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "It doesn't matter which point we start at or which direction we proceed in tracing the loop",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.6-orice",
+    "text": "KVL merge pentru orice circuit, nu doar pentru cele în serie.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "will work for any circuit configuration at all, not just simple series",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.6-necunoscuta",
+    "text": "Cu KVL afli o tensiune necunoscută, dacă le știi pe celelalte din buclă.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "KVL can be used to determine an unknown voltage in a complex circuit, where all other voltages around a particular \"loop\" are known.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.6-kcl",
+    "text": "Legea curenților (KCL): într-un nod (node), suma algebrică a curenților care intră și ies este zero.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "The algebraic sum of all currents entering and exiting a node must equal zero",
+    "checkedAt": "2026-12-28",
+    "formula": "The algebraic sum of all currents entering and exiting a node must equal zero"
+  },
+  {
+    "id": "1.6-tevi",
+    "text": "Manualul compară nodul cu o îmbinare de țevi: fără scurgeri, ce intră trebuie să și iasă.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "so long as there are no leaks in the piping, what flow enters the fitting must also exit the fitting",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.6-semn",
+    "text": "Un semn minus arată doar că un curent iese, iar ceilalți intră. Exemplul din manual: 2 mA și 3 mA intră, 5 mA ies.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "5 milliamps tells us that the current is exiting the node, as opposed to the 2 milliamp and 3 milliamp currents, which must both",
+    "checkedAt": "2026-12-28"
+  }
+]

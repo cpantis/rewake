@@ -16,6 +16,60 @@ export const formulaCases: Record<string, FormulaCase[]> = {
     { inputs: { W: 0, Q: 2 }, expected: 0, limit: true },
     { inputs: { W: 5, Q: 0 }, expected: Infinity, limit: true },
   ],
+  // „Manual”: exemplele calculate din LIEC.
+  '1.3-lege': [
+    { inputs: { I: 0.0005, R: 3000 }, expected: 1.5 }, // Manual: 500 µA prin 3 kΩ
+    { inputs: { I: 0.0005, R: 10000 }, expected: 5 },
+    { inputs: { I: 2, R: 0 }, expected: 0, limit: true }, // Manual: fir fără rezistență
+  ],
+  '1.3-curent': [
+    { inputs: { E: 10, R: 5 }, expected: 2 }, // Manual
+    { inputs: { E: 18, R: 3 }, expected: 6 }, // Manual
+    { inputs: { E: 0, R: 5 }, expected: 0, limit: true },
+    { inputs: { E: 9, R: 0 }, expected: Infinity, limit: true },
+  ],
+  '1.3-rezistenta': [
+    { inputs: { E: 10, I: 2 }, expected: 5 }, // Manual
+    { inputs: { E: 36, I: 12 }, expected: 3 }, // Manual
+    { inputs: { E: 9, I: 0 }, expected: Infinity, limit: true },
+  ],
+  '1.4-formula': [
+    { inputs: { I: 6, E: 18 }, expected: 108 }, // Manual
+    { inputs: { I: 12, E: 36 }, expected: 432 }, // Manual
+    { inputs: { I: 0, E: 9 }, expected: 0, limit: true }, // Manual: circuit întrerupt
+  ],
+  '1.5-s-total': [
+    { inputs: { R1: 3000, R2: 15000 }, expected: 18000 }, // Manual: 3k + (10k + 5k)
+    { inputs: { R1: 100, R2: 220 }, expected: 320 },
+    { inputs: { R1: 100, R2: 0 }, expected: 100, limit: true },
+  ],
+  '1.5-p-total': [
+    { inputs: { R1: 10000, R2: 2000 / 3 }, expected: 625 }, // Manual: 10k cu 2k și 1k
+    { inputs: { R1: 100, R2: 100 }, expected: 50 },
+    { inputs: { R1: 100, R2: Infinity }, expected: 100, limit: true },
+    { inputs: { R1: 100, R2: 0 }, expected: 0, limit: true },
+  ],
+  '1.6-kcl': [
+    { inputs: { I1: 2, I2: 3 }, expected: 5 }, // Manual
+    { inputs: { I1: 12, I2: 8 }, expected: 20 },
+    { inputs: { I1: 4, I2: 0 }, expected: 4, limit: true },
+  ],
+  '1.7-formula': [
+    { inputs: { E: 45, Rn: 5000, Rt: 22500 }, expected: 10 }, // Manual: 2 mA prin 5 kΩ
+    { inputs: { E: 180, Rn: 5000, Rt: 22500 }, expected: 40 }, // Manual
+    { inputs: { E: 9, Rn: 0, Rt: 1000 }, expected: 0, limit: true },
+    { inputs: { E: 9, Rn: 1000, Rt: 1000 }, expected: 9, limit: true },
+  ],
+  '1.8-invers': [
+    { inputs: { T: 10 }, expected: 0.1 }, // Manual
+    { inputs: { T: 0.02 }, expected: 50 },
+    { inputs: { T: 0 }, expected: Infinity, limit: true },
+  ],
+  '1.8-sinusrms': [
+    { inputs: { V: 1 }, expected: 0.707 }, // Manual
+    { inputs: { V: 10 }, expected: 7.07 },
+    { inputs: { V: 0 }, expected: 0, limit: true },
+  ],
   '4.8-mult': [
     // Sursa: factorul 0,9 pune limita la 90% din toleranță.
     { inputs: { g: 0.9, L: 100 }, expected: 90 },

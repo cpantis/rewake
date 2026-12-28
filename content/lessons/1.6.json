@@ -1,0 +1,193 @@
+{
+  "id": "1.6",
+  "status": "draft",
+  "goal": "cum verifici dacă tensiunile și curenții măsurați se potrivesc între ei.",
+  "cards": [
+    {
+      "id": "1.6-k-kvl",
+      "kind": "learn",
+      "title": "Tensiunile se închid la zero",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.6-kvl"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.6-algebrica"
+        },
+        {
+          "type": "analogy",
+          "text": "Urci și cobori pe un traseu de munte. Când te întorci la mașină, diferența de altitudine este zero."
+        }
+      ]
+    },
+    {
+      "id": "1.6-k-bucla",
+      "kind": "learn",
+      "title": "Ce este o buclă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.6-bucla"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.6-oriunde"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.6-orice"
+        }
+      ]
+    },
+    {
+      "id": "1.6-k-necunoscuta",
+      "kind": "learn",
+      "title": "Afli ce nu poți măsura",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.6-necunoscuta"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.5-s-tensiune"
+        }
+      ]
+    },
+    {
+      "id": "1.6-q-kvl",
+      "kind": "question",
+      "prompt": "Parcurgi o buclă întreagă și aduni tensiunile cu semn. Ce obții?",
+      "options": [
+        "Tensiunea bateriei",
+        "Zero",
+        "Curentul total"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.6-kvl"
+        }
+      ]
+    },
+    {
+      "id": "1.6-k-kcl",
+      "kind": "learn",
+      "title": "Ce intră într-un nod trebuie să iasă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.6-kcl"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/1.6-nod.svg",
+        "alt": "Un nod cu săgeți care intră din stânga și de jos și o săgeată groasă care iese spre dreapta.",
+        "claimIds": [
+          "1.6-kcl",
+          "1.6-tevi"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.6-tevi"
+        },
+        {
+          "type": "example",
+          "text": "Într-un nod intră {I1} mA și {I2} mA. Ies {=} mA.",
+          "claimId": "1.6-kcl",
+          "inputs": {
+            "I1": 12,
+            "I2": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.6-k-minus",
+      "kind": "learn",
+      "title": "Ce înseamnă minus",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.6-semn"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: când o măsurătoare iese negativă la voi, ce verificați întâi, sondele sau placa?"
+        }
+      ]
+    },
+    {
+      "id": "1.6-q-kcl",
+      "kind": "question",
+      "prompt": "Într-un nod intră curent pe mai multe fire și iese pe unul singur. Cât curent iese?",
+      "options": [
+        "Suma celor care intră",
+        "Media lor",
+        "Cel mai mic dintre ei"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.6-kcl"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.6-tevi"
+        }
+      ]
+    },
+    {
+      "id": "1.6-e-nod",
+      "kind": "exercise",
+      "title": "Găsește curentul",
+      "prompt": "Pe hârtie: într-un nod intră 2 mA și 3 mA, pe fire diferite. Cât iese pe celălalt fir? Scrie și ce ai crede dacă ai măsura mult mai puțin.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "1.6-semn"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.6-tevi"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.6-kcl"
+        }
+      ]
+    },
+    {
+      "id": "1.6-q-necunoscuta",
+      "kind": "question",
+      "prompt": "Știi toate tensiunile dintr-o buclă, în afară de una. Ce poți face?",
+      "options": [
+        "Nimic fără osciloscop",
+        "Măsori doar curentul",
+        "O calculezi cu KVL"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.6-necunoscuta"
+        }
+      ]
+    }
+  ]
+}

@@ -42,7 +42,7 @@ async function open(options, url = main.url) {
   return { context, page, errors, done: async () => { assert.deepEqual(errors, []); await context.close(); } };
 }
 const go = async (page, hash) => { await page.evaluate((h) => { location.hash = h; }, hash); };
-const lessons = ['1.1', '1.2', '1.9', '4.1', '4.2', '4.3', '4.5', '4.6', ...Array.from({ length: 6 }, (_, i) => `4.${i + 7}`), ...Array.from({ length: 12 }, (_, i) => `5.${i + 1}`)].map((id) => JSON.parse(readFileSync(`content/lessons/${id}.json`, 'utf8')));
+const lessons = [...Array.from({ length: 9 }, (_, i) => `1.${i + 1}`), '4.1', '4.2', '4.3', '4.5', '4.6', ...Array.from({ length: 6 }, (_, i) => `4.${i + 7}`), ...Array.from({ length: 12 }, (_, i) => `5.${i + 1}`)].map((id) => JSON.parse(readFileSync(`content/lessons/${id}.json`, 'utf8')));
 const allCards = lessons.flatMap((l) => l.cards);
 /** Prima întrebare din feed și textele ei, citite din conținut. */
 const Q = allCards.find((c) => c.kind === 'question');

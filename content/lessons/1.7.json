@@ -1,0 +1,204 @@
+{
+  "id": "1.7",
+  "status": "draft",
+  "goal": "cum obții o tensiune mai mică din una mai mare, cu rezistoare.",
+  "cards": [
+    {
+      "id": "1.7-k-ce",
+      "kind": "learn",
+      "title": "Tensiunea se împarte",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.7-ce"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/1.7-divizor.svg",
+        "alt": "Sursa este legată la rezistoare în serie. Ieșirea se ia de pe rezistorul de jos.",
+        "claimIds": [
+          "1.7-ce"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.7-mare"
+        },
+        {
+          "type": "analogy",
+          "text": "Prietenii împart nota de plată după cât a mâncat fiecare."
+        }
+      ]
+    },
+    {
+      "id": "1.7-k-formula",
+      "kind": "learn",
+      "title": "Cât primește fiecare",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.7-formula"
+        }
+      ],
+      "more": [
+        {
+          "type": "example",
+          "text": "Sursa are {E} V, rezistorul măsurat {Rn} Ω, iar totalul este {Rt} Ω. Pe el sunt {=} V.",
+          "claimId": "1.7-formula",
+          "inputs": {
+            "E": 12,
+            "Rn": 1000,
+            "Rt": 4000
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.7-k-raport",
+      "kind": "learn",
+      "title": "Contează raportul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.7-raport"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.5-s-total"
+        }
+      ]
+    },
+    {
+      "id": "1.7-q-mare",
+      "kind": "question",
+      "prompt": "În serie sunt un rezistor mare și unul mic. Pe care este tensiunea mai mare?",
+      "options": [
+        "Pe cel mic",
+        "Pe cel mare",
+        "Pe amândouă la fel"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.7-mare"
+        }
+      ]
+    },
+    {
+      "id": "1.7-k-pot",
+      "kind": "learn",
+      "title": "Un divizor pe care îl rotești",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.7-pot"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.7-mijloc"
+        }
+      ]
+    },
+    {
+      "id": "1.7-k-invers",
+      "kind": "learn",
+      "title": "Greșeala frecventă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.7-invers"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.7-unu"
+        }
+      ]
+    },
+    {
+      "id": "1.7-k-masura",
+      "kind": "learn",
+      "title": "Unde îl întâlnești",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.7-masura"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: folosește standul divizoare ca să măsoare tensiuni mai mari și cum sunt ele verificate?"
+        }
+      ]
+    },
+    {
+      "id": "1.7-q-mijloc",
+      "kind": "question",
+      "prompt": "Potențiometrul este exact la mijloc. Cât obții la ieșire?",
+      "options": [
+        "Jumătate din tensiunea aplicată",
+        "Toată tensiunea",
+        "Zero"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.7-mijloc"
+        }
+      ]
+    },
+    {
+      "id": "1.7-e-proiect",
+      "kind": "exercise",
+      "title": "Alege rezistoarele",
+      "prompt": "Pe hârtie: ai o baterie de cel mult câțiva volți și vrei la ieșire jumătate din tensiunea ei. Cum trebuie să fie rezistoarele, unul față de altul? Verifică cu formula.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "1.7-formula"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.7-mare"
+        },
+        {
+          "type": "example",
+          "text": "Cu {E} V, {Rn} Ω măsurați și {Rt} Ω în total, ieșirea are {=} V.",
+          "claimId": "1.7-formula",
+          "inputs": {
+            "E": 9,
+            "Rn": 10000,
+            "Rt": 20000
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.7-q-raport",
+      "kind": "question",
+      "prompt": "Tensiunea sursei se dublează, rezistoarele rămân aceleași. Ce rămâne la fel?",
+      "options": [
+        "Tensiunea de pe fiecare rezistor",
+        "Curentul",
+        "Raportul dintre tensiuni"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.7-raport"
+        }
+      ]
+    }
+  ]
+}

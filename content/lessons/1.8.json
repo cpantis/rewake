@@ -1,0 +1,215 @@
+{
+  "id": "1.8",
+  "status": "draft",
+  "goal": "ce deosebește curentul continuu de cel alternativ și ce înseamnă frecvență, vârf și RMS.",
+  "cards": [
+    {
+      "id": "1.8-k-dc",
+      "kind": "learn",
+      "title": "Un sens sau dus-întors",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.8-dc"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.8-ac"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/1.8-unde.svg",
+        "alt": "Sus, o linie dreaptă pentru DC. Jos, o undă sinusoidală pentru AC, cu perioada și vârful marcate.",
+        "claimIds": [
+          "1.8-dc",
+          "1.8-ac",
+          "1.8-perioada",
+          "1.8-varf"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.8-baterie"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.8-sinus"
+        },
+        {
+          "type": "analogy",
+          "text": "Curentul continuu este un râu. Cel alternativ seamănă cu valurile care vin și pleacă."
+        }
+      ]
+    },
+    {
+      "id": "1.8-k-perioada",
+      "kind": "learn",
+      "title": "Cât durează un ciclu",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.8-perioada"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.8-frecventa"
+        }
+      ]
+    },
+    {
+      "id": "1.8-k-invers",
+      "kind": "learn",
+      "title": "Din perioadă în frecvență",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.8-invers"
+        }
+      ],
+      "more": [
+        {
+          "type": "example",
+          "text": "O undă cu perioada de {T} s are frecvența de {=} Hz.",
+          "claimId": "1.8-invers",
+          "inputs": {
+            "T": 0.001
+          }
+        },
+        {
+          "type": "claim",
+          "claimId": "1.8-europa"
+        }
+      ]
+    },
+    {
+      "id": "1.8-q-baterie",
+      "kind": "question",
+      "prompt": "Ce fel de curent dă o baterie?",
+      "options": [
+        "Alternativ",
+        "Continuu",
+        "Amândouă, pe rând"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.8-baterie"
+        }
+      ]
+    },
+    {
+      "id": "1.8-k-varf",
+      "kind": "learn",
+      "title": "Cât de înaltă este unda",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.8-varf"
+        }
+      ]
+    },
+    {
+      "id": "1.8-k-rms",
+      "kind": "learn",
+      "title": "RMS: echivalentul în curent continuu",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.8-rms"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.8-sinusrms"
+        },
+        {
+          "type": "example",
+          "text": "O undă sinusoidală cu vârful de {V} V are aproximativ {=} V RMS.",
+          "claimId": "1.8-sinusrms",
+          "inputs": {
+            "V": 10
+          }
+        },
+        {
+          "type": "claim",
+          "claimId": "1.8-forma"
+        }
+      ]
+    },
+    {
+      "id": "1.8-k-job",
+      "kind": "learn",
+      "title": "Ce te privește la început",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.1-opreste"
+        },
+        {
+          "type": "job",
+          "text": "Rețeaua electrică nu este teren de exersat. Întreabă mentorul: unde apare tensiune alternativă la stand și cine are voie să lucreze acolo?"
+        }
+      ]
+    },
+    {
+      "id": "1.8-q-frecventa",
+      "kind": "question",
+      "prompt": "Perioada unei unde se scurtează. Ce face frecvența?",
+      "options": [
+        "Crește",
+        "Scade",
+        "Rămâne la fel"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.8-invers"
+        }
+      ]
+    },
+    {
+      "id": "1.8-e-unda",
+      "kind": "exercise",
+      "title": "Citește o undă desenată",
+      "prompt": "Pe hârtie, desenează o undă care face un ciclu în 10 s. Marchează perioada și vârful, apoi scrie frecvența.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "1.8-perioada"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.8-varf"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.8-invers"
+        }
+      ]
+    },
+    {
+      "id": "1.8-q-rms",
+      "kind": "question",
+      "prompt": "Un aparat afișează „V RMS”. Ce îți spune valoarea?",
+      "options": [
+        "Tensiunea cea mai mare atinsă",
+        "Frecvența undei",
+        "Tensiunea continuă cu același efect de încălzire"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.8-rms"
+        }
+      ]
+    }
+  ]
+}

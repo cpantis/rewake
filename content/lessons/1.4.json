@@ -1,0 +1,199 @@
+{
+  "id": "1.4",
+  "status": "draft",
+  "goal": "cum calculezi puterea și de ce se poate arde un rezistor.",
+  "cards": [
+    {
+      "id": "1.4-k-ce",
+      "kind": "learn",
+      "title": "Cât de repede lucrează curentul",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.4-ce"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Un procesor mai puternic face aceeași treabă în mai puțin timp."
+        }
+      ]
+    },
+    {
+      "id": "1.4-k-formula",
+      "kind": "learn",
+      "title": "Tensiune ori curent",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.4-formula"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.4-impreuna"
+        },
+        {
+          "type": "example",
+          "text": "La {E} V și {I} A, puterea este {=} W.",
+          "claimId": "1.4-formula",
+          "inputs": {
+            "E": 5,
+            "I": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.4-k-caldura",
+      "kind": "learn",
+      "title": "Puterea devine căldură",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.4-caldura"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/1.4-rezistoare.svg",
+        "alt": "Un rezistor mic și unul mai mare. Cel mare elimină mai multă căldură.",
+        "claimIds": [
+          "1.4-caldura",
+          "1.4-marime"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.4-marime"
+        }
+      ]
+    },
+    {
+      "id": "1.4-q-deschis",
+      "kind": "question",
+      "prompt": "Un circuit este întrerupt, dar sursa are tensiune. Câtă putere se consumă?",
+      "options": [
+        "Depinde cât de mare este tensiunea",
+        "Zero",
+        "Puterea maximă"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.4-deschis"
+        }
+      ]
+    },
+    {
+      "id": "1.4-k-nominal",
+      "kind": "learn",
+      "title": "Fiecare rezistor are o limită",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.4-nominal"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.4-sfert"
+        },
+        {
+          "type": "example",
+          "text": "Un rezistor cu {E} V pe el și {I} A prin el elimină {=} W. Compari valoarea cu puterea lui nominală.",
+          "claimId": "1.4-formula",
+          "inputs": {
+            "E": 9,
+            "I": 0.02
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.4-k-dublu",
+      "kind": "learn",
+      "title": "O surpriză la dublare",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.4-dublu"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: ce componente de pe plăcile testate se încălzesc și ce faci dacă una este mai fierbinte decât de obicei?"
+        }
+      ]
+    },
+    {
+      "id": "1.4-q-nominal",
+      "kind": "question",
+      "prompt": "Ce spune puterea nominală a unui rezistor?",
+      "options": [
+        "Câtă căldură poate elimina fără să se strice",
+        "Cât curent dă",
+        "Ce rezistență are"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.4-nominal"
+        }
+      ]
+    },
+    {
+      "id": "1.4-e-ars",
+      "kind": "exercise",
+      "title": "Se arde sau nu?",
+      "prompt": "Pe hârtie: un rezistor lucrează la 10 V și 2 A. Cât are rezistența? Ce putere trebuie să suporte?",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "1.4-exemplu"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.3-rezistenta"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.4-ars"
+        },
+        {
+          "type": "example",
+          "text": "Puterea la {E} V și {I} A este {=} W.",
+          "claimId": "1.4-formula",
+          "inputs": {
+            "E": 10,
+            "I": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.4-q-formula",
+      "kind": "question",
+      "prompt": "Curentul rămâne la fel, iar tensiunea crește. Ce face puterea?",
+      "options": [
+        "Scade",
+        "Rămâne la fel",
+        "Crește"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.4-formula"
+        }
+      ]
+    }
+  ]
+}

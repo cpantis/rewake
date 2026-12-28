@@ -1,0 +1,84 @@
+[
+  {
+    "id": "1.7-ce",
+    "text": "Un circuit în serie împarte tensiunea sursei în părți cu raport constant. De aceea se numește divizor de tensiune (voltage divider).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "called a voltage divider for its ability to proportion -- or divide -- the total voltage into fractional portions of constant ratio",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.7-formula",
+    "text": "Tensiunea de pe un rezistor depinde de cât reprezintă el din rezistența totală.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "the proportions being strictly dependent upon resistances: ERn = ETotal (Rn / RTotal)",
+    "checkedAt": "2026-12-28",
+    "formula": "ERn = ETotal (Rn / RTotal)"
+  },
+  {
+    "id": "1.7-mare",
+    "text": "Rezistorul mai mare ia o tensiune mai mare.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "the voltage drop across each resistor is proportional to its resistance, given that the current is the same through all resistors",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.7-raport",
+    "text": "Dacă schimbi tensiunea sursei, raportul dintre tensiuni rămâne la fel.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "The proportionality of voltage drops (ratio of one to another) is strictly a function of resistance values.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.7-pot",
+    "text": "Potențiometrul este un rezistor cu contact mobil, folosit des ca divizor reglabil.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "A potentiometer is a variable-resistance component with three connection points, frequently used as an adjustable voltage divider.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.7-mijloc",
+    "text": "La 50%, adică la mijloc, dă jumătate din tensiunea aplicată.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "moved to the 50 percent (exact center) position, the voltage dropped between wiper and either outside terminal would be exactly 1/2 of the applied voltage",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.7-invers",
+    "text": "Greșeală frecventă: inversezi raportul rezistențelor.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "It is quite easy to confuse these two equations, getting the resistance ratios backwards.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.7-unu",
+    "text": "Verificare rapidă: raportul trebuie să fie mai mic decât unu.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "both ratios in the voltage and current divider equations must equal less than one",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.7-masura",
+    "text": "Aparatele de măsură folosesc divizoare ca să împartă o tensiune în proporții precise.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_6.html",
+    "section": "Divider circuits and Kirchhoff's Laws",
+    "quote": "Voltage dividers find wide application in electric meter circuits",
+    "checkedAt": "2026-12-28"
+  }
+]

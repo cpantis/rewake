@@ -1,0 +1,112 @@
+[
+  {
+    "id": "1.8-dc",
+    "text": "Curentul continuu (DC) își păstrează polaritatea sau direcția în timp.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "section": "Basic AC theory",
+    "quote": "meaning voltage or current that maintains constant polarity or direction, respectively, over time",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.8-ac",
+    "text": "Curentul alternativ (AC) își schimbă polaritatea sau direcția în timp.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "section": "Basic AC theory",
+    "quote": "meaning voltage or current that changes polarity or direction, respectively, over time",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.8-baterie",
+    "text": "O baterie dă curent continuu.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "section": "Basic AC theory",
+    "quote": "DC is the kind of electricity made by a battery (with definite positive and negative terminals)",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.8-sinus",
+    "text": "Tensiunea dată de un alternator are forma unei unde sinusoidale (sine wave).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "section": "Basic AC theory",
+    "quote": "AC produced by an electromechanical alternator follows the graphical shape of a sine wave.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.8-perioada",
+    "text": "Perioada (period) este timpul în care unda face un ciclu complet.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "section": "Basic AC theory",
+    "quote": "The period of a wave is the amount of time it takes to complete one cycle.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.8-frecventa",
+    "text": "Frecvența (frequency) este numărul de cicluri pe secundă. Se măsoară în hertzi (Hz).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "section": "Basic AC theory",
+    "quote": "Usually measured in Hertz (Hz), 1 Hz being equal to one complete wave cycle per second.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.8-invers",
+    "text": "Perioada și frecvența sunt una inversul celeilalte. La o perioadă de 10 s, frecvența este 0,1 Hz.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "section": "Basic AC theory",
+    "quote": "if a wave has a period of 10 seconds, its frequency will be 0.1 Hz, or 1/10 of a cycle per second",
+    "checkedAt": "2026-12-28",
+    "formula": "Frequency = 1/(period in seconds)"
+  },
+  {
+    "id": "1.8-europa",
+    "text": "În rețeaua din Europa, frecvența este de 50 Hz.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "section": "Basic AC theory",
+    "quote": "In Europe, where the power system frequency is 50 Hz, the AC voltage only completes 50 cycles every second.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.8-varf",
+    "text": "Valoarea de vârf (peak) este înălțimea undei, măsurată de la zero.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "section": "Basic AC theory",
+    "quote": "Peak amplitude is the height of an AC waveform as measured from the zero mark to the highest positive or lowest negative point",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.8-rms",
+    "text": "Valoarea RMS spune ce tensiune continuă ar încălzi la fel un rezistor.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "section": "Basic AC theory",
+    "quote": "is a way of expressing an AC quantity of voltage or current in terms functionally equivalent to DC",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.8-sinusrms",
+    "text": "La o undă sinusoidală, RMS este aproximativ 0,707 din vârf.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "section": "Basic AC theory",
+    "quote": "For a sine wave, the RMS value is approximately 0.707 of its peak value.",
+    "checkedAt": "2026-12-28",
+    "formula": "the RMS value is approximately 0.707 of its peak value"
+  },
+  {
+    "id": "1.8-forma",
+    "text": "Raportul acesta nu mai este valabil dacă unda este deformată.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/AC/AC_1.html",
+    "section": "Basic AC theory",
+    "quote": "The RMS and average values of distorted waveshapes are not related by the same ratios",
+    "checkedAt": "2026-12-28"
+  }
+]

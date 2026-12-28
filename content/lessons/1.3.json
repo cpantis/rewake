@@ -1,0 +1,201 @@
+{
+  "id": "1.3",
+  "status": "draft",
+  "goal": "cum afli curentul, tensiunea sau rezistența când le știi pe celelalte.",
+  "cards": [
+    {
+      "id": "1.3-k-lege",
+      "kind": "learn",
+      "title": "Mărimile sunt legate între ele",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.3-lege"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.3-proportional"
+        },
+        {
+          "type": "analogy",
+          "text": "Furtunul de grădină: mai multă presiune împinge mai multă apă, un furtun mai îngust lasă mai puțină."
+        }
+      ]
+    },
+    {
+      "id": "1.3-k-curent",
+      "kind": "learn",
+      "title": "Cât curent trece?",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.3-curent"
+        }
+      ],
+      "more": [
+        {
+          "type": "example",
+          "text": "Bateria are {E} V, iar rezistorul {R} Ω. Curentul este {=} A.",
+          "claimId": "1.3-curent",
+          "inputs": {
+            "E": 9,
+            "R": 450
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.3-k-rest",
+      "kind": "learn",
+      "title": "Afli orice mărime care lipsește",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.3-alta"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/1.3-triunghi.svg",
+        "alt": "Triunghi cu E sus, I și R jos. Acoperi litera căutată și vezi ce rămâne.",
+        "claimIds": [
+          "1.3-triunghi",
+          "1.3-rezistenta"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.3-triunghi"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.3-rezistenta"
+        },
+        {
+          "type": "example",
+          "text": "Măsori {E} V pe un rezistor prin care trec {I} A. Rezistența este {=} Ω.",
+          "claimId": "1.3-rezistenta",
+          "inputs": {
+            "E": 5,
+            "I": 0.01
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.3-q-curent",
+      "kind": "question",
+      "prompt": "Tensiunea rămâne la fel, dar rezistența crește. Ce face curentul?",
+      "options": [
+        "Crește",
+        "Scade",
+        "Nu se schimbă"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.3-curent"
+        }
+      ]
+    },
+    {
+      "id": "1.3-k-kilo",
+      "kind": "learn",
+      "title": "Când vezi litera k",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.3-kilo"
+        }
+      ]
+    },
+    {
+      "id": "1.3-k-limite",
+      "kind": "learn",
+      "title": "Unde nu merge orbește",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.3-filament"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.3-neliniar"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: pe ce plăci folosiți calculul acesta?"
+        }
+      ]
+    },
+    {
+      "id": "1.3-q-proportional",
+      "kind": "question",
+      "prompt": "Pe un rezistor stabil dublezi tensiunea. Ce face curentul?",
+      "options": [
+        "Se dublează",
+        "Se înjumătățește",
+        "Rămâne la fel"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.3-proportional"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.3-curent"
+        }
+      ]
+    },
+    {
+      "id": "1.3-e-calcul",
+      "kind": "exercise",
+      "title": "Calculează pe hârtie",
+      "prompt": "Un circuit are o baterie de 10 V și un rezistor de 5 Ω. Cât curent trece? Apoi scrie ce s-ar întâmpla dacă rezistorul ar avea 5 kΩ.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "1.3-exemplu"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.3-kilo"
+        },
+        {
+          "type": "example",
+          "text": "Cu {R} Ω la {E} V, curentul este {=} A.",
+          "claimId": "1.3-curent",
+          "inputs": {
+            "E": 10,
+            "R": 5000
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.3-q-lege",
+      "kind": "question",
+      "prompt": "Știi curentul și rezistența. Cum afli tensiunea?",
+      "options": [
+        "Le aduni",
+        "Împarți curentul la rezistență",
+        "Le înmulțești"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.3-lege"
+        }
+      ]
+    }
+  ]
+}

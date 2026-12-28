@@ -27,7 +27,7 @@ function disclosure(closed: string, open: string, className: string, body: HTMLE
 }
 
 /** Leagă numărul de unitate cu spațiu nedespărțitor: „1500 V” rămâne pe un rând. */
-export const keepUnits = (text: string): string => text.replace(/(\d) (?=[a-zµ]{0,2}[VAWJCΩF]\b|[kM]?Ω|mm\b)/g, '$1\u00a0');
+export const keepUnits = (text: string): string => text.replace(/(\d) (?=[a-zµ]{0,2}[VAWJCΩF]\b|[kM]?Ω|[mcµ]?m\b|[kM]?Hz\b|m?s\b)/g, '$1\u00a0');
 
 export function renderBlock(block: Block, ctx: Pick<CardContext, 'claims' | 'sources'>): HTMLElement {
   switch (block.type) {
@@ -78,7 +78,7 @@ function renderQuestion(card: Question, ctx: CardContext, titleId: string): HTML
 
 export function renderCard(card: Card, ctx: CardContext): HTMLElement {
   const titleId = nextId();
-  const title = h('h2', { id: titleId, tabindex: '-1' }, card.kind === 'question' ? card.prompt : card.title);
+  const title = h('h2', { id: titleId, tabindex: '-1' }, keepUnits(card.kind === 'question' ? card.prompt : card.title));
   const tag = card.kind === 'question' ? (ctx.review ? 'De reluat' : 'Întrebare') : card.kind === 'exercise' ? 'Exercițiu' : card.kind === 'safety' ? 'Siguranță' : null;
   const el = h('article', { class: `card card-${card.kind}`, 'aria-labelledby': titleId, 'data-card': card.id },
     h('header', { class: 'card-head' },
@@ -90,7 +90,7 @@ export function renderCard(card: Card, ctx: CardContext): HTMLElement {
   if (card.kind === 'question') el.append(...renderQuestion(card, ctx, titleId));
   if (card.kind === 'safety') el.append(...card.body.map((b) => renderBlock(b, ctx)));
   if (card.kind === 'exercise') {
-    el.append(h('p', {}, card.prompt),
+    el.append(h('p', {}, keepUnits(card.prompt)),
       ...(card.link ? [h('a', { class: 'button', href: card.link.href, download: card.link.href.endsWith('.csv') }, card.link.label)] : []),
       ...disclosure('Arată rezolvarea', 'Ascunde rezolvarea', 'solve-button', h('div', { class: 'more' }, ...card.solution.map((b) => renderBlock(b, ctx)))));
   }

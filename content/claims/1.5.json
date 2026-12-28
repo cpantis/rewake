@@ -1,0 +1,112 @@
+[
+  {
+    "id": "1.5-serie",
+    "text": "În serie (series), componentele sunt legate cap la cap. Electronii au o singură cale.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+    "section": "Series and parallel circuits",
+    "quote": "In a series circuit, all components are connected end-to-end, forming a single path for electrons to flow.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.5-paralel",
+    "text": "În paralel (parallel), toate componentele sunt legate între aceleași două seturi de puncte.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+    "section": "Series and parallel circuits",
+    "quote": "In a parallel circuit, all components are connected across each other, forming exactly two sets of electrically common points.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.5-zigzag",
+    "text": "Cel mai obișnuit simbol pentru rezistor este o linie în zigzag.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "The most common schematic symbol for a resistor is a zig-zag line",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.5-dreptunghi",
+    "text": "Un alt simbol este un dreptunghi mic.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "an alternative schematic symbol for a resistor looks like a small, rectangular box",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.5-s-curent",
+    "text": "În serie, curentul este același prin fiecare componentă.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+    "section": "Series and parallel circuits",
+    "quote": "the amount of current is the same through any component in the circuit",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.5-s-total",
+    "text": "Rezistențele în serie se adună.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+    "section": "Series and parallel circuits",
+    "quote": "Total resistance in a series circuit is equal to the sum of the individual resistances: RTotal = R1 + R2 + . . . Rn",
+    "checkedAt": "2026-12-28",
+    "formula": "RTotal = R1 + R2 + . . . Rn"
+  },
+  {
+    "id": "1.5-s-tensiune",
+    "text": "Tensiunile de pe componente, adunate, dau tensiunea sursei.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+    "section": "Series and parallel circuits",
+    "quote": "the supply voltage is equal to the sum of the individual voltage drops",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.5-p-tensiune",
+    "text": "În paralel, tensiunea este aceeași pe toate componentele.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+    "section": "Series and parallel circuits",
+    "quote": "the voltage is equal across all components in the circuit",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.5-p-curent",
+    "text": "Curentul total este suma curenților din ramuri (branches).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+    "section": "Series and parallel circuits",
+    "quote": "the total circuit current is equal to the sum of the individual branch currents",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.5-p-total",
+    "text": "Rezistența totală în paralel este mai mică decât oricare dintre rezistențe.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+    "section": "Series and parallel circuits",
+    "quote": "resistance in a parallel circuit is less than any of the individual resistances: RTotal = 1 / (1/R1 + 1/R2 + . . . 1/Rn)",
+    "checkedAt": "2026-12-28",
+    "formula": "RTotal = 1 / (1/R1 + 1/R2 + . . . 1/Rn)"
+  },
+  {
+    "id": "1.5-greseala",
+    "text": "Greșeală de evitat: folosești tensiunea totală cu rezistența unei singure componente. Rezultatul nu corespunde niciunei mărimi din circuit.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+    "section": "Series and parallel circuits",
+    "quote": "plug a figure for total voltage into an Ohm's Law equation with a figure for individual resistance, the result would not relate accurately to any",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.5-exemplu",
+    "text": "În exemplul din manual, 3 kΩ, 10 kΩ și 5 kΩ în serie dau 18 kΩ.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_5.html",
+    "section": "Series and parallel circuits",
+    "quote": "we had a 3 kΩ, 10 kΩ, and 5 kΩ resistor in series, giving us a total resistance of 18 kΩ",
+    "checkedAt": "2026-12-28"
+  }
+]

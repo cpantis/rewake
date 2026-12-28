@@ -1,0 +1,95 @@
+[
+  {
+    "id": "1.3-lege",
+    "text": "Legea lui Ohm: tensiunea (E) este curentul (I) înmulțit cu rezistența (R).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "In this algebraic expression, voltage (E) is equal to current (I) multiplied by resistance (R).",
+    "checkedAt": "2026-12-28",
+    "formula": "E = IR"
+  },
+  {
+    "id": "1.3-curent",
+    "text": "Curentul este tensiunea împărțită la rezistență.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "we calculated current through the circuit by dividing voltage by resistance (I=E/R)",
+    "checkedAt": "2026-12-28",
+    "formula": "I=E/R"
+  },
+  {
+    "id": "1.3-rezistenta",
+    "text": "La fel afli rezistența din tensiune și curent.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "Ohm's Law: E = IR ; I = E/R ; R = E/I",
+    "checkedAt": "2026-12-28",
+    "formula": "R = E/I"
+  },
+  {
+    "id": "1.3-proportional",
+    "text": "La aceeași temperatură, curentul printr-un conductor de metal crește proporțional cu tensiunea.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "the amount of electric current through a metal conductor in a circuit is directly proportional to the voltage impressed across it, for any given temperature",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.3-alta",
+    "text": "Dacă știi oricare două mărimi, o afli pe a treia.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "we know the values of any two of the three quantities (voltage, current, and resistance) in this circuit, we can use Ohm's Law to determine",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.3-triunghi",
+    "text": "Un truc de memorat: pui literele E, I și R într-un triunghi și acoperi litera pe care o cauți.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "First, arrange the letters E, I, and R in a triangle like this",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.3-exemplu",
+    "text": "În exemplul din manual, o baterie de 10 V și un rezistor de 5 Ω dau un curent de 2 A.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "With a 10 volt battery and a 5 Ω resistor, the circuit current will be 2 amps.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.3-kilo",
+    "text": "5 kΩ (kiloohmi) înseamnă 5000 Ω.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_4.html",
+    "section": "Metric notation",
+    "quote": "it has a 5 kΩ (5 kilo-ohm, or 5,000 ohm) resistor instead of a 5 Ω resistor",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.3-filament",
+    "text": "Atenție: la un bec cu filament, rezistența crește mult când filamentul se încălzește.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "the resistance of the filament wire will increase dramatically as it warms from room temperature to operating temperature",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.3-neliniar",
+    "text": "Legea lui Ohm nu ajută mult la componentele a căror rezistență se schimbă cu tensiunea și curentul.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "Ohm's Law is not very useful for analyzing the behavior of components like these where resistance varies with voltage and current.",
+    "checkedAt": "2026-12-28"
+  }
+]

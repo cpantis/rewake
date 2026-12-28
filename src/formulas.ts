@@ -11,7 +11,21 @@ export interface Formula {
 export const formulas: Record<string, Formula> = {
   // 1 volt = 1 joule pe 1 coulomb. W: energia în J, Q: sarcina în C.
   '1.2-volt': { params: ['W', 'Q'], compute: ({ W, Q }) => W! / Q! },
-  // K: procent din toleranță; T: toleranța; L: numărul de abateri standard; s: abaterea standard.
+  // Tensiunea E în V, curentul I în A, rezistența R în Ω, puterea în W.
+  '1.3-lege': { params: ['I', 'R'], compute: ({ I, R }) => I! * R! },
+  '1.3-curent': { params: ['E', 'R'], compute: ({ E, R }) => E! / R! },
+  '1.3-rezistenta': { params: ['E', 'I'], compute: ({ E, I }) => E! / I! },
+  '1.4-formula': { params: ['I', 'E'], compute: ({ I, E }) => I! * E! },
+  '1.5-s-total': { params: ['R1', 'R2'], compute: ({ R1, R2 }) => R1! + R2! },
+  '1.5-p-total': { params: ['R1', 'R2'], compute: ({ R1, R2 }) => 1 / (1 / R1! + 1 / R2!) },
+  // I1, I2: curenții care intră în nod. Rezultatul: curentul care iese.
+  '1.6-kcl': { params: ['I1', 'I2'], compute: ({ I1, I2 }) => I1! + I2! },
+  // Rn: rezistorul măsurat; Rt: rezistența totală.
+  '1.7-formula': { params: ['E', 'Rn', 'Rt'], compute: ({ E, Rn, Rt }) => (E! * Rn!) / Rt! },
+  // T: perioada în secunde.
+  '1.8-invers': { params: ['T'], compute: ({ T }) => 1 / T! },
+  // V: valoarea de vârf a unei unde sinusoidale.
+  '1.8-sinusrms': { params: ['V'], compute: ({ V }) => 0.707 * V! },
   // g: factorul de guardband; L: toleranța față de nominal.
   '4.8-mult': { params: ['g', 'L'], compute: ({ g, L }) => g! * L! },
   // B: unități bune; N: unități intrate. Rezultat în procente.
@@ -20,6 +34,7 @@ export const formulas: Record<string, Formula> = {
   '4.10-produs': { params: ['p1', 'p2', 'p3'], compute: ({ p1, p2, p3 }) => (p1! * p2! * p3!) / 10_000 },
   // T: timpul disponibil; n: câte unități cere clientul în acel timp.
   '4.12-takt': { params: ['T', 'n'], compute: ({ T, n }) => T! / n! },
+  // K: procent din toleranță; T: toleranța; L: numărul de abateri standard; s: abaterea standard.
   '5.3-cg': { params: ['K', 'T', 'L', 's'], compute: ({ K, T, L, s }) => cg(K!, T!, L!, s!) },
   // m: media măsurătorilor; r: valoarea de referință.
   '5.3-cgk': { params: ['K', 'T', 'm', 'r', 'L', 's'], compute: ({ K, T, m, r, L, s }) => cgk(K!, T!, m! - r!, L!, s!) },

@@ -1,0 +1,199 @@
+{
+  "id": "1.5",
+  "status": "draft",
+  "goal": "cum recunoști un circuit în serie sau în paralel și ce rămâne la fel în fiecare.",
+  "cards": [
+    {
+      "id": "1.5-k-forma",
+      "kind": "learn",
+      "title": "Cap la cap sau alături",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.5-serie"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.5-paralel"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/1.5-serie-paralel.svg",
+        "alt": "În stânga, rezistoare în serie, pe o singură cale. În dreapta, rezistoare în paralel, fiecare pe ramura lui.",
+        "claimIds": [
+          "1.5-serie",
+          "1.5-paralel",
+          "1.5-zigzag"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.5-zigzag"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.5-dreptunghi"
+        }
+      ]
+    },
+    {
+      "id": "1.5-k-serie",
+      "kind": "learn",
+      "title": "În serie: același curent",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.5-s-curent"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.5-s-total"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.5-s-tensiune"
+        },
+        {
+          "type": "example",
+          "text": "Rezistoare de {R1} Ω și {R2} Ω în serie: {=} Ω.",
+          "claimId": "1.5-s-total",
+          "inputs": {
+            "R1": 100,
+            "R2": 220
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.5-k-paralel",
+      "kind": "learn",
+      "title": "În paralel: aceeași tensiune",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.5-p-tensiune"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "1.5-p-curent"
+        },
+        {
+          "type": "analogy",
+          "text": "Mai multe case de marcat deschise: aceiași clienți trec mai ușor."
+        }
+      ]
+    },
+    {
+      "id": "1.5-q-serie",
+      "kind": "question",
+      "prompt": "Ce este la fel prin toate componentele legate în serie?",
+      "options": [
+        "Tensiunea",
+        "Curentul",
+        "Puterea"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.5-s-curent"
+        }
+      ]
+    },
+    {
+      "id": "1.5-k-p-total",
+      "kind": "learn",
+      "title": "Mai multe căi, mai puțină rezistență",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.5-p-total"
+        }
+      ],
+      "more": [
+        {
+          "type": "example",
+          "text": "Rezistoare de {R1} Ω și {R2} Ω în paralel: {=} Ω.",
+          "claimId": "1.5-p-total",
+          "inputs": {
+            "R1": 100,
+            "R2": 100
+          }
+        }
+      ]
+    },
+    {
+      "id": "1.5-k-greseala",
+      "kind": "learn",
+      "title": "Greșeala clasică",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.5-greseala"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: poți să îmi arăți pe o placă de instruire un grup în serie și unul în paralel?"
+        }
+      ]
+    },
+    {
+      "id": "1.5-q-paralel",
+      "kind": "question",
+      "prompt": "Adaugi încă un rezistor în paralel. Ce face rezistența totală?",
+      "options": [
+        "Scade",
+        "Crește",
+        "Rămâne la fel"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.5-p-total"
+        }
+      ]
+    },
+    {
+      "id": "1.5-e-total",
+      "kind": "exercise",
+      "title": "Adună corect",
+      "prompt": "Ai în serie rezistoare de 3 kΩ, 10 kΩ și 5 kΩ. Cât este totalul? Apoi scrie de ce totalul ar fi mai mic decât fiecare dacă le-ai lega în paralel.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "1.5-exemplu"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.5-p-total"
+        }
+      ]
+    },
+    {
+      "id": "1.5-q-greseala",
+      "kind": "question",
+      "prompt": "Ai un lanț în serie și vrei curentul unui singur rezistor. Ce tensiune folosești cu rezistența lui?",
+      "options": [
+        "Tensiunea bateriei",
+        "Media tensiunilor",
+        "Tensiunea de pe acel rezistor"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "1.5-greseala"
+        }
+      ]
+    }
+  ]
+}

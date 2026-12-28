@@ -1,0 +1,102 @@
+[
+  {
+    "id": "1.4-ce",
+    "text": "Puterea (power) arată cât lucru se poate face într-un timp dat.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "Power is the measure of how much work can be done in a given amount of time.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.4-formula",
+    "text": "Puterea este curentul înmulțit cu tensiunea. Se măsoară în wați (W).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "Electrical power is almost always measured in \"watts,\" and it can be calculated by the formula P = IE.",
+    "checkedAt": "2026-12-28",
+    "formula": "P = IE"
+  },
+  {
+    "id": "1.4-impreuna",
+    "text": "Nici tensiunea singură, nici curentul singur nu îți spun puterea.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "Neither the amount of voltage alone nor the amount of current alone indicates the amount of power in an electric circuit.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.4-deschis",
+    "text": "Într-un circuit întrerupt nu trece curent, deci puterea este zero, oricât de mare ar fi tensiunea.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "there is zero power dissipated, no matter how great that voltage may be",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.4-dublu",
+    "text": "Dacă tensiunea și curentul se dublează, puterea crește de 4 ori.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "both voltage and current doubled from their previous values, the power will increase by a factor of 2 x 2, or 4",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.4-caldura",
+    "text": "Un rezistor transformă puterea în căldură.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "they do produce heat as electric power is dissipated by them in a working circuit",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.4-nominal",
+    "text": "De aceea fiecare rezistor are o putere nominală (power rating): câtă căldură poate elimina fără să se strice.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "resistors are also rated in terms of how much heat energy they can dissipate without overheating and sustaining damage",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.4-sfert",
+    "text": "În aparatele mici, majoritatea rezistoarelor au cel mult 0,25 W.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "Most resistors found in small electronic devices such as portable radios are rated at 1/4 (0.25) watt or less.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.4-marime",
+    "text": "Un rezistor mai mare poate elimina, în general, mai multă putere.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "the bigger the resistor, the higher its power dissipation rating",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.4-exemplu",
+    "text": "În exemplul din manual, la 10 V și 2 A, rezistorul are 5 Ω.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "For the circuit conditions of 10 volts and 2 amps, the resistor's resistance must be 5 Ω.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.4-ars",
+    "text": "El trebuie să suporte cel puțin 20 W. Altfel se supraîncălzește și se strică.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
+    "section": "Ohm's Law",
+    "quote": "we would have to specify a resistor with a minimum power rating of 20 watts, or else it would overheat and fail",
+    "checkedAt": "2026-12-28"
+  }
+]

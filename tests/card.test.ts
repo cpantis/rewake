@@ -37,5 +37,6 @@ it('întrebarea înregistrează doar primul răspuns', () => {
 
 it('ține numărul și unitatea pe același rând', () => {
   expect(keepUnits('35000 V, 5 mA, 4 C, 10 kΩ, 3 mm')).toBe('35000\u00a0V, 5\u00a0mA, 4\u00a0C, 10\u00a0kΩ, 3\u00a0mm');
+  expect(keepUnits('50 Hz, 10 s, 3 secunde')).toBe('50\u00a0Hz, 10\u00a0s, 3 secunde');
   expect(keepUnits('1 volt înseamnă 1 joule, 2 Volume')).toBe('1 volt înseamnă 1 joule, 2 Volume');
 });
