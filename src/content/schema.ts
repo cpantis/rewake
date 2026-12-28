@@ -15,7 +15,10 @@ export const claimSchema = z.strictObject({
   quote: text,
   checkedAt: date,
   formula: text.optional(),
+  /** Formula este imagine în sursă și nu a fost încă comparată de un om. */
   needsHumanCheck: z.boolean().optional(),
+  /** Data la care proprietarul proiectului a comparat formula cu imaginea din sursă. Nu o completează Claude. */
+  humanCheckedAt: date.optional(),
 });
 
 export const sourceSchema = z.strictObject({
@@ -36,14 +39,21 @@ const placeholder = z.strictObject({ type: z.literal('placeholder') });
 export const blockSchema = z.discriminatedUnion('type', [
   z.strictObject({ type: z.literal('claim'), claimId: id }),
   z.strictObject({ type: z.literal('analogy'), text }),
-  z.strictObject({ type: z.literal('example'), text }),
+  // Cu `claimId`, rezultatul „{=}” este calculat de cod din `inputs`. Fără, sunt doar valori alese, fără calcul.
+  z.strictObject({
+    type: z.literal('example'),
+    text,
+    claimId: id.optional(),
+    inputs: z.record(z.string().regex(/^[A-Za-z]\w*$/), z.number()).optional(),
+    unit: z.string().optional(),
+  }),
   z.strictObject({ type: z.literal('safety'), text }),
   placeholder,
 ]);
 
 const figureSchema = z.union([
   placeholder,
-  z.strictObject({ type: z.literal('svg'), src: z.string().regex(/^\/figures\/[\w.-]+\.svg$/), alt: text }),
+  z.strictObject({ type: z.literal('svg'), src: z.string().regex(/^\/figures\/[\w.-]+\.svg$/), alt: text, claimIds: z.array(id).min(1) }),
 ]);
 
 const blocks = z.array(blockSchema).min(1);

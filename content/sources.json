@@ -314,7 +314,7 @@
       "Calibrare",
       "Trasabilitate"
     ],
-    "status": "propusă",
+    "status": "acceptată",
     "reason": "Definește calibrarea și trasabilitatea; spune de ce NIST nu recomandă un interval fix."
   },
   {
@@ -328,7 +328,7 @@
       "False accept",
       "False reject"
     ],
-    "status": "propusă",
+    "status": "acceptată",
     "reason": "Definește riscul de false accept și false reject. Nu tratează retestul din producția electronică."
   },
   {
@@ -345,7 +345,7 @@
       "5 Why",
       "Lean"
     ],
-    "status": "propusă",
+    "status": "acceptată",
     "reason": "Ghid pentru apărare din SUA. Acoperă pregătirea producției și poate susține parțial PFMEA, Poka-Yoke și 5 Why. Nu descrie 8D."
   },
   {
@@ -358,7 +358,7 @@
     "topics": [
       "PFMEA"
     ],
-    "status": "propusă",
+    "status": "acceptată",
     "reason": "Explică RPN = S × O × D și de ce nu se folosește singur ca prag. Nu conține scalele de notare."
   },
   {
@@ -374,7 +374,7 @@
       "Lean",
       "Poka-Yoke"
     ],
-    "status": "propusă",
+    "status": "acceptată",
     "reason": "Glosar cu definiții scurte."
   },
   {
@@ -387,7 +387,7 @@
     "topics": [
       "Instrucțiuni de lucru"
     ],
-    "status": "propusă",
+    "status": "acceptată",
     "reason": "Explică diferența dintre work instruction și standardized work."
   },
   {
@@ -400,7 +400,7 @@
     "topics": [
       "Excel pentru date de test"
     ],
-    "status": "propusă",
+    "status": "acceptată",
     "reason": "Documentația oficială, pentru toate funcțiile cerute la lecția 5.12."
   },
   {
@@ -413,7 +413,7 @@
     "topics": [
       "SAP"
     ],
-    "status": "propusă",
+    "status": "acceptată",
     "reason": "Curs oficial SAP S/4HANA. Nu știm ce versiune folosește angajatorul."
   }
 ]

@@ -2,6 +2,7 @@ import { defineConfig } from 'vitest/config';
 import type { Plugin } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import { loadRawContent } from './src/content/load-node.ts';
+import { checkReceipt } from './src/content/receipt.ts';
 import { validateContent } from './src/content/validate.ts';
 
 /** Oprește build-ul dacă un fișier din content/ nu respectă schema. */
@@ -13,9 +14,20 @@ const checkContent = (): Plugin => ({
   },
 });
 
+/** Citatele nu se pot verifica pe Vercel (sources-cache/ nu se publică), deci build-ul cere dovada verificării locale. */
+const requireVerified = (): Plugin => ({
+  name: 'rewake-require-verified',
+  apply: 'build',
+  buildStart() {
+    const problem = checkReceipt(import.meta.dirname);
+    if (problem) this.error(problem);
+  },
+});
+
 export default defineConfig({
   plugins: [
     checkContent(),
+    requireVerified(),
     VitePWA({
       registerType: 'prompt',
       includeAssets: ['icon.svg', 'apple-touch-icon.png'],

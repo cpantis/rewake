@@ -54,7 +54,7 @@ Fiecare afirmație are: id, textul în română, sourceId, url, secțiunea, quot
 
 # Găzduire: Vercel
 - Site static, rute cu `#`, fără backend. Antetele HTTP și CSP stau în `vercel.json`; testele e2e le aplică și local.
-- `sources-cache/` nu ajunge pe Vercel, deci acolo citatele nu pot fi verificate. `npm run verify` rulează local, pe textul brut, și scrie un raport cu amprentele conținutului și ale surselor. Build-ul de pe Vercel pică dacă acel raport lipsește sau nu corespunde conținutului. (Se construiește la Promptul 3.)
+- `sources-cache/` nu ajunge pe Vercel, deci acolo citatele nu pot fi verificate. `npm run verify` rulează local, pe textul brut, și scrie un raport cu amprentele conținutului și ale surselor. Build-ul de pe Vercel pică dacă acel raport lipsește sau nu corespunde conținutului.
 - `sources-cache/` nu supraviețuiește unei sesiuni noi în cloud. Se descarcă din nou și se compară amprentele; paginile salvate manual se încarcă din nou de către mine.
 
 # Structură și comenzi
@@ -62,4 +62,8 @@ Fiecare afirmație are: id, textul în română, sourceId, url, secțiunea, quot
 - `content/source-pages.json`: paginile de descărcat. `content/sources.json`: metadatele și starea fiecărei surse. O sursă `propusă` nu se folosește până nu o aprob eu.
 - `npm run fetch-sources` descarcă textul brut și notează amprentele în `content/source-fingerprints.json`. Paginile refuzate ajung în `content/blocked.md`; nu le ocoli.
 - Textele dintr-un card sunt blocuri: `claim`, `analogy`, `example`, `safety` sau `placeholder`. Nu există bloc de text liber.
+- `npm run verify` aplică regulile din `src/content/verify.ts` pe textul brut și scrie `content/verify-report.json`. Rulează-l după orice schimbare de conținut și include raportul în commit; altfel build-ul pică.
+- La PDF-uri, `section` conține „pagina N”, numărul paginii din fișier. În română scrii 1000, nu 1.000.
+- O formulă are cod în `src/formulas.ts` și minimum trei cazuri în `tests/formula-cases.ts`, dintre care unul limită. Exemplele calculate folosesc `claimId`, `inputs` și `{=}`.
+- `humanCheckedAt` se completează doar după ce eu confirm că am comparat formula cu imaginea din sursă. Nu îl completezi din proprie inițiativă.
 - `npm run dev`, `npm test`, `npm run build` (validează conținutul), `npm run test:e2e` (după build: offline, 360 px, desktop).

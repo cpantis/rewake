@@ -1,4 +1,5 @@
 import type { Block, Card, Claim, Question, Source } from '../content/schema.ts';
+import { exampleText } from '../formulas.ts';
 import { h } from './dom.ts';
 
 export interface CardContext {
@@ -29,7 +30,7 @@ function renderBlock(block: Block, ctx: CardContext): HTMLElement {
   switch (block.type) {
     case 'placeholder': return h('p', { class: 'placeholder' }, 'Conținut în lucru');
     case 'analogy': return h('p', { class: 'marked' }, h('strong', {}, 'Analogie. '), block.text);
-    case 'example': return h('p', { class: 'marked' }, h('strong', {}, 'Exemplu cu valori alese. '), block.text);
+    case 'example': return h('p', { class: 'marked' }, h('strong', {}, 'Exemplu cu valori alese. '), exampleText(block));
     case 'safety': return h('p', {}, block.text);
     case 'claim': {
       const claim = ctx.claims.get(block.claimId);

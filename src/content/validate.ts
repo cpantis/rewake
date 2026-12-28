@@ -73,6 +73,9 @@ export function validateContent(raw: unknown): string[] {
         if (b.type === 'claim' && !claims.has(b.claimId)) errors.push(`${card.id}: afirmația ${b.claimId} nu există`);
         if (b.type === 'placeholder' && lesson.status === 'published') errors.push(`${card.id}: lecție publicată cu text în lucru`);
       }
+      if (card.kind === 'learn' && card.figure?.type === 'svg') {
+        for (const k of card.figure.claimIds) if (!claims.has(k)) errors.push(`${card.id}: afirmația ${k} nu există`);
+      }
       if (lesson.status === 'published' && card.kind === 'learn' && card.figure?.type === 'placeholder') errors.push(`${card.id}: lecție publicată cu schemă în lucru`);
     }
     if (run > 0) errors.push(`lecția ${lesson.id}: ultimul card trebuie să fie o întrebare`);
