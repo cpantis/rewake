@@ -1,0 +1,198 @@
+{
+  "id": "4.11",
+  "status": "draft",
+  "goal": "ce greșeli poate face un test și de ce retestarea nu este o soluție gratuită.",
+  "cards": [
+    {
+      "id": "4.11-k-fals",
+      "kind": "learn",
+      "title": "Feluri de a greși",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "5.1-reject"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.1-accept"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/4.11-matrice.svg",
+        "alt": "Un tabel: placă bună sau defectă pe rânduri, PASS sau FAIL pe coloane. Celulele greșite sunt false reject și false accept.",
+        "claimIds": [
+          "4.11-producator",
+          "4.11-consumator"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.11-producator"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.11-consumator"
+        },
+        {
+          "type": "analogy",
+          "text": "Alarma de incendiu care sună la pâine prăjită și alarma care tace la incendiu."
+        }
+      ]
+    },
+    {
+      "id": "4.11-k-bani",
+      "kind": "learn",
+      "title": "Cât costă un false fail",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.11-bani"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.1-rework"
+        }
+      ]
+    },
+    {
+      "id": "4.11-q-client",
+      "kind": "question",
+      "prompt": "O placă fictivă defectă primește PASS. Ce este?",
+      "options": [
+        "False accept",
+        "False reject",
+        "Un test bun"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "5.1-accept"
+        }
+      ]
+    },
+    {
+      "id": "4.11-k-secvential",
+      "kind": "learn",
+      "title": "Mai multe teste la rând",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.11-secvential"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.11-respinge"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.11-scade"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.11-creste"
+        }
+      ]
+    },
+    {
+      "id": "4.11-k-repeta",
+      "kind": "learn",
+      "title": "Repetarea automată",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.11-repeta"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Opțiunea de retry pentru un test instabil: te scapă de zgomot, dar poate ascunde un bug."
+        }
+      ]
+    },
+    {
+      "id": "4.11-q-creste",
+      "kind": "question",
+      "prompt": "Fiecare placă trece prin mai multe teste independente și un singur FAIL o respinge. Ce crește?",
+      "options": [
+        "Riscul de false accept",
+        "Riscul de false reject",
+        "Niciun risc"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.11-creste"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.11-scade"
+        }
+      ]
+    },
+    {
+      "id": "4.11-k-retest",
+      "kind": "learn",
+      "title": "Retest până la PASS",
+      "teaser": [
+        {
+          "type": "gap",
+          "topic": "efectul retestării până la PASS și rata de retest"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: de câte ori se poate retesta o placă, cine decide și unde se notează?"
+        }
+      ]
+    },
+    {
+      "id": "4.11-e-jurnal",
+      "kind": "exercise",
+      "title": "Citește jurnalul",
+      "prompt": "La un stand fictiv, multe plăci pică la început și trec la retest, fără nicio reparație. Scrie ce suspectezi întâi: plăcile sau măsurarea? Ce ai verifica?",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "5.1-reject"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.1-variatie"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.11-bani"
+        }
+      ]
+    },
+    {
+      "id": "4.11-q-producator",
+      "kind": "question",
+      "prompt": "Pe cine lovește în primul rând false reject?",
+      "options": [
+        "Pe consumator",
+        "Pe nimeni",
+        "Pe producător"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.11-producator"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.11-bani"
+        }
+      ]
+    }
+  ]
+}

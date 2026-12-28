@@ -162,3 +162,6 @@ input[type='file']::file-selector-button { margin-right: 12px; }
 .results .main { font-size: 1.375rem; color: var(--board); }
 .error { color: #a3231f; font-weight: 650; }
 .more > .job:first-child { border-top: 0; padding-top: 0; }
+.stack { display: grid; gap: inherit; }
+.checklist li { color: var(--copper); }
+.checklist li.ok { color: var(--board); }

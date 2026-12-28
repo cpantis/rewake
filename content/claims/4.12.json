@@ -1,0 +1,66 @@
+[
+  {
+    "id": "4.12-ciclu",
+    "text": "Timpul de ciclu (cycle time) este durata lucrului standard pentru un produs, fără așteptarea la coadă.",
+    "sourceId": "EPA-LEAN",
+    "url": "https://www.epa.gov/sustainability/environmental-professionals-guide-lean-and-six-sigma-appendix-c",
+    "section": "Appendix C",
+    "quote": "The amount of time to accomplish the standard work sequence for one product, excluding queue (wait) time.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.12-lead",
+    "text": "Lead time este tot drumul, de la început până la livrare, cu tot cu așteptări.",
+    "sourceId": "EPA-LEAN",
+    "url": "https://www.epa.gov/sustainability/environmental-professionals-guide-lean-and-six-sigma-appendix-c",
+    "section": "Appendix C",
+    "quote": "The total amount of time it takes to produce and deliver a product to a customer, from start to finish, including idle time",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.12-takt",
+    "text": "Takt time este timpul de producție disponibil împărțit la cererea clientului.",
+    "sourceId": "EPA-LEAN",
+    "url": "https://www.epa.gov/sustainability/environmental-professionals-guide-lean-and-six-sigma-appendix-c",
+    "section": "Appendix C",
+    "quote": "The available production time divided by the rate of customer demand.",
+    "checkedAt": "2026-12-28",
+    "formula": "The available production time divided by the rate of customer demand"
+  },
+  {
+    "id": "4.12-ritm",
+    "text": "El dă ritmul liniei.",
+    "sourceId": "EPA-LEAN",
+    "url": "https://www.epa.gov/sustainability/environmental-professionals-guide-lean-and-six-sigma-appendix-c",
+    "section": "Appendix C",
+    "quote": "Takt time sets the pace of production to match the rate of customer demand",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.12-strangulare",
+    "text": "Bottleneck este partea liniei care îi strică debitul.",
+    "sourceId": "EPA-LEAN",
+    "url": "https://www.epa.gov/sustainability/environmental-professionals-guide-lean-and-six-sigma-appendix-c",
+    "section": "Appendix C",
+    "quote": "Any part of a production line that adversely affects throughput.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.12-schimbare",
+    "text": "Changeover time este timpul dintre sfârșitul unei serii și începutul alteia.",
+    "sourceId": "EPA-LEAN",
+    "url": "https://www.epa.gov/sustainability/environmental-professionals-guide-lean-and-six-sigma-appendix-c",
+    "section": "Appendix C",
+    "quote": "The time that elapses between the completion of one production run and the beginning of another production run.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.12-instabil",
+    "text": "Dacă timpii de ciclu variază mult, nu mai știi dacă procesul merge normal.",
+    "sourceId": "TMEP-SW",
+    "url": "https://tmep.cis.tennessee.edu/standardized-work",
+    "section": "What is standardized work in manufacturing?",
+    "quote": "Cycle times are inconsistent and supervisors can't tell whether a process is running normally or not.",
+    "checkedAt": "2026-12-28"
+  }
+]

@@ -42,7 +42,8 @@ export function numbersIn(input: string, thousands: boolean): Num[] {
     const unit = m[3] ? UNITS[m[3].toLowerCase()] : undefined;
     // Tabelul ignoră majusculele, dar M (mega) și m (mili) diferă de un miliard de ori.
     const prefix = m[3]?.[0];
-    const exact = unit && unit.length > 1 && m[3]!.length === unit.length && (prefix === 'M' || prefix === 'm') ? prefix + unit.slice(1) : unit;
+    // „Mil” este doar „mil” scris cu majusculă, nu un prefix.
+    const exact = unit && unit !== 'mil' && unit.length > 1 && m[3]!.length === unit.length && (prefix === 'M' || prefix === 'm') ? prefix + unit.slice(1) : unit;
     found.push({ value: String(Number(`${m[1] ? '-' : ''}${m[2]!.replace(',', '.')}`)), ...(exact && { unit: exact }), raw: m[0].trim() });
   }
   for (const m of t.matchAll(/(?<!\p{L})\p{L}+(?!\p{L})/gu)) {

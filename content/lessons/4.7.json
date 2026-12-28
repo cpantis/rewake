@@ -1,0 +1,210 @@
+{
+  "id": "4.7",
+  "status": "draft",
+  "goal": "ce trebuie să scrii ca altcineva să poată face același test și să ia aceeași decizie.",
+  "cards": [
+    {
+      "id": "4.7-k-dut",
+      "kind": "learn",
+      "title": "Ce testezi",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.7-dut"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.7-test"
+        }
+      ]
+    },
+    {
+      "id": "4.7-k-spec",
+      "kind": "learn",
+      "title": "Ce înseamnă „trece”",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.7-spec"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.7-nume"
+        },
+        {
+          "type": "analogy",
+          "text": "Un assert fără valoarea așteptată nu testează nimic."
+        }
+      ]
+    },
+    {
+      "id": "4.7-k-placa",
+      "kind": "learn",
+      "title": "Placa noastră fictivă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.7-nominal"
+        },
+        {
+          "type": "example",
+          "text": "Placă inventată: primește 12 V și scoate 5 V. Limitele alese la ieșire sunt de la 4,75 V la 5,25 V."
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/4.7-placa.svg",
+        "alt": "O placă fictivă, cu intrarea de alimentare în stânga și ieșirea măsurată cu voltmetrul în dreapta.",
+        "claimIds": [
+          "4.7-dut"
+        ]
+      }
+    },
+    {
+      "id": "4.7-q-spec",
+      "kind": "question",
+      "prompt": "În specificație scrie doar „verifică tensiunea de ieșire”. Ce lipsește în primul rând?",
+      "options": [
+        "Culoarea plăcii",
+        "Ce valoare înseamnă PASS",
+        "Numele clientului"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.7-spec"
+        }
+      ]
+    },
+    {
+      "id": "4.7-k-conditii",
+      "kind": "learn",
+      "title": "În ce condiții măsori",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.7-sarcina"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.7-sarcina2"
+        },
+        {
+          "type": "analogy",
+          "text": "Un server poate răspunde repede când este un singur utilizator și greu când sunt mulți."
+        }
+      ]
+    },
+    {
+      "id": "4.7-k-pasi",
+      "kind": "learn",
+      "title": "Pașii, în ordine",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.7-ordine"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.7-standard"
+        }
+      ]
+    },
+    {
+      "id": "4.7-k-validare",
+      "kind": "learn",
+      "title": "Și testul se verifică",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.7-validare"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "5.7-script"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: cine scrie specificația de test, cine o aprobă și cum se anunță o schimbare?"
+        }
+      ]
+    },
+    {
+      "id": "4.7-q-sarcina",
+      "kind": "question",
+      "prompt": "De ce scrii în specificație dacă ieșirea are sau nu un consumator?",
+      "options": [
+        "Pentru că rezultatul poate fi diferit",
+        "Pentru că testul durează mai puțin",
+        "Nu este nevoie să scrii"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.7-sarcina"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.7-sarcina2"
+        }
+      ]
+    },
+    {
+      "id": "4.7-e-scrie",
+      "kind": "exercise",
+      "title": "Scrie specificația",
+      "prompt": "Deschide foaia de lucru și scrie o specificație pentru placa fictivă. Lista de verificare îți arată pe loc ce lipsește. Nu scrie date reale de la muncă. La final compară cu exemplul.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "4.7-spec"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.7-nume"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.7-sarcina2"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.7-ordine"
+        }
+      ],
+      "link": {
+        "href": "#/calculator/specificatie",
+        "label": "Deschide foaia de lucru"
+      }
+    },
+    {
+      "id": "4.7-q-ordine",
+      "kind": "question",
+      "prompt": "Ce spui prin ordinea pașilor?",
+      "options": [
+        "Care pas este mai important",
+        "Cât costă testul",
+        "În ce succesiune se execută"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.7-ordine"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "4.7-dut",
+    "text": "DUT (device under test) este placa sau produsul pe care îl testezi.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "cod și documentație",
+    "quote": "DUT refers to an individual piece of hardware being evaluated, exercised, or tested.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.7-test",
+    "text": "Un test este o serie de pași făcuți pe DUT, de obicei cu măsurători.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "cod și documentație",
+    "quote": "A test is just a series of steps performed on/with a DUT, usually along with some data-gathering or measurement steps.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.7-spec",
+    "text": "Fiecare măsurătoare vine cu o specificație, care spune ce valoare înseamnă PASS.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "cod și documentație",
+    "quote": "measurements are declared along with a specification that describes what constitutes a \"passing\" value",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.7-nume",
+    "text": "În OpenHTF, o măsurătoare are nume și poate avea unitate și reguli de validare.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "cod și documentație",
+    "quote": "declare measurements by name, and to optionally provide unit, type, and validation information",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.7-ordine",
+    "text": "Pașii au o ordine scrisă, în care se execută.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "cod și documentație",
+    "quote": "a bunch of phase functions and specifying the order in which they should be executed",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.7-sarcina",
+    "text": "Condițiile contează. O baterie slabă poate părea bună dacă îi măsori tensiunea fără consumator.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_11.html",
+    "section": "Battery ratings",
+    "quote": "Otherwise, a simple voltmeter check across the terminals may falsely indicate a healthy battery",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.7-sarcina2",
+    "text": "De aceea o măsori sub sarcină (under load), cât timp dă curent unui circuit.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_11.html",
+    "section": "Battery ratings",
+    "quote": "The best check for a battery's condition is a voltage measurement under load, while the battery is supplying a substantial current through a circuit.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.7-nominal",
+    "text": "Valoarea nominală (nominal value) este valoarea declarată a unei mărimi.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 33",
+    "quote": "The designated or published value of an attribute.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.7-standard",
+    "text": "Un pas bine descris are secvență, timp, materiale și verificări, ca toți să lucreze la fel.",
+    "sourceId": "TMEP-SW",
+    "url": "https://tmep.cis.tennessee.edu/standardized-work",
+    "section": "What is standardized work in manufacturing?",
+    "quote": "It defines the sequence of steps, timing, required materials, and quality checks for each job so that every operator performs the work the same way",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.7-validare",
+    "text": "Exemplu din contractele de apărare din SUA: procedura de test și echipamentul se validează înainte de folosire.",
+    "sourceId": "DOD-PM",
+    "url": "https://www.cto.mil/wp-content/uploads/2024/06/DoD-Producibility-and-Manufacturability-2024.pdf",
+    "section": "pagina 139",
+    "quote": "End item acceptance test procedures (ATPs) and equipment, including Special Inspection Equipment (SIE) and Special Test Equipment (STE), shall be validated prior to use",
+    "checkedAt": "2026-12-28"
+  }
+]

@@ -101,6 +101,11 @@ describe('formule', () => {
   });
 });
 
+it('„50 Mil” din sursă este 50 mil, dar 5 MV nu este 5 mV', () => {
+  expect(numbersNotInQuote('Cel puțin 50 mil (1,27 mm).', ['should be 50 Mil (1.27mm) or larger'])).toEqual([]);
+  expect(numbersNotInQuote('5 mV', ['a signal of 5 MV'])).toEqual(['5 mV']);
+});
+
 describe('textul cardurilor', () => {
   const claimBlock = { type: 'claim', claimId: 'cgk' };
   const learn = (teaser: unknown[], extra = {}) => [{ id: 'k', kind: 'learn', title: 'Titlu', teaser, ...extra }, question()];

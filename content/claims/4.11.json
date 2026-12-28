@@ -1,0 +1,74 @@
+[
+  {
+    "id": "4.11-producator",
+    "text": "Riscul de false reject se mai numește riscul producătorului (producer's risk).",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 21",
+    "quote": "a measuring organization is labeled the \"producer,\" and false reject risk is called producer's risk",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.11-consumator",
+    "text": "Riscul de false accept se mai numește riscul consumatorului (consumer's risk).",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 21",
+    "quote": "false accept risk has traditionally been called consumer's risk",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.11-bani",
+    "text": "Banii cheltuiți ca să corectezi un false reject sunt, în mare parte, pierduți.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 22",
+    "quote": "money spent correcting false rejects is money that is largely wasted",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.11-secvential",
+    "text": "La testarea secvențială, mărimea trece prin mai multe teste independente.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 76",
+    "quote": "Sequential testing involves passing a UUT attribute through some number of independent tests",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.11-respinge",
+    "text": "Dacă iese din toleranță la oricare dintre ele, este respinsă.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 76",
+    "quote": "If it is found out-of-tolerance at any stage in the sequence, it is rejected.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.11-scade",
+    "text": "Așa scade riscul de false accept, pentru că există mai multe ocazii de a respinge.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 76",
+    "quote": "the procedure reduces false accept risk by increasing the opportunities for rejecting the attribute",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.11-creste",
+    "text": "În schimb, crește probabilitatea de false reject.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 76",
+    "quote": "the procedure increases the probability for a false reject",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.11-repeta",
+    "text": "OpenHTF poate repeta automat o fază cu măsurători picate, până la o limită.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "cod și documentație",
+    "quote": "If true, force phase with failed measurements to repeat up to repeat_limit times.",
+    "checkedAt": "2026-12-28"
+  }
+]

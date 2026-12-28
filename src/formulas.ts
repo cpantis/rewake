@@ -12,6 +12,14 @@ export const formulas: Record<string, Formula> = {
   // 1 volt = 1 joule pe 1 coulomb. W: energia în J, Q: sarcina în C.
   '1.2-volt': { params: ['W', 'Q'], compute: ({ W, Q }) => W! / Q! },
   // K: procent din toleranță; T: toleranța; L: numărul de abateri standard; s: abaterea standard.
+  // g: factorul de guardband; L: toleranța față de nominal.
+  '4.8-mult': { params: ['g', 'L'], compute: ({ g, L }) => g! * L! },
+  // B: unități bune; N: unități intrate. Rezultat în procente.
+  '4.10-ytp': { params: ['B', 'N'], compute: ({ B, N }) => (100 * B!) / N! },
+  // Randamentele a trei pași, în procente.
+  '4.10-produs': { params: ['p1', 'p2', 'p3'], compute: ({ p1, p2, p3 }) => (p1! * p2! * p3!) / 10_000 },
+  // T: timpul disponibil; n: câte unități cere clientul în acel timp.
+  '4.12-takt': { params: ['T', 'n'], compute: ({ T, n }) => T! / n! },
   '5.3-cg': { params: ['K', 'T', 'L', 's'], compute: ({ K, T, L, s }) => cg(K!, T!, L!, s!) },
   // m: media măsurătorilor; r: valoarea de referință.
   '5.3-cgk': { params: ['K', 'T', 'm', 'r', 'L', 's'], compute: ({ K, T, m, r, L, s }) => cgk(K!, T!, m! - r!, L!, s!) },

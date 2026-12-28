@@ -42,7 +42,7 @@ async function open(options, url = main.url) {
   return { context, page, errors, done: async () => { assert.deepEqual(errors, []); await context.close(); } };
 }
 const go = async (page, hash) => { await page.evaluate((h) => { location.hash = h; }, hash); };
-const lessons = ['1.1', '1.2', '1.9', ...Array.from({ length: 12 }, (_, i) => `5.${i + 1}`)].map((id) => JSON.parse(readFileSync(`content/lessons/${id}.json`, 'utf8')));
+const lessons = ['1.1', '1.2', '1.9', ...Array.from({ length: 6 }, (_, i) => `4.${i + 7}`), ...Array.from({ length: 12 }, (_, i) => `5.${i + 1}`)].map((id) => JSON.parse(readFileSync(`content/lessons/${id}.json`, 'utf8')));
 const allCards = lessons.flatMap((l) => l.cards);
 /** Prima întrebare din feed și textele ei, citite din conținut. */
 const Q = allCards.find((c) => c.kind === 'question');
@@ -57,7 +57,7 @@ async function readAll(page) {
     await page.waitForFunction((k) => JSON.parse(localStorage.getItem('rewake.progress.v1') ?? '{"seen":{}}').seen[k], id);
   }
 }
-const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/exercitii', '#/calculator/cg', '#/calculator/grr', '#/recapitulare', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/progres', '#/nu-exista'];
+const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/exercitii', '#/calculator/specificatie', '#/calculator/cg', '#/calculator/grr', '#/recapitulare', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/progres', '#/nu-exista'];
 
 const tests = {
   async 'toate ecranele, fără depășire la 360 px și pe desktop'() {
@@ -177,7 +177,7 @@ const tests = {
     assert.equal(await focused(), 'Sari la conținut');
     await page.keyboard.press('Enter');
     assert.equal(await focused(), 'Azi');
-    const more = page.getByRole('button', { name: 'Mai mult' }).first();
+    const more = page.getByRole('button', { name: 'Mai mult', exact: true }).first();
     for (let i = 0; i < 6 && !(await more.evaluate((e) => e === document.activeElement)); i++) await page.keyboard.press('Tab');
     await page.keyboard.press('Enter');
     assert.equal(await focused(), 'Mai puțin');
@@ -195,8 +195,8 @@ const tests = {
       const solve = page.getByRole('button', { name: 'Arată rezolvarea' });
       assert.equal(await page.locator('.card-exercise .more').isVisible(), false);
       await solve.click();
-      for (const b of await page.getByRole('button', { name: 'Mai mult' }).all()) await b.scrollIntoViewIfNeeded();
-      while (await page.getByRole('button', { name: 'Mai mult' }).count()) await page.getByRole('button', { name: 'Mai mult' }).first().click();
+      for (const b of await page.getByRole('button', { name: 'Mai mult', exact: true }).all()) await b.scrollIntoViewIfNeeded();
+      while (await page.getByRole('button', { name: 'Mai mult', exact: true }).count()) await page.getByRole('button', { name: 'Mai mult', exact: true }).first().click();
       await page.waitForFunction(() => [...document.images].every((i) => i.complete && i.naturalWidth > 0));
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
       if (l.id === '1.2') await page.getByText('Tensiunea ei este 9 V').waitFor();
@@ -228,6 +228,20 @@ const tests = {
     assert.equal(await out.textContent(), start);
     await page.screenshot({ path: `${OUT}/360-calculator-cg.png`, fullPage: true });
     assert.equal(await page.evaluate(() => fetch('/date/placi-simulate.csv').then((r) => r.text()).then((t) => t.trim().split('\n').length)), 101);
+    await done();
+  },
+
+  async 'foaia de specificație: listă, exemplu, nimic salvat'() {
+    const { page, done } = await open(phone, `${main.url}#/calculator/specificatie`);
+    await page.getByText('0 din 8 puncte').waitFor();
+    await page.getByLabel('Unitatea').fill('V');
+    await page.getByText('1 din 8 puncte').waitFor();
+    await page.getByRole('button', { name: 'Arată un exemplu' }).click();
+    await page.getByText('8 din 8 puncte').waitFor();
+    await page.screenshot({ path: `${OUT}/360-specificatie.png`, fullPage: true });
+    assert.ok(!(await page.evaluate(() => JSON.stringify({ ...localStorage }))).includes('TP_5V'));
+    await page.reload();
+    await page.getByText('0 din 8 puncte').waitFor();
     await done();
   },
 

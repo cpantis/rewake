@@ -1,0 +1,58 @@
+[
+  {
+    "id": "4.10-ytp",
+    "text": "Throughput yield (YTP) este numărul de unități bune împărțit la numărul de unități intrate într-un pas.",
+    "sourceId": "MT-YIELD",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/six-sigma/supporting-topics/what-are-throughput-yield-ytp-and-rolled-throughput-yield-yrt/",
+    "section": "Throughput yield (YTP); Rolled throughput yield (YRT)",
+    "quote": "Throughput yield (YTP) is the number of good units that are produced divided by the total number of units that go into each step",
+    "checkedAt": "2026-12-28",
+    "formula": "the number of good units that are produced divided by the total number of units that go into each step"
+  },
+  {
+    "id": "4.10-numara",
+    "text": "Se numără doar unitățile care au trecut fără reprelucrare (rework) și fără rebut (scrap).",
+    "sourceId": "MT-YIELD",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/six-sigma/supporting-topics/what-are-throughput-yield-ytp-and-rolled-throughput-yield-yrt/",
+    "section": "Throughput yield (YTP); Rolled throughput yield (YRT)",
+    "quote": "you count only the units that make it through the process without rework or scrap",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.10-exemplu",
+    "text": "Exemplul Minitab: intră 1000 de etichete, ies 950 bune, deci randamentul este 95%.",
+    "sourceId": "MT-YIELD",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/six-sigma/supporting-topics/what-are-throughput-yield-ytp-and-rolled-throughput-yield-yrt/",
+    "section": "Throughput yield (YTP); Rolled throughput yield (YRT)",
+    "quote": "First, 1000 labels go to the printing process, and 950 of the printed labels are acceptable. The throughput yield of the printing process is 95%.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.10-yrt",
+    "text": "Rolled throughput yield (YRT) este probabilitatea ca o unitate să treacă prin tot procesul fără defecte.",
+    "sourceId": "MT-YIELD",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/six-sigma/supporting-topics/what-are-throughput-yield-ytp-and-rolled-throughput-yield-yrt/",
+    "section": "Throughput yield (YTP); Rolled throughput yield (YRT)",
+    "quote": "Rolled throughput yield (YRT) is the probability that a single unit can pass through the entire process without defects.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.10-produs",
+    "text": "Îl obții înmulțind randamentele tuturor pașilor.",
+    "sourceId": "MT-YIELD",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/six-sigma/supporting-topics/what-are-throughput-yield-ytp-and-rolled-throughput-yield-yrt/",
+    "section": "Throughput yield (YTP); Rolled throughput yield (YRT)",
+    "quote": "You can multiply the individual throughput yields at each process step to obtain the overall, rolled throughput yield.",
+    "checkedAt": "2026-12-28",
+    "formula": "YRT = YTP at step 1 * YTP at step 2 * YTP at step 3"
+  },
+  {
+    "id": "4.10-rezultat",
+    "text": "În exemplul Minitab, pașii dau 0,95, 0,84 și 0,88, iar rezultatul total este 0,70.",
+    "sourceId": "MT-YIELD",
+    "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/six-sigma/supporting-topics/what-are-throughput-yield-ytp-and-rolled-throughput-yield-yrt/",
+    "section": "Throughput yield (YTP); Rolled throughput yield (YRT)",
+    "quote": "So the rolled throughput yield for the label process is 0.95 * 0.84 * 0.88 = 0.70.",
+    "checkedAt": "2026-12-28"
+  }
+]

@@ -16,6 +16,33 @@ export const formulaCases: Record<string, FormulaCase[]> = {
     { inputs: { W: 0, Q: 2 }, expected: 0, limit: true },
     { inputs: { W: 5, Q: 0 }, expected: Infinity, limit: true },
   ],
+  '4.8-mult': [
+    // Sursa: factorul 0,9 pune limita la 90% din toleranță.
+    { inputs: { g: 0.9, L: 100 }, expected: 90 },
+    { inputs: { g: 0.9, L: 0.25 }, expected: 0.225 },
+    { inputs: { g: 1, L: 0.25 }, expected: 0.25, limit: true },
+    { inputs: { g: 0, L: 0.25 }, expected: 0, limit: true },
+  ],
+  '4.10-ytp': [
+    // Exemplul Minitab: 950 din 1000 înseamnă 95%.
+    { inputs: { B: 950, N: 1000 }, expected: 95 },
+    { inputs: { B: 700, N: 800 }, expected: 87.5 },
+    { inputs: { B: 0, N: 10 }, expected: 0, limit: true },
+    { inputs: { B: 0, N: 0 }, expected: NaN, limit: true },
+  ],
+  '4.10-produs': [
+    // Exemplul Minitab: 0,95 × 0,84 × 0,88, rotunjit în sursă la 0,70.
+    { inputs: { p1: 95, p2: 84, p3: 88 }, expected: 70.224 },
+    { inputs: { p1: 50, p2: 50, p3: 100 }, expected: 25 },
+    { inputs: { p1: 100, p2: 100, p3: 100 }, expected: 100, limit: true },
+    { inputs: { p1: 95, p2: 0, p3: 88 }, expected: 0, limit: true },
+  ],
+  '4.12-takt': [
+    { inputs: { T: 27000, n: 900 }, expected: 30 },
+    { inputs: { T: 60, n: 4 }, expected: 15 },
+    { inputs: { T: 0, n: 4 }, expected: 0, limit: true },
+    { inputs: { T: 60, n: 0 }, expected: Infinity, limit: true },
+  ],
   '5.3-cg': [
     // Sursa: la K = 20 și L = 6, Cg = 2 înseamnă că 20% din toleranță acoperă împrăștierea de două ori.
     { inputs: { K: 20, T: 60, L: 6, s: 1 }, expected: 2 },

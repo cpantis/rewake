@@ -116,9 +116,9 @@ export function lesson(id: string): Screen | null {
 export const practice = (): Screen => ({
   title: 'Exerciții și calculatoare',
   body: [
-    h('section', { class: 'panel' }, h('h2', {}, 'Calculatoare'),
+    h('section', { class: 'panel' }, h('h2', {}, 'Calculatoare și foi de lucru'),
       h('ul', { class: 'rows' }, ...Object.entries(calculators).map(([id, c]) => h('li', {}, h('a', { href: `#/calculator/${id}` },
-        h('span', {}, c.title), h('span', { class: 'meta' }, c.validated ? 'validat' : 'nevalidat')))))),
+        h('span', {}, c.title), h('span', { class: 'meta' }, c.tag)))))),
     h('section', { class: 'panel' }, h('h2', {}, 'Exerciții din lecții'),
       h('ul', { class: 'rows' }, ...content.lessons.flatMap((l) => l.cards.filter((c) => c.kind === 'exercise').map((c) => h('li', {},
         h('a', { href: `#/lectie/${l.id}` }, h('span', { class: 'num' }, l.id), h('span', {}, c.title))))))),

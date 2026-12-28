@@ -2,7 +2,8 @@
 
 Fiecare rând care începe cu „- ” apare în aplicație, pe ecranul Surse.
 
-- rata de retest și definiția exactă a FPY
+- definiția exactă a FPY
+- efectul retestării până la PASS și rata de retest
 - ICT, flying probe și FCT
 - osciloscopul
 - 8D, pașii și ordinea lor

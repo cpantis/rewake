@@ -415,5 +415,35 @@
     ],
     "status": "acceptată",
     "reason": "Curs oficial SAP S/4HANA. Nu știm ce versiune folosește angajatorul."
+  },
+  {
+    "id": "TI-BSCAN",
+    "title": "A Look at Boundary Scan From a Designer's Perspective (SCTA028)",
+    "author": "Texas Instruments",
+    "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
+    "accessedAt": "2026-12-28",
+    "license": "Copyright Texas Instruments; reproducerea fragmentelor mari nu este permisă",
+    "topics": [
+      "ICT",
+      "Bed-of-nails",
+      "FCT",
+      "Boundary scan"
+    ],
+    "status": "propusă",
+    "reason": "Explică testul in-circuit și testul funcțional, cu limitele lor. Document vechi, din august 1996. Nu tratează flying probe."
+  },
+  {
+    "id": "TI-BGA",
+    "title": "Flip Chip Ball Grid Array Package Reference Guide (SPRU811A)",
+    "author": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ug/spru811a/spru811a.pdf",
+    "accessedAt": "2026-12-28",
+    "license": "Copyright Texas Instruments; reproducerea fragmentelor mari nu este permisă",
+    "topics": [
+      "Linia PCBA",
+      "Defecte de lipire"
+    ],
+    "status": "propusă",
+    "reason": "Descrie pasta, plasarea, reflow, inspecția și defectele frecvente. Se concentrează pe capsule BGA."
   }
 ]

@@ -1,5 +1,6 @@
 import { gageStudy, nestedStudy, parseDays, parseList, parseNumber, type Outcome } from '../calc.ts';
 import { GAGE_SAMPLE, NIST_SAMPLE } from '../sample-data.ts';
+import { SPEC_FIELDS, checkSpec, type Spec } from '../spec-check.ts';
 import { h } from './dom.ts';
 
 type ShowClaim = (claimId: string) => HTMLElement;
@@ -46,10 +47,42 @@ function form(data: { label: string; value: string; rows: number }, fields: Fiel
 
 const panel = (title: string, ...children: HTMLElement[]): HTMLElement => h('section', { class: 'panel' }, h('h2', {}, title), ...children);
 
+/** Nu se salvează nimic: textul dispare la ieșirea din ecran, ca să nu rămână date reale pe dispozitiv. */
+function specSheet(): HTMLElement {
+  const long = new Set(['conditions', 'steps', 'fail']);
+  const inputs = SPEC_FIELDS.map((f) => long.has(f.id) ? h('textarea', { id: `spec-${f.id}`, rows: '3' }) : h('input', { id: `spec-${f.id}`, autocomplete: 'off' }));
+  const list = h('ul', { class: 'plain checklist' });
+  const score = h('p', { role: 'status', class: 'field' });
+  const refresh = (): void => {
+    const items = checkSpec(Object.fromEntries(SPEC_FIELDS.map((f, i) => [f.id, inputs[i]!.value])) as Spec);
+    list.replaceChildren(...items.map((i) => h('li', { class: i.ok ? 'ok' : undefined }, h('strong', {}, i.ok ? 'Da. ' : 'Lipsește. '), i.text)));
+    score.textContent = `${items.filter((i) => i.ok).length} din ${items.length} puncte`;
+  };
+  inputs.forEach((el) => el.addEventListener('input', refresh));
+  const fill = (example: boolean) => () => { SPEC_FIELDS.forEach((f, i) => { inputs[i]!.value = example ? f.example : ''; }); refresh(); };
+  refresh();
+  return h('div', { class: 'stack' },
+    h('section', { class: 'panel calc' }, h('h2', {}, 'Specificația ta'),
+      ...SPEC_FIELDS.flatMap((f, i) => [h('label', { for: `spec-${f.id}`, class: 'field' }, f.label), inputs[i]!])),
+    h('section', { class: 'panel calc' }, h('h2', {}, 'Lista de verificare'), score, list,
+      h('p', { class: 'meta' }, 'Lista vede doar ce lipsește. Citește textul ca un coleg care nu știe placa: ar face același test?'),
+      h('button', { type: 'button', onclick: fill(true) }, 'Arată un exemplu'), h('button', { type: 'button', onclick: fill(false) }, 'Golește')));
+}
+
 export const calculators = {
+  specificatie: {
+    title: 'Foaie de lucru: specificația de test',
+    tag: 'exercițiu',
+    body: (claim: ShowClaim) => [
+      h('section', { class: 'panel' }, h('h2', {}, 'Doar pentru placa fictivă'),
+        h('p', {}, 'Placa primește 12 V și scoate 5 V. Nu scrie aici date reale de la muncă. Textul nu se salvează.')),
+      specSheet(),
+      panel('Pe ce se sprijină lista', ...['4.7-spec', '4.7-nume', '4.7-ordine', '4.7-sarcina'].map(claim)),
+    ],
+  },
   cg: {
     title: 'Calculator Cg și Cgk',
-    validated: false,
+    tag: 'nevalidat',
     body: (claim: ShowClaim) => [
       panel('Calculator nevalidat',
         h('p', {}, 'Nu am găsit un exemplu publicat, cu date și rezultat, cu care să îl compar. Nu îl folosi pentru decizii reale. Măsurătorile de mai jos sunt date simulate.')),
@@ -72,7 +105,7 @@ export const calculators = {
   },
   grr: {
     title: 'Calculator de repetabilitate și reproductibilitate',
-    validated: true,
+    tag: 'validat',
     body: (claim: ShowClaim) => [
       panel('Validat cu exemplul NIST',
         h('p', {}, 'Pornește cu datele publicate de NIST și dă aceleași rezultate ca pagina lor. Aici reproductibilitatea este variația de la o zi la alta, ca la NIST, nu diferența dintre operatori. Calculatorul nu dă procentul GR&R din ghidul AIAG.')),
@@ -89,5 +122,5 @@ export const calculators = {
       panel('Formula și sursa ei', ...['5.4-s1', '5.4-s2', '5.4-negativ'].map(claim)),
     ],
   },
-} satisfies Record<string, { title: string; validated: boolean; body: (claim: ShowClaim) => HTMLElement[] }>;
+} satisfies Record<string, { title: string; tag: string; body: (claim: ShowClaim) => HTMLElement[] }>;
 export type CalculatorId = keyof typeof calculators;

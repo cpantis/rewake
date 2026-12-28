@@ -1,0 +1,75 @@
+[
+  {
+    "id": "4.8-fail",
+    "text": "Dacă o singură măsurătoare iese din specificație, tot testul este FAIL.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "cod și documentație",
+    "quote": "one or more measurements were out of that spec, the result of the whole test run will be considered a fail",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.8-toleranta",
+    "text": "Limitele de toleranță (tolerance limits) sunt limitele publicate ale mărimii.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 23",
+    "quote": "They may be thought of as the published tolerance limits for the attribute.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.8-test",
+    "text": "Limitele de test (test limits) decid dacă accepți sau respingi la măsurare.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 23",
+    "quote": "These are limits of acceptance or rejection of the UUT attribute during testing or calibration.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.8-inauntru",
+    "text": "Guardband: pui limitele de test în interiorul toleranței. Scade riscul de false accept, dar crește cel de false reject.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 78",
+    "quote": "the use of guardbands that set test limits inside tolerance limits reduces false accept risk and increases false reject risk",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.8-afara",
+    "text": "Limitele de test puse în afara toleranței fac invers.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 78",
+    "quote": "using guardbands that set test limits outside tolerance limits increases false accept risk and reduces false reject risk",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.8-mult",
+    "text": "Cu un factor de 0,9, limitele de test stau la 90% din limitele de toleranță.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 78",
+    "quote": "if the guardband multiplier is 0.9, the test guardband limits are set at 90% of the UUT tolerance limits",
+    "checkedAt": "2026-12-28",
+    "formula": "the test guardband limits are set at 90% of the UUT tolerance limits"
+  },
+  {
+    "id": "4.8-perceput",
+    "text": "O valoare văzută ca bună poate fi, de fapt, în afara toleranței. Și invers.",
+    "sourceId": "NASA-RISK",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873919-4.pdf",
+    "section": "pagina 25",
+    "quote": "Attributes that are perceived as being in-tolerance may be out-of-tolerance and those perceived as being out-of-tolerance may actually be in-tolerance.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "4.8-eroare",
+    "text": "OpenHTF nu are doar PASS și FAIL. Are și ERROR, TIMEOUT și ABORTED.",
+    "sourceId": "OHTF",
+    "url": "https://files.pythonhosted.org/packages/e7/db/3c5ac8f44186de624f98bc88d55d3863515ebf09840917000beee6e3421e/openhtf-1.6.3.tar.gz",
+    "section": "cod și documentație",
+    "quote": "PASS = 'PASS' FAIL = 'FAIL' ERROR = 'ERROR' TIMEOUT = 'TIMEOUT' ABORTED = 'ABORTED'",
+    "checkedAt": "2026-12-28"
+  }
+]

@@ -1,0 +1,198 @@
+{
+  "id": "4.10",
+  "status": "draft",
+  "goal": "cum numeri unitățile bune și de ce câțiva pași buni pot da un proces slab.",
+  "cards": [
+    {
+      "id": "4.10-k-ytp",
+      "kind": "learn",
+      "title": "Câte ies bune dintr-un pas",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.10-ytp"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.10-exemplu"
+        },
+        {
+          "type": "example",
+          "text": "Într-un pas fictiv intră {N} de plăci și ies {B} bune, fără reprelucrare. YTP este {=}%.",
+          "claimId": "4.10-ytp",
+          "inputs": {
+            "N": 200,
+            "B": 190
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.10-k-numara",
+      "kind": "learn",
+      "title": "O placă reparată nu se numără",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.10-numara"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Un test care trece abia după ce repari codul nu a trecut din prima."
+        }
+      ]
+    },
+    {
+      "id": "4.10-q-numara",
+      "kind": "question",
+      "prompt": "O placă fictivă a picat, a fost reparată și apoi a trecut. Intră la unitățile bune pentru throughput yield?",
+      "options": [
+        "Da, pentru că acum este bună",
+        "Da, dar pe jumătate",
+        "Nu, a avut nevoie de reprelucrare"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.10-numara"
+        }
+      ]
+    },
+    {
+      "id": "4.10-k-yrt",
+      "kind": "learn",
+      "title": "Tot drumul, nu doar un pas",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.10-yrt"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/4.10-trepte.svg",
+        "alt": "Bare tot mai scurte: câte unități rămân bune după fiecare pas al procesului.",
+        "claimIds": [
+          "4.10-yrt"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.10-produs"
+        },
+        {
+          "type": "example",
+          "text": "Pași fictivi cu {p1}%, {p2}% și {p3}%. YRT este {=}%.",
+          "claimId": "4.10-produs",
+          "inputs": {
+            "p1": 95,
+            "p2": 98,
+            "p3": 99
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.10-k-rezultat",
+      "kind": "learn",
+      "title": "De ce contează fiecare pas",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.10-rezultat"
+        }
+      ]
+    },
+    {
+      "id": "4.10-k-fpy",
+      "kind": "learn",
+      "title": "Dar FPY?",
+      "teaser": [
+        {
+          "type": "gap",
+          "topic": "definiția exactă a FPY"
+        },
+        {
+          "type": "job",
+          "text": "FPY înseamnă first pass yield. Întreabă mentorul: cum calculați FPY și se numără o placă trecută la retest?"
+        }
+      ]
+    },
+    {
+      "id": "4.10-q-produs",
+      "kind": "question",
+      "prompt": "Cum afli rolled throughput yield?",
+      "options": [
+        "Înmulțești randamentele pașilor",
+        "Faci media randamentelor",
+        "Iei cel mai mare randament"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.10-produs"
+        }
+      ]
+    },
+    {
+      "id": "4.10-e-pierdere",
+      "kind": "exercise",
+      "title": "Unde se pierde cel mai mult?",
+      "prompt": "O linie fictivă are mai mulți pași. Primul scoate aproape totul bun, cel din mijloc pierde cel mai mult, ultimul pierde puțin. Pe care îl îmbunătățești întâi și cum afli efectul asupra întregii linii?",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "4.10-ytp"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.10-produs"
+        },
+        {
+          "type": "example",
+          "text": "Linie fictivă cu {p1}%, {p2}% și {p3}%. YRT este {=}%.",
+          "claimId": "4.10-produs",
+          "inputs": {
+            "p1": 99,
+            "p2": 85,
+            "p3": 97
+          }
+        },
+        {
+          "type": "example",
+          "text": "Dacă pasul din mijloc ajunge la {p2}%, cu {p1}% și {p3}% la ceilalți, YRT este {=}%.",
+          "claimId": "4.10-produs",
+          "inputs": {
+            "p1": 99,
+            "p2": 95,
+            "p3": 97
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.10-q-yrt",
+      "kind": "question",
+      "prompt": "Fiecare pas pierde câteva unități. Cum este rolled throughput yield față de cel mai slab pas?",
+      "options": [
+        "Mai mare",
+        "Mai mic",
+        "Egal cu media"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.10-produs"
+        }
+      ]
+    }
+  ]
+}

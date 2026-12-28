@@ -1,0 +1,172 @@
+{
+  "id": "4.12",
+  "status": "draft",
+  "goal": "cum afli dacă un test este destul de rapid pentru linie.",
+  "cards": [
+    {
+      "id": "4.12-k-ciclu",
+      "kind": "learn",
+      "title": "Cât durează o placă",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.12-ciclu"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.12-lead"
+        },
+        {
+          "type": "analogy",
+          "text": "Timpul de rulare al unui test nu este totuna cu timpul de la commit până la livrare."
+        }
+      ]
+    },
+    {
+      "id": "4.12-k-takt",
+      "kind": "learn",
+      "title": "Ritmul cerut",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.12-takt"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/4.12-takt.svg",
+        "alt": "Bare cu timpul de ciclu al fiecărui post și o linie pentru takt time. Postul de test trece peste linie.",
+        "claimIds": [
+          "4.12-takt",
+          "4.12-strangulare"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.12-ritm"
+        },
+        {
+          "type": "example",
+          "text": "Un schimb fictiv are {T} secunde de lucru și trebuie să iasă {n} de plăci. Takt time este de {=} secunde.",
+          "claimId": "4.12-takt",
+          "inputs": {
+            "T": 27000,
+            "n": 900
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.12-q-ciclu",
+      "kind": "question",
+      "prompt": "Placa așteaptă la coadă înainte de test. Intră așteptarea în timpul de ciclu, după EPA?",
+      "options": [
+        "Da, întotdeauna",
+        "Nu",
+        "Doar dacă testul pică"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.12-ciclu"
+        }
+      ]
+    },
+    {
+      "id": "4.12-k-strangulare",
+      "kind": "learn",
+      "title": "Când testul ține linia pe loc",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.12-strangulare"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.12-schimbare"
+        }
+      ]
+    },
+    {
+      "id": "4.12-k-instabil",
+      "kind": "learn",
+      "title": "Timpul trebuie să fie și stabil",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.12-instabil"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: cât durează acum testul, care este takt time-ul și care pas durează cel mai mult?"
+        }
+      ]
+    },
+    {
+      "id": "4.12-q-strangulare",
+      "kind": "question",
+      "prompt": "Testul fictiv durează mai mult decât takt time, iar restul posturilor se încadrează. Ce este testul?",
+      "options": [
+        "Un Golden Sample",
+        "Un guardband",
+        "Un bottleneck"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.12-strangulare"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.12-takt"
+        }
+      ]
+    },
+    {
+      "id": "4.12-e-scurteaza",
+      "kind": "exercise",
+      "title": "Fă testul mai scurt, fără să îl strici",
+      "prompt": "Testul fictiv depășește takt time. Un coleg propune să ștergi măsurătorile care nu pică niciodată. Scrie ce câștigi, ce riști și ce ai întreba înainte.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "4.12-takt"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.1-accept"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.1-client"
+        }
+      ]
+    },
+    {
+      "id": "4.12-q-takt",
+      "kind": "question",
+      "prompt": "Cererea clientului crește, dar timpul de lucru rămâne la fel. Ce se întâmplă cu takt time?",
+      "options": [
+        "Scade",
+        "Crește",
+        "Nu se schimbă"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.12-takt"
+        }
+      ]
+    }
+  ]
+}

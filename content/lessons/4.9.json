@@ -1,0 +1,188 @@
+{
+  "id": "4.9",
+  "status": "draft",
+  "goal": "ce îi trebuie unei plăci ca fixture-ul să o poată atinge corect de fiecare dată.",
+  "cards": [
+    {
+      "id": "4.9-k-gauri",
+      "kind": "learn",
+      "title": "Placa trebuie să stea mereu la fel",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.9-gauri"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/4.9-placa.svg",
+        "alt": "O placă văzută de sus, cu găuri de poziționare în colțuri opuse, puncte de test rotunde și o componentă ținută la distanță de ele.",
+        "claimIds": [
+          "4.9-gauri",
+          "4.9-componente"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.9-departe"
+        },
+        {
+          "type": "job",
+          "text": "Dimensiunile din lecție sunt recomandările unui producător, INGUN. Nu sunt un standard general. Întreabă mentorul: ce reguli folosiți voi?"
+        }
+      ]
+    },
+    {
+      "id": "4.9-k-pad",
+      "kind": "learn",
+      "title": "Ținta: punctul de test",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.9-pad"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.9-ghidare"
+        },
+        {
+          "type": "analogy",
+          "text": "Un buton prea mic pe telefon: îl ratezi des, chiar dacă aplicația merge."
+        }
+      ]
+    },
+    {
+      "id": "4.9-k-pas",
+      "kind": "learn",
+      "title": "Distanța dintre puncte",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.9-pas"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.9-pas75"
+        }
+      ]
+    },
+    {
+      "id": "4.9-q-gauri",
+      "kind": "question",
+      "prompt": "La ce folosesc găurile recomandate de INGUN?",
+      "options": [
+        "La răcirea plăcii",
+        "La poziționarea plăcii pe fixture",
+        "La trecerea cablurilor"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.9-gauri"
+        }
+      ]
+    },
+    {
+      "id": "4.9-k-componente",
+      "kind": "learn",
+      "title": "Loc liber lângă componente",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.9-componente"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.9-inalte"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.9-sprijin"
+        }
+      ]
+    },
+    {
+      "id": "4.9-k-altfel",
+      "kind": "learn",
+      "title": "Când nu se poate",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.9-altfel"
+        }
+      ],
+      "more": [
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: pot vedea un fixture deschis, scos de sub tensiune, și explicația pentru fiecare piesă?"
+        }
+      ]
+    },
+    {
+      "id": "4.9-q-pad",
+      "kind": "question",
+      "prompt": "O placă fictivă are puncte de test cu diametrul între 0,4 și 0,5 mm. Ce spune recomandarea INGUN?",
+      "options": [
+        "Se pot testa cu o placă de ghidare în plus",
+        "Se pot testa fără nimic special",
+        "Nu se pot testa deloc"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.9-ghidare"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.9-pad"
+        }
+      ]
+    },
+    {
+      "id": "4.9-e-revizie",
+      "kind": "exercise",
+      "title": "Găsește problemele",
+      "prompt": "O placă fictivă are o singură gaură de poziționare, un punct de test lipit de un condensator înalt și partea de jos plină de componente. Scrie ce ai schimba, apoi compară.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "4.9-gauri"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.9-inalte"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.9-sprijin"
+        }
+      ]
+    },
+    {
+      "id": "4.9-q-componente",
+      "kind": "question",
+      "prompt": "De ce stau punctele de test departe de componente?",
+      "options": [
+        "Ca placa să fie mai ușoară",
+        "Ca să se vadă mai bine textul",
+        "Ca să nu fie deteriorate componentele"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.9-componente"
+        }
+      ]
+    }
+  ]
+}

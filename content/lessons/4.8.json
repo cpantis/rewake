@@ -1,0 +1,188 @@
+{
+  "id": "4.8",
+  "status": "draft",
+  "goal": "de ce limita de test poate fi alta decât toleranța și ce preț are fiecare alegere.",
+  "cards": [
+    {
+      "id": "4.8-k-fail",
+      "kind": "learn",
+      "title": "Un singur FAIL ajunge",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.8-fail"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Un pipeline este roșu chiar dacă pică un singur test."
+        }
+      ]
+    },
+    {
+      "id": "4.8-k-limite",
+      "kind": "learn",
+      "title": "Toleranță sau limită de test?",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.8-toleranta"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.8-test"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.8-perceput"
+        }
+      ]
+    },
+    {
+      "id": "4.8-q-fail",
+      "kind": "question",
+      "prompt": "Placa fictivă trece la toate măsurătorile, mai puțin una. Care este rezultatul testului?",
+      "options": [
+        "PASS, pentru că majoritatea au trecut",
+        "FAIL",
+        "Depinde de operator"
+      ],
+      "answer": 1,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.8-fail"
+        }
+      ]
+    },
+    {
+      "id": "4.8-k-guardband",
+      "kind": "learn",
+      "title": "Guardband: o marjă de siguranță",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.8-inauntru"
+        }
+      ],
+      "figure": {
+        "type": "svg",
+        "src": "/figures/4.8-limite.svg",
+        "alt": "O axă cu limitele de test așezate în interiorul limitelor de toleranță. Între ele sunt zonele de guardband.",
+        "claimIds": [
+          "4.8-inauntru"
+        ]
+      },
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "4.8-afara"
+        },
+        {
+          "type": "analogy",
+          "text": "Pleci mai devreme spre gară: rar pierzi trenul, dar aștepți mai des degeaba."
+        }
+      ]
+    },
+    {
+      "id": "4.8-k-mult",
+      "kind": "learn",
+      "title": "Cât de mare este marja",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.8-mult"
+        }
+      ],
+      "more": [
+        {
+          "type": "example",
+          "text": "Toleranța plăcii fictive este de ±{L} V față de nominal, iar factorul ales este {g}. Limita de test este la ±{=} V.",
+          "claimId": "4.8-mult",
+          "inputs": {
+            "L": 0.25,
+            "g": 0.9
+          }
+        }
+      ]
+    },
+    {
+      "id": "4.8-q-inauntru",
+      "kind": "question",
+      "prompt": "Strângi limitele de test în interiorul toleranței. Ce se întâmplă?",
+      "options": [
+        "Mai puține plăci defecte trec, dar mai multe plăci bune pică",
+        "Mai puține plăci bune pică",
+        "Nu se schimbă nimic"
+      ],
+      "answer": 0,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.8-inauntru"
+        }
+      ]
+    },
+    {
+      "id": "4.8-k-eroare",
+      "kind": "learn",
+      "title": "Nu orice problemă este FAIL",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "4.8-eroare"
+        }
+      ],
+      "more": [
+        {
+          "type": "analogy",
+          "text": "Un test care pică pe o verificare nu este totuna cu un test care nu a putut porni."
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: folosiți guardband și ce face operatorul când standul dă eroare, nu FAIL?"
+        }
+      ]
+    },
+    {
+      "id": "4.8-e-decide",
+      "kind": "exercise",
+      "title": "PASS sau FAIL?",
+      "prompt": "Placa fictivă are ieșirea foarte aproape de limita de toleranță, dar încă înăuntru. Cu guardband, testul spune FAIL. Este placa defectă? Scrie ce știi sigur și ce nu.",
+      "solution": [
+        {
+          "type": "claim",
+          "claimId": "4.8-test"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.8-inauntru"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.8-perceput"
+        }
+      ]
+    },
+    {
+      "id": "4.8-q-test",
+      "kind": "question",
+      "prompt": "Ce decid limitele de test?",
+      "options": [
+        "Prețul plăcii",
+        "Ordinea pașilor",
+        "Dacă accepți sau respingi la măsurare"
+      ],
+      "answer": 2,
+      "explanation": [
+        {
+          "type": "claim",
+          "claimId": "4.8-test"
+        }
+      ]
+    }
+  ]
+}

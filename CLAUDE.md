@@ -66,6 +66,6 @@ Fiecare afirmație are: id, textul în română, sourceId, url, secțiunea, quot
 - La PDF-uri, `section` conține „pagina N”, numărul paginii din fișier. În română scrii 1000, nu 1.000.
 - O formulă are cod în `src/formulas.ts` și minimum trei cazuri în `tests/formula-cases.ts`, dintre care unul limită. Exemplele calculate folosesc `claimId`, `inputs` și `{=}`.
 - `humanCheckedAt` se completează doar după ce eu confirm că am comparat formula cu imaginea din sursă. Nu îl completezi din proprie inițiativă.
-- Calculatoarele: calculul în `src/calc.ts`, ecranul în `src/ui/calculators.ts`. Unul fără exemplu publicat cu care să fie comparat afișează „Calculator nevalidat”. Datele simulate vin din `scripts/make-sample-data.mjs`, cu seed fix.
+- Calculatoarele și foaia de lucru pentru specificație (`src/spec-check.ts`, nu salvează nimic): calculul în `src/calc.ts`, ecranul în `src/ui/calculators.ts`. Unul fără exemplu publicat cu care să fie comparat afișează „Calculator nevalidat”. Datele simulate vin din `scripts/make-sample-data.mjs`, cu seed fix.
 - `npm run dev`, `npm test`, `npm run build` (validează conținutul), `npm run test:e2e` (după build: offline, 360 px, desktop).
 - O lecție are `goal` („La final vei ști: …”), cel mult 250 de cuvinte de explicație, un card `exercise` și trei întrebări. Rămâne `draft` („Ciornă” în aplicație) până o confirm eu.
