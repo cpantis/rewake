@@ -2,8 +2,6 @@
 
 Auditor: Claude, 28 decembrie 2026, pe conținutul din `claude/serene-pasteur-krl6dx` (commit `96feb64`). Nimic nu a fost corectat. Singurul fișier scris este acesta.
 
-> **Audit în lucru.** Module terminate: 1, 5, 4, 3, 2, 6. Restul sunt neauditate, nu „corecte”.
-
 ## Rezumat
 
 | Modul | Afirmații | SUSȚINUTĂ | PARȚIAL | NESUSȚINUTĂ | NEVERIFICAT |
@@ -16,7 +14,17 @@ Auditor: Claude, 28 decembrie 2026, pe conținutul din `claude/serene-pasteur-kr
 | 6. Automatizarea testelor | 55 | 55 | 0 | 0 | 0 |
 | **Total auditat** | **588** | **570** | **18** | **0** | **0** |
 
-În afara verdictelor pe afirmații: **10** probleme de siguranță și **35** alte probleme în texte, întrebări, cartonașe, scheme și ecrane (grave: 5, medii: 13, mici: 27).
+În afara verdictelor pe afirmații: **10** probleme de siguranță și **45** alte probleme în texte, întrebări, cartonașe, scheme și ecrane (grave: 5, medii: 16, mici: 34).
+
+Cele mai grave probleme:
+
+1. **Condensatorul electrolitic montat invers** (2.3): lecția spune că „se poate distruge”; sursa spune că explodează, chiar la 6 V.
+2. **Verificarea lipsei tensiunii** (1.1, 3.1): lipsește regula din sursă de a măsura și pe AC, și pe DC.
+3. **Ampermetrul în serie** (3.2): cititorul învață să rupă circuitul, fără „oprește întâi alimentarea”.
+4. **Scurtcircuitul** (1.2): pericolul este limitat la sursele de tensiune mare.
+5. **PFMEA** (5.8): nota D este explicată ca șansă de a fi prins, apoi înmulțită în RPN, fără avertisment despre sensul scalei.
+
+Niciuna nu este un citat inventat. Problema tipică este un text care pierde o condiție sau un avertisment aflat lângă citat.
 
 Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de caractere dinainte și de după el, din textul brut descărcat, și am căutat separat în sursă când contextul nu ajungea. Rezultatul verificatorului automat nu a contat pentru niciun verdict.
 
@@ -170,6 +178,21 @@ Niciuna.
 | 6.2-k-scpi | mică | SCPI apare fără nicio explicație, deși regula proiectului cere una la prima apariție. | explică termenul dintr-o sursă sau adaugă subiectul în `gaps.md`. |
 | 6.7-repornire | mică | Sursa spune „you **may** have to restart it”. Textul spune „merg din nou doar după repornire”. Verdictul rămâne SUSȚINUTĂ, pentru că afirmația este limitată la „unele aparate”. | „…poate fi nevoie să le repornești.” |
 
+### Cartonașe, calculatoare, simulatoare, plan, exercițiul zilei
+
+| unde | gravitate | problemă | corectura propusă |
+|---|---|---|---|
+| Cartonașele 3.4-banda, 5.7-ref, 2.6-ce | medie | Repetă singure, fără restul lecției, afirmații cu verdict PARȚIAL. Aici greșeala se memorează. | corectează afirmațiile; cartonașele se schimbă odată cu ele. |
+| Cartonașul 5.11-unu | medie | „Dacă Cp este peste 1, specificația acoperă aproape toate observațiile.” Fraza este ca în sursă, dar următoarea avertizează că Cp ignoră un proces descentrat. Singur pe cartonaș sau pe „Fișa mea”, pragul induce în eroare. | adaugă condiția: „…dacă procesul este centrat între limite.” |
+| Cartonașele 4.9-gauri, 4.9-pas, 4.9-componente, 4.9-pad | medie | Doar primul spune că valoarea vine de la INGUN. Celelalte arată pragul ca regulă generală, inclusiv pe fișa tipărită. `4.9-componente` omite și excepția din sursă: 2 mm pentru componente mai înalte de 5 mm. | „INGUN recomandă…” în fiecare afirmație. |
+| Cartonașele care ascund o prescurtare: KVL, KCL, DC, AC, ICT, AOI, YTP, YRT, RPN, op-amp | mică | Au două răspunsuri bune, de exemplu „DC” și „direct current”. Ecranul nu spune dacă așteaptă prescurtarea sau termenul întreg. | „Care este prescurtarea?”, sau arată ambele forme la răspuns. |
+| Cartonașul 1.3-rezistenta | mică | Începe cu „La fel afli…”, care trimite la un text absent de pe cartonaș. | „Rezistența este tensiunea împărțită la curent.” |
+| Cartonașul 5.3-l | mică | „Valoarea implicită este 6”: nu spune în ce program și nici că este pentru Cg. Cartonașul 5.3-lk cere 3 pentru aceeași literă. | „La Cg, L… Valoarea implicită în Minitab este 6.” |
+| Exercițiul zilei, verificarea răspunsului | mică | Toleranța este de 1% din valoare. La randamente acceptă ca „Corect” un răspuns greșit: pentru 97% trece și 96,1%, și 97,9%. | pentru procente, toleranță de 0,1 puncte. |
+| Simulatorul de depanare (3.6 și exercițiul zilei) | mică | Valorile pieselor (R1 = 100 Ω, R2 = 200 Ω) și ipotezele (siguranța, firele și conectorul fără rezistență, voltmetru ideal) nu sunt afișate, deși de ele depind cei 8 V din TP3. Scrie doar „circuit ideal, cu valori alese”. | listă scurtă „Ipotezele modelului”, ca la celelalte simulatoare. |
+| Foaia de lucru pentru specificație | mică | Lista de verificare este aleasă de proiect; asta scrie doar într-un comentariu din cod. Pe ecran, „Pe ce se sprijină lista” lasă impresia că toate punctele au sursă. Punctul „Spune ce urmează după FAIL” nu are. | scrie pe ecran: „Lista este a proiectului, nu un standard.” |
+| content/plan.json, competența „Calibrare și Golden Sample” | mică | Termenul „Golden Sample” nu apare în nicio sursă descărcată; sursa folosește „golden unit”. Aceeași problemă ca la `5.7-ref`. | „Calibrare și placa de referință (golden unit)”, cu precizarea că „Golden Sample” este un termen de verificat cu mentorul. |
+
 ## Întrebări marcate cu `doubt`
 
 - `1.9-q-latent`: **răspuns corect, se poate confirma**, cu o completare. „Poate avea un defect…” este compatibil cu ambele surse, fiindcă și ESDA spune „may be partially degraded”. Explicația nu arată însă controversa; adaugă `1.9-disputa` la explicație.
@@ -188,6 +211,20 @@ Niciuna.
 - Modulul 2: am privit toate cele 9 scheme. Corespund textului. LED-ul este desenat fără cercul pomenit în sursă, ceea ce nu schimbă sensul.
 - Modulul 6: am privit toate cele 7 scheme. Corespund textului; `6.7-ramuri.svg` nu are sursa potrivită.
 - Laboratorul: l-am rulat într-o copie separată. Rezultatele PASS, FAIL și ERROR sunt identice cu fișierele afișate în lecții, iar cele 5 teste trec.
+- Exercițiul zilei: am generat 4000 de zile și am recalculat separat fiecare răspuns, pentru toate cele 9 tipuri de calcul. **Diferențe: 0.** Nicio tensiune de alimentare nu trece de 12 V.
+- Simulatoare: am recalculat separat circuitul, standul FCT, Cg și Cgk. Coincid. La limitele de test am verificat cazurile extreme: cu împrăștiere zero nu apar greșeli, iar limitele mai strânse resping mai multe plăci bune.
+- Exercițiul de depanare: tensiunile din TP1–TP4 sunt corecte pentru placa bună (12, 12, 8, 0 V) și pentru toate cele 5 întreruperi.
+- Calculatorul NIST: s2 = 0,02742 și varianța negativă a zilelor coincid cu pagina NIST.
+- „Întotdeauna”, „mereu”, „niciodată”: le-am căutat în lecții și afirmații. În afara celor semnalate mai sus, aparițiile sunt susținute de citat sau de context.
+- Date interne: nu am găsit nume de angajator, coduri de produs sau limite prezentate ca reale. Plăcile și numerele de serie sunt marcate ca fictive.
+
+## Ce nu am putut verifica
+
+- **Figurile manualului LIEC.** Textul descărcat nu le conține. Am comparat simbolurile din scheme cu descrierea în cuvinte din manual, nu cu desenele lui. Rolul lui R1 și R2 din `2.7-castig` cere o privire pe figură.
+- **Lista de competențe din `content/plan.json`.** Nu pot ști de unde vine. NEVERIFICAT: confirmă tu că respectă Regula 8.
+- **Imaginile formulelor.** Am comparat vizual doar Cg și Cgk. Celelalte formule sunt text sau LaTeX în sursă.
+- **Practica de la angajator.** Nicio concluzie de aici nu spune ce praguri, proceduri sau instrumente se folosesc acolo.
+- **Corectitudinea surselor.** Am verificat dacă textul spune ce spune sursa, nu dacă sursa are dreptate.
 
 ## Afirmații SUSȚINUTE
 
