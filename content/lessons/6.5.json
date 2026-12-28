@@ -131,12 +131,21 @@
         {
           "type": "claim",
           "claimId": "6.5-neintrat"
+        },
+        {
+          "type": "example",
+          "text": "În laboratorul nostru, dacă pregătirea pică după ce sursa a pornit, faza de oprire nu mai rulează. Placa ar rămâne alimentată, așa că sursa se oprește și în tearDown()."
         }
       ],
       "more": [
         {
+          "type": "code",
+          "file": "placa.py",
+          "region": "oprire"
+        },
+        {
           "type": "job",
-          "text": "Întreabă mentorul: ce face standul vostru dacă testul se oprește la mijloc? Cine sau ce oprește alimentarea plăcii?"
+          "text": "Întreabă mentorul: ce oprește alimentarea plăcii dacă testul se oprește la mijloc sau dacă programul se blochează?"
         }
       ]
     },
@@ -174,6 +183,10 @@
         {
           "type": "claim",
           "claimId": "6.5-grup"
+        },
+        {
+          "type": "claim",
+          "claimId": "6.5-neintrat"
         }
       ]
     },

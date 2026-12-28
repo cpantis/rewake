@@ -72,6 +72,10 @@
         {
           "type": "claim",
           "claimId": "1.1-bijuterii"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-arsuri"
         }
       ]
     },
@@ -95,7 +99,7 @@
     {
       "id": "1.1-k-30v",
       "kind": "learn",
-      "title": "Cât înseamnă „tensiune mică”",
+      "title": "Pragul de 30 V",
       "teaser": [
         {
           "type": "claim",
@@ -175,6 +179,14 @@
         {
           "type": "claim",
           "claimId": "1.1-aparat"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-acdc"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-perechi"
         }
       ],
       "more": [
@@ -217,6 +229,18 @@
         {
           "type": "claim",
           "claimId": "1.1-medic"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-respiratie"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-constienta"
+        },
+        {
+          "type": "gap",
+          "topic": "numărul de urgență și primul ajutor la electrocutare, dintr-o sursă oficială din România"
         }
       ]
     },
@@ -241,6 +265,14 @@
         {
           "type": "claim",
           "claimId": "1.1-aparat"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-acdc"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-perechi"
         }
       ]
     },

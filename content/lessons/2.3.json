@@ -121,10 +121,31 @@
         {
           "type": "claim",
           "claimId": "2.3-strapuns"
+        }
+      ]
+    },
+    {
+      "id": "2.3-k-invers",
+      "kind": "learn",
+      "title": "Montat invers, poate exploda",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "2.3-sase"
         },
         {
           "type": "claim",
+          "claimId": "2.3-explozie"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
           "claimId": "2.3-invers"
+        },
+        {
+          "type": "job",
+          "text": "Întreabă mentorul: cum verificați polaritatea condensatoarelor înainte de prima alimentare a unei plăci?"
         }
       ]
     },
@@ -154,7 +175,7 @@
       "kind": "question",
       "prompt": "Un condensator electrolitic a fost montat invers. Ce risc apare?",
       "options": [
-        "Se poate distruge",
+        "Poate exploda",
         "Doar își schimbă culoarea",
         "Niciunul"
       ],
@@ -162,7 +183,11 @@
       "explanation": [
         {
           "type": "claim",
-          "claimId": "2.3-invers"
+          "claimId": "2.3-explozie"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.3-sase"
         }
       ]
     },

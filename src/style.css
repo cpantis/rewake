@@ -58,6 +58,7 @@ main > .meta, .today, .message { padding: 0 16px; }
 .card-safety { background: var(--warn); }
 .card-safety .badge { background: var(--ink); }
 .card-safety .card-lesson { color: var(--ink); }
+.card-safety .placeholder { color: var(--ink); }
 .placeholder { color: var(--muted); }
 .figure { width: 100%; height: auto; }
 .figure-empty { display: grid; place-items: center; aspect-ratio: 16 / 9; color: var(--muted); background: var(--page); border-radius: 6px; }

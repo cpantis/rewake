@@ -188,6 +188,14 @@
           "claimId": "1.9-bratara"
         },
         {
+          "type": "claim",
+          "claimId": "1.9-rezistor"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.9-omul"
+        },
+        {
           "type": "job",
           "text": "Folosești doar brățara și punctul de legare indicate de angajator. Nu improvizezi unul."
         }
@@ -202,10 +210,6 @@
         ]
       },
       "more": [
-        {
-          "type": "claim",
-          "claimId": "1.9-rezistor"
-        },
         {
           "type": "claim",
           "claimId": "1.9-incetineste"

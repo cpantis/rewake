@@ -196,5 +196,14 @@
     "section": "Vol. III, cap. 9, Storage and Transportation of ESD sensitive component and boards",
     "quote": "A bag with a hole, even small ones, or one that is not folded on top to seal the content from outside charges is ineffective.",
     "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.9-omul",
+    "text": "Rezistorul are și un rol de siguranță: dacă atingi din greșeală o tensiune mare, să nu fie legătura ESD cea care te omoară.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_9.html",
+    "section": "Vol. III, cap. 9, ESD Damage Prevention",
+    "quote": "if the user is accidentally shorted to high voltage, such as household current, it won't be the ESD protections that kill them",
+    "checkedAt": "2026-12-28"
   }
 ]

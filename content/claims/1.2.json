@@ -188,5 +188,23 @@
     "section": "Vol. I, cap. 1, Conventional versus electron flow",
     "quote": "You may follow an imagined direction of current (conventional flow) or the actual (electron flow) with equal success insofar as circuit analysis is concerned.",
     "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-direct",
+    "text": "Nu lega direct, cu un fir, polii unei surse de tensiune: poate fi foarte periculos.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_1.html",
+    "section": "Vol. I, cap. 1, Resistance",
+    "quote": "it can be quite dangerous to build (directly connecting the poles of a voltage source together with a single piece of wire",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-caldura",
+    "text": "Un scurtcircuit lasă să treacă un curent foarte mare: firele se încălzesc, iar bateria se descarcă.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Vol. VI, cap. 2",
+    "quote": "they result in very high rates of electron flow, causing wires to heat up and battery power sources to deplete",
+    "checkedAt": "2026-12-28"
   }
 ]

@@ -178,5 +178,50 @@
     "section": "Vol. I, cap. 3, Emergency response",
     "quote": "Victims need immediate medical response",
     "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-arsuri",
+    "text": "Și la tensiuni mai mici, bijuteriile din metal pot conduce destul curent ca să îți ardă pielea.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Ohm's Law (again!)",
+    "quote": "Even around lower voltages, metal jewelry can present a hazard by conducting enough current to burn the skin",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-acdc",
+    "text": "Când verifici dacă un circuit are tensiune periculoasă, măsori mereu și pe AC, și pe DC.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Safe practices, Review",
+    "quote": "Remember to always check for both AC and DC voltage when using a multimeter to check for the presence of hazardous voltage on a circuit",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-perechi",
+    "text": "Măsori între toate perechile de conductoare și între fiecare conductor și pământ.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Safe practices, Review",
+    "quote": "Make sure you check for voltage between all pair-combinations of conductors, including between the individual conductors and ground",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-respiratie",
+    "text": "După deconectare, cine este instruit în resuscitare (CPR) verifică respirația și pulsul și face resuscitare dacă este nevoie.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Emergency response",
+    "quote": "If the rescuer is trained in CPR, they should follow the appropriate steps of checking for breathing and pulse, then applying CPR as necessary",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-constienta",
+    "text": "Dacă victima este conștientă, cel mai bine stă întinsă, nemișcată, până sosește personalul de urgență.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Emergency response",
+    "quote": "If the victim is conscious, it is best to have them lie still until qualified emergency response personnel arrive on the scene",
+    "checkedAt": "2026-12-28"
   }
 ]

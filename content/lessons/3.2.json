@@ -10,6 +10,14 @@
       "teaser": [
         {
           "type": "claim",
+          "claimId": "1.1-opreste"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.5-scanteie"
+        },
+        {
+          "type": "claim",
           "claimId": "3.2-serie"
         }
       ],
@@ -180,6 +188,10 @@
       "title": "Găsește greșelile",
       "prompt": "Pe hârtie: un coleg fictiv vrea curentul unei sarcini. Pune firul roșu în mufa „A” și atinge sondele de bornele sursei. Scrie ce se întâmplă și cum trebuia legat aparatul.",
       "solution": [
+        {
+          "type": "claim",
+          "claimId": "1.1-opreste"
+        },
         {
           "type": "claim",
           "claimId": "3.2-scurt"

@@ -1,7 +1,9 @@
 """Verifică laboratorul: cele trei cazuri, limitele și fișierul folosit în lecții."""
 
+import openhtf as htf
 import pytest
 
+import placa
 import ruleaza
 import salut
 from placa import AICI, Instrument, Sursa
@@ -42,3 +44,19 @@ def test_sursa_refuza_peste_limita():
         assert float(sursa.cere(":VOLT?")) == 12
     finally:
         sursa.tearDown()
+
+
+def test_sursa_se_opreste_si_cand_pica_pregatirea(tmp_path, monkeypatch):
+    comenzi = []
+    cere = Sursa.cere
+    monkeypatch.setattr(Sursa, "cere", lambda self, c: (comenzi.append(c), cere(self, c))[1])
+
+    @htf.plug(sursa=Sursa)
+    def porneste_si_pica(test, sursa):
+        sursa.seteaza(12)
+        raise RuntimeError("pregătirea a picat")
+
+    monkeypatch.setattr(placa, "porneste_placa", porneste_si_pica)
+    placa.test_nou("bună", tmp_path).execute(test_start=lambda: "PLACA-FICTIVA-004")
+    # Faza opreste_placa este sărită; oprirea vine doar din tearDown().
+    assert comenzi == [":VOLT 12.00", ":VOLT 0.00"]

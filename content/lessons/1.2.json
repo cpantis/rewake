@@ -148,6 +148,14 @@
         },
         {
           "type": "claim",
+          "claimId": "1.2-direct"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-caldura"
+        },
+        {
+          "type": "claim",
           "claimId": "1.2-short-pericol"
         }
       ],

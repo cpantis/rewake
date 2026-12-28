@@ -42,6 +42,14 @@ class Sursa(Instrument):
         if raspuns != "OK":
             raise RuntimeError(f"Sursa a refuzat {volti} V: {raspuns}")
 
+    # [start:oprire]
+    def tearDown(self):
+        try:
+            self.seteaza(0)
+        finally:
+            super().tearDown()
+    # [stop:oprire]
+
 
 class Multimetru(Instrument):
     pass

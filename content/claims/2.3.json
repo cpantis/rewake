@@ -115,5 +115,23 @@
     "section": "Troubleshooting",
     "quote": "top being the most likely and bottom being the least likely): Capacitors (shorted), especially electrolytic capacitors.",
     "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.3-sase",
+    "text": "Dacă nu respecți polaritatea, condensatorul cedează aproape sigur, chiar și la o sursă de numai 6 V.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_3.html",
+    "section": "Vol. VI, cap. 3",
+    "quote": "Failure to heed proper polarity will almost surely result in capacitor failure, even with a source voltage as low as 6 volts",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.3-explozie",
+    "text": "Când cedează, condensatoarele electrolitice explodează de obicei și împroașcă substanțe caustice.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_3.html",
+    "section": "Vol. VI, cap. 3",
+    "quote": "When electrolytic capacitors fail, they typically explode, spewing caustic chemicals and emitting foul odors",
+    "checkedAt": "2026-12-28"
   }
 ]

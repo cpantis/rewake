@@ -18,3 +18,4 @@ Fiecare rând care începe cu „- ” apare în aplicație, pe ecranul Surse.
 - NPI și transferul unui produs în producție
 - cum se scriu și se modifică instrucțiunile de lucru
 - cum instruiești alte persoane pe un stand de test
+- numărul de urgență și primul ajutor la electrocutare, dintr-o sursă oficială din România

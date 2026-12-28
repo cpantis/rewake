@@ -103,10 +103,22 @@
       "teaser": [
         {
           "type": "claim",
+          "claimId": "2.2-oprit"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.2-ranire"
+        },
+        {
+          "type": "claim",
           "claimId": "2.5-test"
         }
       ],
       "more": [
+        {
+          "type": "claim",
+          "claimId": "2.2-placa"
+        },
         {
           "type": "claim",
           "claimId": "2.5-functie"

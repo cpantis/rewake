@@ -115,5 +115,23 @@
     "section": "Troubleshooting",
     "quote": "Failures related to overheating (insulation breakdown) are easily detected by smell.",
     "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.4-soc",
+    "text": "Bobina poate da și un șoc electric la întrerupere. În experimentul din manual, cu baterie, șocul este descris ca mic și inofensiv.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Vol. VI, cap. 2, Electromagnetism",
+    "quote": "is capable of delivering a small but harmless electric shock",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.4-corp",
+    "text": "Ca să eviți șocul, nu pui corpul peste întrerupere când oprești circuitul.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Vol. VI, cap. 2, Electromagnetism",
+    "quote": "To avoid receiving this shock, do not place your body across the break in the circuit when de-energizing",
+    "checkedAt": "2026-12-28"
   }
 ]

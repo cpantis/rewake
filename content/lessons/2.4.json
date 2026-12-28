@@ -92,6 +92,14 @@
         {
           "type": "claim",
           "claimId": "2.4-salt"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.4-soc"
+        },
+        {
+          "type": "claim",
+          "claimId": "2.4-corp"
         }
       ],
       "more": [
@@ -168,7 +176,7 @@
       "id": "2.4-e-neon",
       "kind": "exercise",
       "title": "Explică becul",
-      "prompt": "Pe hârtie: un circuit are o baterie de 6 V, o bobină și un bec cu neon. Becul se aprinde scurt când deschizi întrerupătorul, nu când îl închizi. Scrie de ce.",
+      "prompt": "Doar pe hârtie, nu construi circuitul: un circuit are o baterie de 6 V, o bobină și un bec cu neon. Becul se aprinde scurt când deschizi întrerupătorul, nu când îl închizi. Scrie de ce.",
       "solution": [
         {
           "type": "claim",
