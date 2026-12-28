@@ -1,7 +1,7 @@
 {
   "id": "5.1",
   "status": "draft",
-  "goal": "de ce un aparat nesigur strică orice decizie PASS sau FAIL.",
+  "goal": "de ce un aparat nesigur poate duce la decizii PASS sau FAIL greșite.",
   "cards": [
     {
       "id": "5.1-k-variatie",
@@ -155,6 +155,14 @@
         {
           "type": "claim",
           "claimId": "5.1-rework"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.1-accept"
+        },
+        {
+          "type": "claim",
+          "claimId": "5.1-client"
         }
       ]
     },

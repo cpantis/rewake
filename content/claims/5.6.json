@@ -79,5 +79,14 @@
     "section": "Policy on metrological traceability",
     "quote": "traceability alone does not signify or guarantee fitness for purpose",
     "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "5.6-etaloane",
+    "text": "De obicei, lanțul de calibrări ajunge la etaloane naționale sau internaționale.",
+    "sourceId": "NIST-CAL",
+    "url": "https://www.nist.gov/calibrations/traceability",
+    "section": "Metrological traceability",
+    "quote": "an unbroken chain of calibrations to specified reference standards: typically national or international standards",
+    "checkedAt": "2026-12-28"
   }
 ]

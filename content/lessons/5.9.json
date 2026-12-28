@@ -41,7 +41,7 @@
       "figure": {
         "type": "svg",
         "src": "/figures/5.9-cheie.svg",
-        "alt": "Un conector cu cheie, care intră în mufă doar într-o poziție. Rotit, nu intră.",
+        "alt": "Un conector cu cheie și mufa lui, care are un locaș pentru cheie.",
         "claimIds": [
           "5.9-cheie"
         ]
@@ -133,7 +133,7 @@
       "id": "5.9-e-idee",
       "kind": "exercise",
       "title": "Repară greșeala, nu omul",
-      "prompt": "La un stand fictiv, placa se poate așeza invers în fixture. Scrie o soluție care doar avertizează și una care face greșeala imposibilă. Care este mai puternică?",
+      "prompt": "La un stand fictiv, placa se poate așeza invers în fixture. Scrie o soluție care doar avertizează și una care face greșeala imposibilă. Care împiedică greșeala și care doar o semnalează?",
       "solution": [
         {
           "type": "claim",

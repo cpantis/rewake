@@ -64,7 +64,7 @@
   },
   {
     "id": "2.8-ttl",
-    "text": "La TTL, intrarea acceptă ca „low” între 0 și 0,8 V, iar ca „high” între 2 și 5 V.",
+    "text": "La TTL alimentat cu 5 V, intrarea acceptă ca „low” între 0 și 0,8 V, iar ca „high” între 2 și 5 V.",
     "sourceId": "LIEC",
     "url": "https://ibiblio.org/kuphaldt/electricCircuits/Digital/DIGI_3.html",
     "section": "Logic gates",

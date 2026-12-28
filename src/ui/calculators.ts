@@ -88,7 +88,7 @@ export const calculators = {
       h('section', { class: 'panel' }, h('h2', {}, 'Doar pentru placa fictivă'),
         h('p', {}, 'Placa primește 12 V și scoate 5 V. Nu scrie aici date reale de la muncă. Textul nu se salvează.')),
       specSheet(),
-      panel('Pe ce se sprijină lista', ...['4.7-spec', '4.7-nume', '4.7-ordine', '4.7-sarcina'].map(claim)),
+      panel('Pe ce se sprijină lista', h('p', {}, 'Lista este a proiectului, nu un standard. Doar punctele de mai jos au sursă.'), ...['4.7-spec', '4.7-nume', '4.7-ordine', '4.7-sarcina'].map(claim)),
     ],
   },
   cg: {

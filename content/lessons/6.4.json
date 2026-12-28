@@ -128,6 +128,10 @@
       ],
       "more": [
         {
+          "type": "example",
+          "text": "În laboratorul nostru am rulat un test în care măsurătoarea nu a primit nicio valoare: ea a rămas UNSET, iar testul întreg a ieșit FAIL."
+        },
+        {
           "type": "analogy",
           "text": "Un test care nu a ajuns la assert nu este un test trecut."
         },
@@ -181,7 +185,7 @@
     {
       "id": "6.4-q-unset",
       "kind": "question",
-      "prompt": "Măsurătoarea nu a primit nicio valoare. Cum apare?",
+      "prompt": "Măsurătoarea nu a primit nicio valoare. Ce rezultat are măsurătoarea, nu testul întreg?",
       "options": [
         "PASS",
         "FAIL",
@@ -192,6 +196,10 @@
         {
           "type": "claim",
           "claimId": "6.4-unset"
+        },
+        {
+          "type": "example",
+          "text": "În laboratorul nostru am rulat un test în care măsurătoarea nu a primit nicio valoare: ea a rămas UNSET, iar testul întreg a ieșit FAIL."
         }
       ]
     }

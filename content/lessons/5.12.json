@@ -133,7 +133,7 @@
     {
       "id": "5.12-q-gol",
       "kind": "question",
-      "prompt": "O placă fără măsurătoare apare cu zero în loc de celulă goală. Ce face AVERAGE?",
+      "prompt": "Într-o coloană cu tensiuni pozitive, o placă fără măsurătoare apare cu zero în loc de celulă goală. Ce face AVERAGE?",
       "options": [
         "O ignoră",
         "Dă eroare",

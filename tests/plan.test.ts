@@ -99,5 +99,7 @@ describe('exercițiul zilei', () => {
   it('fără lecții citite rămâne la legea lui Ohm', () => expect(dailyCalculation(new Set(), dayRandom(D)).claimId).toBe('1.3-curent'));
   it('verifică răspunsul', () => {
     expect([checkAnswer('13,64', 13.6363), checkAnswer('13.6', 13.6363), checkAnswer('14', 13.6363), checkAnswer('', 1), checkAnswer('2 mA', 2), checkAnswer('-3', 3)]).toEqual([true, true, false, null, null, false]);
+    // La procente, abaterea este de 0,1 puncte, nu 1% din valoare.
+    expect([checkAnswer('97,1', 97, '%'), checkAnswer('97,9', 97, '%'), checkAnswer('96,1', 97, '%')]).toEqual([true, false, false]);
   });
 });

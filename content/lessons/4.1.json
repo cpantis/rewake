@@ -155,7 +155,7 @@
       "id": "4.1-e-ordine",
       "kind": "exercise",
       "title": "Pune pașii în ordine",
-      "prompt": "Pe o linie fictivă ai pașii: test, reflow, plasarea componentelor, printarea pastei. Scrie ordinea și spune ce s-ar întâmpla dacă pasta lipsește de pe un pad.",
+      "prompt": "Pe o linie fictivă ai pașii: test, reflow, plasarea componentelor, printarea pastei. Scrie ordinea.",
       "solution": [
         {
           "type": "claim",

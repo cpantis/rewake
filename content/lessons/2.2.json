@@ -6,7 +6,7 @@
     {
       "id": "2.2-k-ce",
       "kind": "learn",
-      "title": "O frână cu valoare cunoscută",
+      "title": "Rezistență cu valoare cunoscută",
       "teaser": [
         {
           "type": "claim",
@@ -156,6 +156,10 @@
         {
           "type": "claim",
           "claimId": "2.2-placa"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.5-p-total"
         }
       ]
     },

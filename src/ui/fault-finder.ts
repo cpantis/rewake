@@ -48,5 +48,10 @@ export function faultFinder(start = 0): HTMLElement {
   draw();
   return h('section', { class: 'panel calc' }, h('h2', {}, 'Placa nu funcționează'),
     h('p', {}, 'Pe buclă este o singură întrerupere. Toate valorile sunt măsurate față de minusul sursei. Cât mai puține măsurări!'),
-    status, board, next);
+    status, board, next,
+    h('h3', {}, 'Ipotezele modelului'),
+    h('ul', {},
+      h('li', {}, `${PARTS.filter((p) => p.ohms).map((p) => `${p.name}: ${p.ohms}\u00a0Ω`).join('. ')}. Valori alese.`),
+      h('li', {}, 'Conectorul, siguranța și firul nu au rezistență.'),
+      h('li', {}, 'Voltmetrul nu influențează circuitul.')));
 }

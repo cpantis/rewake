@@ -19,7 +19,7 @@
   },
   {
     "id": "4.9-pad",
-    "text": "Pentru contactare obișnuită, punctul de test (test pad) are diametrul de cel puțin 0,6 mm.",
+    "text": "INGUN recomandă, pentru contactare obișnuită, un punct de test (test pad) cu diametrul de cel puțin 0,6 mm.",
     "sourceId": "INGUN",
     "url": "https://ingun.com/media/5b/57/c3/1763296422/INGUN_Designempfehlung_fuer_Leiterplatten_EN.pdf",
     "section": "pagina 1",
@@ -28,7 +28,7 @@
   },
   {
     "id": "4.9-ghidare",
-    "text": "Cu o placă de ghidare în plus, se pot testa și puncte de 0,4 până la 0,5 mm.",
+    "text": "După INGUN, cu o placă de ghidare în plus se pot testa și puncte de 0,4 până la 0,5 mm.",
     "sourceId": "INGUN",
     "url": "https://ingun.com/media/5b/57/c3/1763296422/INGUN_Designempfehlung_fuer_Leiterplatten_EN.pdf",
     "section": "pagina 1",
@@ -37,7 +37,7 @@
   },
   {
     "id": "4.9-pas",
-    "text": "Distanța dintre punctele de test (pitch) este de cel puțin 50 mil, adică 1,27 mm.",
+    "text": "INGUN recomandă cel puțin 50 mil, adică 1,27 mm, între punctele de test (pitch).",
     "sourceId": "INGUN",
     "url": "https://ingun.com/media/5b/57/c3/1763296422/INGUN_Designempfehlung_fuer_Leiterplatten_EN.pdf",
     "section": "pagina 1",
@@ -46,7 +46,7 @@
   },
   {
     "id": "4.9-pas75",
-    "text": "De la 75 mil (1,91 mm) în sus, contactarea obișnuită este posibilă fără ghidare suplimentară pentru receptacule (receptacles).",
+    "text": "După INGUN, de la 75 mil (1,91 mm) în sus contactarea obișnuită este posibilă fără ghidare suplimentară pentru receptacule (receptacles).",
     "sourceId": "INGUN",
     "url": "https://ingun.com/media/5b/57/c3/1763296422/INGUN_Designempfehlung_fuer_Leiterplatten_EN.pdf",
     "section": "pagina 1",
@@ -55,7 +55,7 @@
   },
   {
     "id": "4.9-componente",
-    "text": "Punctul de test stă la 1 mm de componente, ca acestea să nu fie deteriorate.",
+    "text": "INGUN cere 1 mm între punctul de test și componente, ca acestea să nu fie deteriorate. Lângă componente înalte cere mai mult.",
     "sourceId": "INGUN",
     "url": "https://ingun.com/media/5b/57/c3/1763296422/INGUN_Designempfehlung_fuer_Leiterplatten_EN.pdf",
     "section": "pagina 1",
@@ -64,7 +64,7 @@
   },
   {
     "id": "4.9-inalte",
-    "text": "Lângă componente mai înalte de 5 mm, distanța crește la minimum 2 mm.",
+    "text": "Lângă componente mai înalte de 5 mm, INGUN cere minimum 2 mm.",
     "sourceId": "INGUN",
     "url": "https://ingun.com/media/5b/57/c3/1763296422/INGUN_Designempfehlung_fuer_Leiterplatten_EN.pdf",
     "section": "pagina 1",

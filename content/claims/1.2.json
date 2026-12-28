@@ -206,5 +206,14 @@
     "section": "Vol. VI, cap. 2",
     "quote": "they result in very high rates of electron flow, causing wires to heat up and battery power sources to deplete",
     "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-short-sursa",
+    "text": "La o sursă destul de puternică, un scurtcircuit poate degaja căldură cât o explozie: strică echipamente și pune în pericol oamenii din apropiere.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Vol. VI, cap. 2",
+    "quote": "the power source is substantial enough, a short circuit may cause heat of explosive proportions to manifest, causing equipment damage and hazard to nearby personnel",
+    "checkedAt": "2026-12-28"
   }
 ]

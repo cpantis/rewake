@@ -41,7 +41,7 @@
       "figure": {
         "type": "svg",
         "src": "/figures/5.10-dece.svg",
-        "alt": "Un șir de căsuțe legate prin întrebarea „de ce?”, de la simptom la cauza rădăcină.",
+        "alt": "Un șir de căsuțe legate prin cinci întrebări „de ce?”, de la simptom la cauza rădăcină.",
         "claimIds": [
           "5.10-why"
         ]

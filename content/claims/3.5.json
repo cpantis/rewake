@@ -28,7 +28,7 @@
   },
   {
     "id": "3.5-cv",
-    "text": "În modul CV (constant voltage), sursa ține tensiunea constantă.",
+    "text": "La sursa Tektronix din manual, în modul CV (constant voltage) tensiunea rămâne constantă.",
     "sourceId": "TEK-2260B",
     "url": "https://download.tek.com/manual/077104603_Oct2024_2260B_User.pdf",
     "section": "Constant current and constant voltage modes, pagina 37",
@@ -124,6 +124,15 @@
     "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
     "section": "Troubleshooting",
     "quote": "Loads may be larger than expected, resulting in overloading and subsequent failure of power supplies.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.5-declansare",
+    "text": "Când OVP sau OCP se declanșează, sursa din manual se poate opri automat.",
+    "sourceId": "TEK-2260B",
+    "url": "https://download.tek.com/manual/077104603_Oct2024_2260B_User.pdf",
+    "section": "Setting protection mode levels, pagina 57",
+    "quote": "automatically shuts down the power supply when OVP, OCP, or OTP is tripped",
     "checkedAt": "2026-12-28"
   }
 ]

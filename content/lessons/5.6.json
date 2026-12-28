@@ -54,12 +54,17 @@
       "figure": {
         "type": "svg",
         "src": "/figures/5.6-lant.svg",
-        "alt": "Un lanț: etalon național, laborator de calibrare, multimetrul de pe stand, măsurătoarea ta.",
+        "alt": "Exemplu de lanț: etalon național, laborator de calibrare, multimetrul de pe stand, măsurătoarea ta.",
         "claimIds": [
-          "5.6-lant"
+          "5.6-lant",
+          "5.6-etaloane"
         ]
       },
       "more": [
+        {
+          "type": "claim",
+          "claimId": "5.6-etaloane"
+        },
         {
           "type": "claim",
           "claimId": "5.6-nuajunge"

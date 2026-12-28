@@ -37,7 +37,7 @@
   },
   {
     "id": "6.7-repornire",
-    "text": "După o eroare de comunicare, unele aparate merg din nou doar după repornire.",
+    "text": "După o eroare de comunicare, la unele aparate poate fi nevoie de o repornire ca să meargă din nou.",
     "sourceId": "PYVISA",
     "url": "https://pyvisa.readthedocs.io/en/1.16.2/introduction/communication.html",
     "section": "Communicating with your instrument",

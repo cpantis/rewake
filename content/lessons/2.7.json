@@ -12,12 +12,6 @@
           "type": "claim",
           "claimId": "2.7-ce"
         }
-      ],
-      "more": [
-        {
-          "type": "analogy",
-          "text": "Un arbitru care nu notează scorul, ci doar cine conduce."
-        }
       ]
     },
     {
@@ -60,6 +54,10 @@
         {
           "type": "claim",
           "claimId": "2.7-alarma"
+        },
+        {
+          "type": "analogy",
+          "text": "Un arbitru care nu notează scorul, ci doar cine conduce."
         }
       ]
     },
@@ -177,15 +175,11 @@
       "id": "2.7-e-castig",
       "kind": "exercise",
       "title": "Alege rezistoarele",
-      "prompt": "Pe hârtie: vrei ca ieșirea să fie de câteva ori mai mare decât intrarea. Scrie ce rezistor mărești și verifică dacă ieșirea ar depăși alimentarea.",
+      "prompt": "Pe hârtie: vrei ca ieșirea unui amplificator neinversor să fie de câteva ori mai mare decât intrarea. Scrie care dintre R1 și R2 trebuie mărit.",
       "solution": [
         {
           "type": "claim",
           "claimId": "2.7-castig"
-        },
-        {
-          "type": "claim",
-          "claimId": "2.7-limita"
         },
         {
           "type": "example",

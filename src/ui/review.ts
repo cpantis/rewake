@@ -23,7 +23,7 @@ export function flashcard(f: Flashcard, lessonId: string): HTMLElement {
     const [before = '', after = ''] = claim.text.split(f.hide);
     front.append(before, h('span', { class: 'gap' }, h('span', { class: 'hidden-text' }, 'lipsește')), after);
   }
-  const title = f.kind === 'formula' ? 'Care este formula?' : 'Ce lipsește?';
+  const title = f.kind === 'formula' ? 'Care este formula?' : /^([A-Z]{2,4}|op-amp)$/.test(f.hide) ? 'Care este prescurtarea?' : 'Ce lipsește?';
   const back = h('div', { class: 'result', role: 'status' });
   const show = h('button', { type: 'button', class: 'primary', onclick: () => {
     show.remove();

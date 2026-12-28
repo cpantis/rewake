@@ -136,7 +136,7 @@
       "id": "5.7-e-decizie",
       "kind": "exercise",
       "title": "Testul nou pică pe etalon",
-      "prompt": "Ai scris un test nou pentru o placă fictivă și el pică pe unitatea etalon. Scrie ce poate fi greșit, în ordinea în care ai verifica.",
+      "prompt": "Ai scris un test nou pentru o placă fictivă și el pică pe unitatea etalon. Scrie o listă de cauze posibile.",
       "solution": [
         {
           "type": "claim",

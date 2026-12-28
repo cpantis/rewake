@@ -1,7 +1,7 @@
 {
   "id": "2.5",
   "status": "draft",
-  "goal": "în ce sens conduce o diodă, cum o verifici și de ce LED-ul are nevoie de rezistor.",
+  "goal": "în ce sens conduce o diodă, cum o verifici și când pui un rezistor lângă LED.",
   "cards": [
     {
       "id": "2.5-k-ce",
@@ -136,7 +136,7 @@
     {
       "id": "2.5-k-led",
       "kind": "learn",
-      "title": "LED-ul cere un rezistor",
+      "title": "De ce pui un rezistor lângă LED",
       "teaser": [
         {
           "type": "claim",

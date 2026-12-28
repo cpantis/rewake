@@ -11,6 +11,10 @@
         {
           "type": "claim",
           "claimId": "4.5-intrari"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.6-an"
         }
       ],
       "figure": {

@@ -59,7 +59,7 @@
       "figure": {
         "type": "svg",
         "src": "/figures/1.4-rezistoare.svg",
-        "alt": "Un rezistor mic și unul mai mare. Cel mare elimină mai multă căldură.",
+        "alt": "Un rezistor mic și unul mai mare. Cel mare poate elimina mai multă căldură.",
         "claimIds": [
           "1.4-caldura",
           "1.4-marime"

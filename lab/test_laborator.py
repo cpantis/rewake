@@ -35,6 +35,19 @@ def test_iesirea_din_lectii_este_cea_reala(iesire):
         assert (AICI / f"{serie}.txt").read_text() == text
 
 
+def test_fara_valoare_inseamna_fail():
+    @htf.measures(htf.Measurement("iesire").in_range(4.75, 5.25))
+    def uita_masurarea(test):
+        pass
+
+    rapoarte = []
+    test = htf.Test(uita_masurarea)
+    test.add_output_callbacks(rapoarte.append)
+    test.execute(test_start=lambda: "PLACA-FICTIVA-005")
+    assert rapoarte[0].phases[-1].measurements["iesire"].outcome.name == "UNSET"
+    assert rapoarte[0].outcome.name == "FAIL"
+
+
 def test_sursa_refuza_peste_limita():
     sursa = Sursa()
     try:

@@ -1,7 +1,7 @@
 {
   "id": "6.7",
   "status": "draft",
-  "goal": "cum deosebești o placă defectă de o problemă a standului sau de o limită nepotrivită.",
+  "goal": "cum începi să cauți dacă problema ține de placă, de stand sau de limită.",
   "cards": [
     {
       "id": "6.7-k-trei",
@@ -11,6 +11,10 @@
         {
           "type": "claim",
           "claimId": "4.8-eroare"
+        },
+        {
+          "type": "gap",
+          "topic": "cum împarți cauzele unui FAIL între produs, stand și limită"
         }
       ],
       "figure": {
@@ -18,7 +22,8 @@
         "src": "/figures/6.7-ramuri.svg",
         "alt": "Un test care nu a trecut se ramifică în: produs, stand, limită.",
         "claimIds": [
-          "6.7-eroare"
+          "4.8-eroare",
+          "5.1-reject"
         ]
       },
       "more": [
@@ -35,7 +40,7 @@
     {
       "id": "6.7-k-fail",
       "kind": "learn",
-      "title": "FAIL: valoarea există",
+      "title": "FAIL: o măsurătoare nu a trecut",
       "teaser": [
         {
           "type": "claim",
@@ -43,6 +48,10 @@
         }
       ],
       "more": [
+        {
+          "type": "example",
+          "text": "În laboratorul nostru am rulat un test în care măsurătoarea nu a primit nicio valoare: ea a rămas UNSET, iar testul întreg a ieșit FAIL."
+        },
         {
           "type": "code",
           "file": "PLACA-FICTIVA-002.txt"
@@ -183,7 +192,7 @@
       "solution": [
         {
           "type": "example",
-          "text": "Întâi verifici: la A, placa; la B, standul; la C, limita și măsurarea. Este punctul de pornire, nu concluzia."
+          "text": "Întâi verifici: la A, placa; la B, standul; la C, limita și măsurarea. Este alegerea noastră, ca punct de pornire, nu o regulă cu sursă și nici concluzia."
         },
         {
           "type": "claim",

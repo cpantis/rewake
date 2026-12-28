@@ -11,12 +11,16 @@
         {
           "type": "claim",
           "claimId": "4.3-baza"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.6-an"
         }
       ],
       "figure": {
         "type": "svg",
         "src": "/figures/4.3-cuie.svg",
-        "alt": "O placă văzută din lateral, coborâtă peste un rând de ace cu arc care ating punctele de test.",
+        "alt": "O placă văzută din lateral, coborâtă peste un rând de ace care ating punctele de test.",
         "claimIds": [
           "4.3-baza",
           "4.3-nume"

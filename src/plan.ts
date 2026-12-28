@@ -109,11 +109,11 @@ export function dailyCalculation(readLessons: ReadonlySet<string>, random: () =>
   };
 }
 
-/** Acceptă virgulă sau punct și o abatere de 1%, pentru rotunjire. null = nu este un număr. */
-export function checkAnswer(typed: string, answer: number): boolean | null {
+/** Acceptă virgulă sau punct și o abatere pentru rotunjire: 1% din valoare, iar la procente 0,1 puncte. null = nu este un număr. */
+export function checkAnswer(typed: string, answer: number, unit = ''): boolean | null {
   const s = typed.trim().replace(',', '.');
   if (!/^-?\d+(\.\d+)?$/.test(s)) return null;
-  return Math.abs(Number(s) - answer) <= Math.abs(answer) * 0.01 + 1e-9;
+  return Math.abs(Number(s) - answer) <= (unit === '%' ? 0.1 : Math.abs(answer) * 0.01) + 1e-9;
 }
 
 export const journalText = (journal: Entry[]): string => ['Rewake: jurnal de învățare', ...journal.map((e) =>

@@ -159,6 +159,15 @@
         {
           "type": "claim",
           "claimId": "1.5-p-total"
+        },
+        {
+          "type": "example",
+          "text": "Dacă lângă {R1} Ω pui în paralel încă {R2} Ω, totalul devine {=} Ω.",
+          "claimId": "1.5-p-total",
+          "inputs": {
+            "R1": 100,
+            "R2": 100
+          }
         }
       ]
     },

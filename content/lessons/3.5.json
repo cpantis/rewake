@@ -194,6 +194,10 @@
         },
         {
           "type": "claim",
+          "claimId": "3.5-declansare"
+        },
+        {
+          "type": "claim",
           "claimId": "3.5-puls"
         }
       ]

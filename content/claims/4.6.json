@@ -1,11 +1,11 @@
 [
   {
     "id": "4.6-an",
-    "text": "Comparația din lecție vine dintr-un document din august 1996. Unele lucruri pot fi altfel azi.",
+    "text": "Ce spune lecția despre ICT și FCT vine dintr-un document din august 1996, care retipărește o lucrare din 1994. Unele lucruri pot fi altfel azi.",
     "sourceId": "TI-BSCAN",
     "url": "https://www.ti.com/lit/an/scta028/scta028.pdf",
     "section": "pagina 1",
-    "quote": "A Look at Boundary Scan From a Designer’s Perspective SCTA028 August 1996",
+    "quote": "SCTA028 August 1996 Reprinted with permission from Proceedings of Electronic Design Automation & Test Conference Asia, Taipei, Seoul, Beijing, October 26–November 5, 1994",
     "checkedAt": "2026-12-28"
   },
   {

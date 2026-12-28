@@ -21,7 +21,7 @@
   },
   {
     "id": "1.3-rezistenta",
-    "text": "La fel afli rezistența din tensiune și curent.",
+    "text": "Rezistența este tensiunea împărțită la curent.",
     "sourceId": "LIEC",
     "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_2.html",
     "section": "Ohm's Law",

@@ -15,25 +15,24 @@
         {
           "type": "claim",
           "claimId": "4.5-intrari"
+        },
+        {
+          "type": "claim",
+          "claimId": "4.6-an"
         }
       ],
       "figure": {
         "type": "svg",
         "src": "/figures/4.6-tabel.svg",
-        "alt": "Tabel. Acces: ICT pe legăturile din interior, FCT prin intrări și ieșiri. Punct tare: ICT este gândit să arate mai bine locul. Limită: ICT are nevoie de acces fizic, FCT izolează greu defectul.",
+        "alt": "Tabel. Acces: ICT cu ace pe legăturile din interior, FCT prin intrări și ieșiri. Locul defectului: ICT este gândit să îl arate mai bine, la FCT este greu de aflat pe plăci complexe. Limită: ICT nu ajunge peste tot cu acul, la FCT testul devine tot mai lung și mai greu.",
         "claimIds": [
           "4.3-baza",
           "4.5-intrari",
           "4.3-acces",
-          "4.5-izolare"
+          "4.5-izolare",
+          "4.5-greu"
         ]
-      },
-      "more": [
-        {
-          "type": "claim",
-          "claimId": "4.6-an"
-        }
-      ]
+      }
     },
     {
       "id": "4.6-k-unde",

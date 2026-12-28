@@ -39,7 +39,7 @@
   },
   {
     "id": "5.3-l",
-    "text": "L spune câte abateri standard acoperă toată împrăștierea. Valoarea implicită este 6.",
+    "text": "La Cg, L spune câte abateri standard acoperă toată împrăștierea. Valoarea implicită în Minitab este 6.",
     "sourceId": "MT-CG",
     "url": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/supporting-topics/other-gage-studies-and-measures/type-1-gage-study/",
     "section": "Type 1 gage study",

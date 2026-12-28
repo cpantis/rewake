@@ -85,13 +85,14 @@
   },
   {
    "id": "calibrare",
-   "title": "Calibrare și Golden Sample",
+   "title": "Calibrare și placa de referință (golden unit)",
    "lessons": [
     "5.6",
     "5.7"
    ],
    "gaps": [
-    "cât de des se verifică un Golden Sample"
+    "cât de des se verifică un Golden Sample",
+    "dacă Golden Sample înseamnă același lucru cu golden unit"
    ]
   },
   {

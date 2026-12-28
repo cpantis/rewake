@@ -1,7 +1,7 @@
 {
   "id": "6.5",
   "status": "draft",
-  "goal": "cum împarți testul în faze și cum te asiguri că partea de încheiere rulează.",
+  "goal": "cum împarți testul în faze și când rulează partea de încheiere.",
   "cards": [
     {
       "id": "6.5-k-faze",

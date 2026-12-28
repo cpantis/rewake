@@ -20,7 +20,7 @@
   },
   {
     "id": "5.11-unu",
-    "text": "Dacă Cp este peste 1, specificația acoperă aproape toate observațiile.",
+    "text": "Dacă procesul este centrat între limite și Cp este peste 1, specificația acoperă aproape toate observațiile.",
     "sourceId": "NIST-CPK",
     "url": "https://itl.nist.gov/div898/handbook/ppc/section4/ppc46.htm",
     "section": "3.4.6",

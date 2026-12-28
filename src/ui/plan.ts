@@ -257,7 +257,7 @@ export function daily(): Screen {
   const reveal = (text: string): void => status.replaceChildren(h('p', {}, h('strong', {}, text)), renderBlock({ type: 'claim', claimId: calc.claimId }, { claims, sources }));
   const check = (e: Event): void => {
     e.preventDefault();
-    const ok = checkAnswer(input.value, calc.answer);
+    const ok = checkAnswer(input.value, calc.answer, calc.unit);
     if (ok === null) status.replaceChildren(h('p', { class: 'error' }, 'Scrie doar un număr, de exemplu 2,5.'));
     else if (ok) reveal(`Corect: ${shown}.`);
     else status.replaceChildren(h('p', {}, h('strong', {}, 'Nu încă. Verifică unitățile și mai încearcă.')));

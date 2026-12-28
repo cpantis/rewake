@@ -1,7 +1,7 @@
 {
   "id": "1.9",
   "status": "draft",
-  "goal": "cum se încarcă corpul tău cu electricitate statică și de ce o placă atinsă greșit poate trece testul și ceda mai târziu.",
+  "goal": "cum se încarcă corpul tău cu electricitate statică și ce spun sursele despre plăcile care trec testul și cedează mai târziu.",
   "cards": [
     {
       "id": "1.9-k-loc",
@@ -196,8 +196,8 @@
           "claimId": "1.9-omul"
         },
         {
-          "type": "job",
-          "text": "Folosești doar brățara și punctul de legare indicate de angajator. Nu improvizezi unul."
+          "type": "safety",
+          "text": "La locul de muncă urmezi instruirea și procedurile angajatorului. Nu lucrezi pe un stand fără instruire și autorizare."
         }
       ],
       "figure": {
@@ -216,7 +216,7 @@
         },
         {
           "type": "job",
-          "text": "Întreabă mentorul: unde încep zonele protejate ESD și cum îmi verific brățara?"
+          "text": "Întreabă mentorul: ce brățară folosesc, la ce punct o leg, cum o verific și unde încep zonele protejate ESD?"
         }
       ]
     },
