@@ -1,6 +1,6 @@
 // Testează dist/ într-un browser real, cu antetele din vercel.json. Rulează întâi `npm run build`.
 import assert from 'node:assert/strict';
-import { existsSync, cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, cpSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { tmpdir } from 'node:os';
 import { extname, join, normalize } from 'node:path';
@@ -62,7 +62,7 @@ async function readAll(page) {
     await page.waitForFunction((k) => JSON.parse(localStorage.getItem('rewake.progress.v1') ?? '{"seen":{}}').seen[k], id);
   }
 }
-const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/lectie/6.4', '#/exercitii', '#/calculator/specificatie', '#/calculator/depanare', '#/calculator/circuit', '#/calculator/stand', '#/calculator/limite', '#/calculator/masurare', '#/calculator/cg', '#/calculator/grr', '#/recapitulare', '#/test', '#/test/5', '#/fisa', '#/meniu', '#/glosar', '#/surse', '#/90-zile', '#/90-zile/competente', '#/90-zile/plan', '#/90-zile/intrebari', '#/90-zile/jurnal', '#/90-zile/nu-exista', '#/exercitiul-zilei', '#/progres', '#/nu-exista'];
+const ROUTES = ['#/', '#/module', '#/lectie/1.1', '#/lectie/4.10', '#/lectie/6.4', '#/exercitii', '#/calculator/specificatie', '#/calculator/depanare', '#/calculator/circuit', '#/calculator/stand', '#/calculator/limite', '#/calculator/masurare', '#/calculator/cg', '#/calculator/grr', '#/recapitulare', '#/test', '#/test/5', '#/fisa', '#/meniu', '#/glosar', '#/surse', '#/despre', '#/90-zile', '#/90-zile/competente', '#/90-zile/plan', '#/90-zile/intrebari', '#/90-zile/jurnal', '#/90-zile/nu-exista', '#/exercitiul-zilei', '#/progres', '#/nu-exista'];
 
 const tests = {
   async 'toate ecranele, fără depășire la 360 px și pe desktop'() {
@@ -117,6 +117,22 @@ const tests = {
     await context.close();
   },
 
+  async 'build-ul conține doar fișierele aplicației, fără textul brut al surselor'() {
+    const list = (dir) => readdirSync(dir, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).map((e) => join(e.parentPath, e.name).replaceAll('\\', '/').slice(dir.length + 1));
+    const files = list('dist');
+    const own = new Set(list('public'));
+    const extra = files.filter((f) => !own.has(f) && !/^(index\.html|manifest\.webmanifest|sw\.js|workbox-\w+\.js|assets\/[\w.-]+\.(js|css|woff2))$/.test(f));
+    assert.deepEqual(extra, [], 'fișiere neașteptate în build');
+    const words = (t) => t.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
+    const built = ` ${words(files.filter((f) => /\.(js|html|css|svg|csv|webmanifest)$/.test(f)).map((f) => readFileSync(join('dist', f), 'utf8')).join(' ')).join(' ')} `;
+    // Un citat are cel mult 25 de cuvinte. Un șir de 40 ar însemna că a ajuns text brut în build.
+    if (!existsSync('sources-cache/text')) return;
+    for (const f of list('sources-cache/text')) {
+      const w = words(readFileSync(join('sources-cache/text', f), 'utf8'));
+      for (let i = 0; i + 40 <= w.length; i += 20) assert.ok(!built.includes(` ${w.slice(i, i + 40).join(' ')} `), `text brut din ${f}: ${w.slice(i, i + 12).join(' ')}`);
+    }
+  },
+
   async 'offline după prima deschidere'() {
     const site = await serve('dist');
     const { context, page } = await open(phone, site.url);
@@ -140,6 +156,7 @@ const tests = {
     await page.getByText('merge acum și fără internet').waitFor();
     await page.getByRole('button', { name: 'OK' }).click();
     await option(page, RIGHT).click();
+    await page.evaluate(() => localStorage.setItem('rewake.90zile.v1', '{"proba":1}'));
     const before = await saved(page);
     const html = readFileSync(join(dir, 'index.html'), 'utf8');
     writeFileSync(join(dir, 'index.html'), html.replace('<html ', '<html data-v="2" '));
@@ -151,6 +168,7 @@ const tests = {
     await page.getByRole('button', { name: 'Actualizează' }).click();
     await page.locator('html[data-v="2"]').waitFor({ state: 'attached' });
     assert.deepEqual((await saved(page)).reviews, before.reviews);
+    assert.equal(await page.evaluate(() => localStorage.getItem('rewake.90zile.v1')), '{"proba":1}');
     await done();
     site.close();
     rmSync(dir, { recursive: true });

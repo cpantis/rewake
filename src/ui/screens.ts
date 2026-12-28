@@ -1,4 +1,4 @@
-import { content, gaps, lessonTitle } from '../content/index.ts';
+import { content, gaps, lessonTitle, verifiedAt } from '../content/index.ts';
 import type { Card, Lesson } from '../content/schema.ts';
 import { buildFeed, lessonProgress, nextLesson } from '../feed.ts';
 import { emptyProgress, extendSession, forDay, markSeen, parseProgress, recordAnswer } from '../progress.ts';
@@ -163,18 +163,49 @@ export const sourcesScreen = (): Screen => ({
         h('ul', { class: 'plain sources' }, ...list.map((s) => h('li', {},
           h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer', lang: 'en' }, s.title),
           h('p', {}, s.topics.join(', ')),
-          h('p', { class: 'meta' }, `${s.author}. Accesat la ${s.accessedAt.split('-').reverse().join('.')}. Licență: ${s.license}`)))))),
+          h('p', { class: 'meta' }, `${s.author.replace(/\.$/, '')}. Accesat la ${s.accessedAt.split('-').reverse().join('.')}. Licență: ${s.license}`)))))),
     h('section', { class: 'panel' }, h('h2', {}, 'Fără sursă verificată'),
       h('p', {}, 'Despre aceste subiecte aplicația nu afirmă nimic până nu există o sursă bună.'),
       h('ul', { class: 'plain' }, ...gaps.map((g) => h('li', {}, g)))),
   ],
 });
 
+const roDate = (iso: string): string => iso.split('-').reverse().join('.');
+
+export function about(): Screen {
+  const used = new Set(content.claims.map((c) => c.sourceId));
+  const drafts = content.lessons.filter((l) => l.status !== 'published').length;
+  return {
+    title: 'Despre',
+    body: [
+      h('section', { class: 'panel' }, h('h2', {}, 'Material de învățare'),
+        h('p', {}, 'Rewake este un material de învățare. Nu înlocuiește instruirea și procedurile de la locul de muncă.'),
+        h('p', {}, 'La locul de muncă urmezi instruirea și procedurile angajatorului. Nu lucrezi pe un stand fără instruire și autorizare.')),
+      h('section', { class: 'panel' }, h('h2', {}, 'Cât de verificat este'),
+        h('p', {}, `Ultima verificare automată a citatelor: ${roDate(verifiedAt)}. Fiecare dintre cele ${content.claims.length} de afirmații are un citat găsit atunci în textul sursei.`),
+        h('p', {}, 'Verificarea automată caută citatul și numerele. Nu poate garanta că explicația în română este înțeleasă corect.'),
+        drafts > 0 && h('p', {}, `${drafts} din ${content.lessons.length} lecții sunt „Ciornă”: un om nu le-a comparat încă până la capăt cu sursele.`)),
+      h('section', { class: 'panel' }, h('h2', {}, 'Datele tale'),
+        h('p', {}, 'Progresul și jurnalul rămân doar în browserul acestui dispozitiv. Aplicația nu are cont și nu le trimite nicăieri.'),
+        h('p', {}, h('a', { href: '#/progres' }, 'Exportă sau șterge progresul'))),
+      h('section', { class: 'panel' }, h('h2', {}, 'Licențele surselor'),
+        h('p', {}, 'Explicațiile și schemele sunt făcute pentru Rewake. Din surse apar doar citate scurte, cu legătură la pagina originală. Drepturile asupra lor rămân ale autorilor.'),
+        h('ul', { class: 'plain sources' }, ...content.sources.filter((s) => used.has(s.id)).map((s) => h('li', {},
+          h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer', lang: 'en' }, s.title),
+          h('p', { class: 'meta' }, `${s.author.replace(/\.$/, '')}. Licență: ${s.license}`)))),
+        h('p', {}, h('a', { href: '#/surse' }, 'Toate sursele, inclusiv cele blocate'))),
+      h('section', { class: 'panel' }, h('h2', {}, 'Fontul'),
+        h('p', {}, h('span', { lang: 'en' }, 'Atkinson Hyperlegible Next'), ', sub ', h('a', { href: 'https://openfontlicense.org', target: '_blank', rel: 'noopener noreferrer', lang: 'en' }, 'SIL Open Font License 1.1'), '.')),
+    ],
+  };
+}
+
 export const MORE: { path: string; label: string; icon: IconName }[] = [
   { path: 'glosar', label: 'Glosar', icon: 'glossary' },
   { path: 'surse', label: 'Surse', icon: 'sources' },
   { path: '90-zile', label: 'Primele 90 de zile', icon: 'plan' },
   { path: 'progres', label: 'Progres și date', icon: 'progress' },
+  { path: 'despre', label: 'Despre', icon: 'about' },
 ];
 
 export const menu = (): Screen => ({

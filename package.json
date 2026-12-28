@@ -15,6 +15,7 @@
     "test:e2e": "node e2e/run.mjs",
     "verify": "node --disable-warning=ExperimentalWarning scripts/verify.ts",
     "fetch-sources": "node --use-env-proxy scripts/fetch-sources.mjs",
+    "check-sources": "node --disable-warning=ExperimentalWarning --use-env-proxy scripts/check-sources.mjs",
     "icons": "node scripts/make-icons.mjs"
   },
   "devDependencies": {
@@ -29,5 +30,10 @@
     "workbox-build": "^7.4.1",
     "workbox-window": "^7.4.1",
     "zod": "^4.6.7"
+  },
+  "overrides": {
+    "workbox-build": {
+      "glob": "^15.0.17"
+    }
   }
 }

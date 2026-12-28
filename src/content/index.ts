@@ -5,6 +5,7 @@ import sources from '../../content/sources.json';
 import glossary from '../../content/glossary.json';
 import flashcards from '../../content/flashcards.json';
 import plan from '../../content/plan.json';
+import report from '../../content/verify-report.json';
 import gapsText from '../../content/gaps.md?raw';
 
 // Schema a fost verificată la build (vezi vite.config.ts), deci conversiile de tip sunt sigure.
@@ -24,6 +25,9 @@ export const content: Content = {
   flashcards: flashcards as Flashcard[],
   plan: plan as Plan,
 };
+
+/** Ziua în care toate citatele au fost găsite ultima oară în textul brut. */
+export const verifiedAt: string = report.verifiedAt;
 
 /** Fragmentul există: a fost verificat la build. */
 export const labCode = (file: string, region?: string): string => codeRegion(labFiles[`../../lab/${file}`], region) ?? '';

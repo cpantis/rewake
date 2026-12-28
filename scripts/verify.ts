@@ -53,8 +53,9 @@ if (result.issues.length || cacheProblems.size) {
   process.exit(1);
 }
 const hash = contentHash(root);
-const old = existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as { contentHash?: string }) : {};
-if (old.contentHash !== hash) {
-  writeFileSync(file, `${JSON.stringify({ contentHash: hash, claims: result.claims, waitingForHuman: result.warnings.map((w) => w.where), verifiedAt: new Date().toISOString().slice(0, 10) }, null, 2)}\n`);
+const old = existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as { contentHash?: string; verifiedAt?: string }) : {};
+const verifiedAt = new Date().toISOString().slice(0, 10);
+if (old.contentHash !== hash || old.verifiedAt !== verifiedAt) {
+  writeFileSync(file, `${JSON.stringify({ contentHash: hash, claims: result.claims, waitingForHuman: result.warnings.map((w) => w.where), verifiedAt }, null, 2)}\n`);
 }
 console.log('\nACCEPTAT. Dovada este în content/verify-report.json.');

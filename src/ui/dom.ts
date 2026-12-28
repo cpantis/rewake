@@ -22,6 +22,7 @@ const PATHS = {
   glossary: 'M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM9 9h6M9 13h6',
   sources: 'M10 14a4 4 0 0 0 5.7 0l3-3A4 4 0 0 0 13 5.3l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1-1',
   plan: 'M5 6h14v14H5zM5 10h14M9 3v5M15 3v5',
+  about: 'M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M12 11v6M12 7.5v.5',
   progress: 'M5 20V11M12 20V4M19 20v-6',
 } as const;
 export type IconName = keyof typeof PATHS;

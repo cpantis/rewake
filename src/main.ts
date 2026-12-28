@@ -16,7 +16,7 @@ const TABS: { path: string; label: string; icon: IconName }[] = [
 
 const ROUTES: Record<string, () => s.Screen> = {
   fisa: r.sheet, '': s.home, module: s.modules, exercitii: s.practice, recapitulare: r.review, meniu: s.menu,
-  glosar: s.glossary, surse: s.sourcesScreen, 'exercitiul-zilei': n.daily, progres: s.progressScreen,
+  glosar: s.glossary, surse: s.sourcesScreen, despre: s.about, 'exercitiul-zilei': n.daily, progres: s.progressScreen,
 };
 
 const main = document.getElementById('main')!;

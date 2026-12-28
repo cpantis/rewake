@@ -62,6 +62,7 @@ Fiecare afirmație are: id, textul în română, sourceId, url, secțiunea, quot
 - `content/source-pages.json`: paginile de descărcat. `content/sources.json`: metadatele și starea fiecărei surse. O sursă `propusă` nu se folosește până nu o aprob eu.
 - `npm run fetch-sources` descarcă textul brut și notează amprentele în `content/source-fingerprints.json`. Paginile refuzate ajung în `content/blocked.md`; nu le ocoli.
 - Textele dintr-un card sunt blocuri: `claim`, `analogy`, `example`, `job` („La job”: legătura cu munca și întrebări pentru mentor, fără numere), `gap` (subiect din `content/gaps.md`, afișat „Fără sursă verificată”), `safety`, `code` sau `placeholder`. Nu există bloc de text liber.
+- `npm run check-sources` spune ce pagini-sursă s-au schimbat sau au dispărut și dacă citatele mai sunt acolo; nu modifică nimic.
 - `npm run verify` aplică regulile din `src/content/verify.ts` pe textul brut și scrie `content/verify-report.json`. Rulează-l după orice schimbare de conținut și include raportul în commit; altfel build-ul pică.
 - La PDF-uri, `section` conține „pagina N”, numărul paginii din fișier. În română scrii 1000, nu 1.000.
 - O formulă are cod în `src/formulas.ts` și minimum trei cazuri în `tests/formula-cases.ts`, dintre care unul limită. Exemplele calculate folosesc `claimId`, `inputs` și `{=}`.
