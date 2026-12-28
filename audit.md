@@ -2,7 +2,7 @@
 
 Auditor: Claude, 28 decembrie 2026, pe conținutul din `claude/serene-pasteur-krl6dx` (commit `96feb64`). Nimic nu a fost corectat. Singurul fișier scris este acesta.
 
-> **Audit în lucru.** Module terminate: 1, 5, 4, 3. Restul sunt neauditate, nu „corecte”.
+> **Audit în lucru.** Module terminate: 1, 5, 4, 3, 2. Restul sunt neauditate, nu „corecte”.
 
 ## Rezumat
 
@@ -12,11 +12,11 @@ Auditor: Claude, 28 decembrie 2026, pe conținutul din `claude/serene-pasteur-kr
 | 5. Măsurare capabilă și risc | 117 | 114 | 3 | 0 | 0 |
 | 4. Testare în producție | 82 | 77 | 5 | 0 | 0 |
 | 3. Măsurare și depanare | 92 | 91 | 1 | 0 | 0 |
-| 2. Electronică | 116 | neauditat | | | |
+| 2. Electronică | 116 | 111 | 5 | 0 | 0 |
 | 6. Automatizarea testelor | 55 | neauditat | | | |
-| **Total auditat** | **417** | **404** | **13** | **0** | **0** |
+| **Total auditat** | **533** | **515** | **18** | **0** | **0** |
 
-În afara verdictelor pe afirmații: **6** probleme de siguranță și **23** alte probleme în texte, întrebări, cartonașe, scheme și ecrane (grave: 4, medii: 7, mici: 18).
+În afara verdictelor pe afirmații: **9** probleme de siguranță și **29** alte probleme în texte, întrebări, cartonașe, scheme și ecrane (grave: 5, medii: 9, mici: 24).
 
 Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de caractere dinainte și de după el, din textul brut descărcat, și am căutat separat în sursă când contextul nu ajungea. Rezultatul verificatorului automat nu a contat pentru niciun verdict.
 
@@ -45,6 +45,12 @@ Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de car
    - Corectura propusă: pune `1.1-opreste` și `3.5-scanteie` pe același card, vizibile, înainte de „Întrerupi circuitul”.
 6. **3.1-mod, card 3.1-k-mod și 1.1-k-verifica** (gravă). Lecția spune că pe AC nu se vede DC și invers, dar omite concluzia de siguranță din aceeași sursă: când verifici dacă un circuit are tensiune periculoasă, măsori **și pe AC, și pe DC**, între toate perechile de conductoare și față de pământ. Fără ea, un afișaj de 0 V pare dovadă că circuitul este oprit.
    - Corectura propusă: adaugă o afirmație din „Remember to always check for both AC and DC voltage…”, vizibilă în 1.1 și 3.1.
+7. **2.3-invers, cardul 2.3-k-limite, întrebarea 2.3-q-invers** (gravă). Lecția spune doar că un condensator electrolitic montat invers „se poate distruge”. Sursa avertizează în alte capitole că **explodează**: „they typically explode, spewing caustic chemicals”, chiar la o sursă de numai 6 V, deci în limita de 12 V a proiectului. Cititorul înțelege că riscă o piesă, nu ochii.
+   - Corectura propusă: adaugă o afirmație din LIEC, volumul VI (capitolul despre circuite de curent continuu), vizibilă pe cardul despre polaritate. Schimbă răspunsul corect în „Poate exploda”.
+8. **2.5-k-test, 2.6-k-test** (medie). Cardurile „Cum o verifici” și „Cum îl verifici” trimit la ohmmetru și la „diode check” fără să repete că circuitul trebuie oprit și componenta scoasă. Regula apare doar în 2.2 (`2.2-oprit`, `2.2-placa`).
+   - Corectura propusă: adaugă `2.2-oprit` și `2.2-placa` la vedere pe ambele carduri.
+9. **2.4-k-salt, 2.4-e-neon** (medie). Exemplul arată că o baterie de 6 V și o bobină trec de 70 V. Lecția nu spune că vârful poate atinge și omul care ține firele, iar limita de 12 V a proiectului dă aici o siguranță falsă.
+   - Corectura propusă: scrie la vedere „Doar pe hârtie: nu construi circuitul”. Riscul pentru om cere o afirmație cu sursă sau un subiect în `gaps.md`.
 
 ## Afirmații cu verdict PARȚIAL, NESUSȚINUTĂ sau NEVERIFICAT
 
@@ -80,6 +86,16 @@ Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de car
 | id | verdict | motiv | corectura propusă |
 |---|---|---|---|
 | `3.4-banda` | PARȚIAL | Pragul „cel puțin cât a semnalului” se referă la banda **reală**. Fraza următoare din sursă spune că aparatele sunt specificate de obicei la −3 dB și că atunci ai nevoie de cel puțin **de 10 ori** banda semnalului. Cu pragul din text, comparat cu cifra de pe aparat, cititorul alege o bandă prea mică. | „Banda reală a osciloscopului și a sondelor trebuie să fie cel puțin cât a semnalului. Dacă banda este dată la −3 dB, cum se întâmplă de obicei, TI recomandă cel puțin de 10 ori banda semnalului.” |
+
+### Modulul 2. Electronică
+
+| id | verdict | motiv | corectura propusă |
+|---|---|---|---|
+| `2.1-litere` | PARȚIAL | Sursa dă doar trei exemple: R, C și Q. Textul adaugă regula „Fiecare tip de componentă are o literă”, pe care citatul nu o spune. | „Literele standard din scheme: R pentru rezistor, C pentru condensator, Q pentru tranzistor.” |
+| `2.1-bobine` | PARȚIAL | Sursa spune doar că pe placa din fotografie două bobine sunt marcate L1 și L2. „Bobinele se notează cu L” este o generalizare a exemplului. | „Pe o placă din manual, bobinele sunt marcate L1 și L2.” Regula generală cere altă sursă. |
+| `2.3-leak` | PARȚIAL | Sursa vorbește despre un condensator lăsat neatins („left untouched”). „Își pierde sarcina **doar** treptat, prin scurgeri interne” nu este adevărat pentru unul legat la un circuit: aceeași pagină spune că dă curent circuitului. | „Un condensator lăsat neatins își pierde sarcina treptat, prin scurgeri interne.” |
+| `2.6-ce` | PARȚIAL | Sursa vorbește despre tranzistorul **bipolar**. Același manual descrie și tranzistoare cu efect de câmp (JFET, IGFET/MOSFET), comandate prin tensiune. Lecția 2.6 nu spune nicăieri „bipolar”, deci cititorul va aplica regula la orice tranzistor. `2.6-baza` are aceeași limită: JFET-ul conduce fără tensiune de comandă. | „Tranzistorul bipolar (bipolar junction transistor) lasă un curent mic să controleze un curent mai mare.” Adaugă pe primul card că există și tranzistoare comandate prin tensiune. |
+| `2.7-castig` | PARȚIAL | Formula este doar pentru amplificatorul neinversor cu reacție negativă. Textul („Rezistoarele dau câștigul”) nu spune nici condiția, nici care rezistor este R1 și care R2. Pentru amplificatorul inversor, sursa dă altă formulă, imediat după. | „La amplificatorul neinversor, câștigul în tensiune se află din cele două rezistoare ale divizorului.” Adaugă o schemă cu R1 și R2. |
 
 ## Alte probleme: texte, întrebări, cartonașe, scheme, ecrane
 
@@ -126,6 +142,17 @@ Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de car
 | 3.5, afirmațiile despre CV și CC | mică | Provin din manualul unui singur model (Tektronix 2260B). Doar `3.5-trebuie` spune asta; restul sunt formulate general. | spune pe primul card că descrierea vine din manualul acelui model. |
 | 3.5-k-protectii | mică | OCP și limita CC apar una lângă alta, fără diferența dintre ele. Cititorul le poate lua drept același lucru. | adaugă din manual că la declanșarea protecției ieșirea se oprește, dacă textul sursei o susține. |
 
+### Modulul 2. Electronică
+
+| unde | gravitate | problemă | corectura propusă |
+|---|---|---|---|
+| 2.5-k-led și obiectivul 2.5 | mică | „LED-ul cere un rezistor” este fără condiție. Sursa o cere când tensiunea sursei este mai mare decât cea a LED-ului; condiția apare în text, nu și în titlu. | „De ce pui un rezistor lângă LED”. |
+| 2.8-ttl, 2.8-incert | mică | Pragurile sunt corecte pentru porțile TTL din sursă, alimentate la 5 V. Alimentarea este spusă la CMOS, dar nu și la TTL. | „La TTL alimentat cu 5 V, …” |
+| 2.7-e-castig | mică | Cerința „verifică dacă ieșirea ar depăși alimentarea” nu are date: nici tensiunea de intrare, nici alimentarea. Rezolvarea nu răspunde. | dă valori alese pentru intrare și alimentare sau scoate cerința. |
+| 2.7-k-ce, analogia | mică | „Un arbitru care nu notează scorul, ci doar cine conduce” descrie comparatorul, nu amplificarea diferenței. Contrazice ușor afirmația de deasupra. | mut-o pe cardul despre comparator. |
+| 2.2-k-ce, 2.3-k-ce, titlurile | mică | „O frână cu valoare cunoscută” și „Un mic rezervor” sunt analogii fără marcajul „Analogie”. | titluri descriptive: „Rezistență cu valoare cunoscută”, „Păstrează energie”. |
+| 2.2-q-placa | mică | Întrebarea spune că valoarea citită pare mai **mică**. Afirmația citată spune doar că legăturile în paralel „schimbă” valoarea. | adaugă la explicație `1.5-p-total` (paralelul este mai mic decât oricare rezistență). |
+
 ## Întrebări marcate cu `doubt`
 
 - `1.9-q-latent`: **răspuns corect, se poate confirma**, cu o completare. „Poate avea un defect…” este compatibil cu ambele surse, fiindcă și ESDA spune „may be partially degraded”. Explicația nu arată însă controversa; adaugă `1.9-disputa` la explicație.
@@ -141,6 +168,7 @@ Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de car
 - Modulul 5: am privit toate cele 8 scheme. `5.2`, `5.3`, `5.4`, `5.5` și `5.11` corespund; observații la `5.6`, `5.9` și `5.10`.
 - Modulul 4: am privit toate cele 11 scheme. Corespund textului, cu observații la `4.3-cuie.svg` și la descrierea lui `4.6-tabel.svg`.
 - Modulul 3: am privit toate cele 7 scheme. Corespund textului și surselor.
+- Modulul 2: am privit toate cele 9 scheme. Corespund textului. LED-ul este desenat fără cercul pomenit în sursă, ceea ce nu schimbă sensul.
 
 ## Afirmații SUSȚINUTE
 
@@ -151,4 +179,6 @@ Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de car
 **Modulul 4** (77): `4.1-pasta`, `4.1-stencil`, `4.1-lipici`, `4.1-plasare`, `4.1-fiducial`, `4.1-reflow`, `4.1-wave`, `4.1-flux`, `4.1-indoire`, `4.2-scop`, `4.2-lista`, `4.2-bga`, `4.2-reflow`, `4.2-gol`, `4.2-aoi`, `4.2-raze`, `4.2-limita`, `4.2-open`, `4.3-baza`, `4.3-nume`, `4.3-mic`, `4.3-acces`, `4.3-complex`, `4.3-virtual`, `4.3-fara`, `4.3-efort`, `4.5-intrari`, `4.5-greu`, `4.5-izolare`, `4.5-tinta`, `4.6-an`, `4.6-inceput`, `4.7-dut`, `4.7-test`, `4.7-nume`, `4.7-ordine`, `4.7-sarcina`, `4.7-sarcina2`, `4.7-nominal`, `4.7-standard`, `4.7-validare`, `4.8-toleranta`, `4.8-test`, `4.8-inauntru`, `4.8-afara`, `4.8-mult`, `4.8-perceput`, `4.8-eroare`, `4.9-gauri`, `4.9-departe`, `4.9-pad`, `4.9-ghidare`, `4.9-pas`, `4.9-componente`, `4.9-inalte`, `4.9-sprijin`, `4.9-altfel`, `4.10-ytp`, `4.10-numara`, `4.10-exemplu`, `4.10-yrt`, `4.10-produs`, `4.10-rezultat`, `4.11-producator`, `4.11-consumator`, `4.11-bani`, `4.11-secvential`, `4.11-respinge`, `4.11-scade`, `4.11-creste`, `4.11-repeta`, `4.12-ciclu`, `4.12-lead`, `4.12-takt`, `4.12-ritm`, `4.12-strangulare`, `4.12-schimbare`
 
 **Modulul 3** (91): `3.1-ce`, `3.1-paralel`, `3.1-com`, `3.1-rosu`, `3.1-mod`, `3.1-sus`, `3.1-jos`, `3.1-ol`, `3.1-auto`, `3.1-semn`, `3.1-varfuri`, `3.1-izolatie`, `3.1-loading`, `3.1-mare`, `3.2-serie`, `3.2-rupi`, `3.2-pericol`, `3.2-mufa`, `3.2-zero`, `3.2-scurt`, `3.2-uita`, `3.2-rezultat`, `3.2-bip`, `3.2-fuse`, `3.2-protejeaza`, `3.2-nimic`, `3.2-shunt`, `3.2-clamp`, `3.3-baterie`, `3.3-fals`, `3.3-mufa`, `3.3-cont`, `3.3-atinge`, `3.3-rupt`, `3.3-ol`, `3.3-fuse`, `3.3-comune`, `3.4-ce`, `3.4-axe`, `3.4-perioada`, `3.4-varf`, `3.4-ac`, `3.4-mic`, `3.4-distors`, `3.4-dc`, `3.4-timp`, `3.4-volti`, `3.4-trigger`, `3.4-nivel`, `3.4-masa`, `3.4-fir`, `3.4-x10`, `3.4-x1`, `3.4-maxim`, `3.5-regla`, `3.5-scurt`, `3.5-scanteie`, `3.5-cv`, `3.5-variaza`, `3.5-cc`, `3.5-scade`, `3.5-trebuie`, `3.5-prag`, `3.5-sub`, `3.5-puls`, `3.5-ocp`, `3.5-ovp`, `3.5-sarcina`, `3.6-mers`, `3.6-siguranta`, `3.6-schimbari`, `3.6-merge`, `3.6-ipoteze`, `3.6-sectiuni`, `3.6-conexiuni`, `3.6-noi`, `3.6-piesa`, `3.6-multe`, `3.6-swap`, `3.6-risc`, `3.7-bias`, `3.7-calibrare`, `3.7-mediu`, `3.7-factori`, `3.7-repet`, `3.7-scurt`, `3.7-cauze`, `3.7-medie`, `3.7-stabil`, `3.7-aparate`, `3.7-baterie`
+
+**Modulul 2** (111): `2.1-punct`, `2.1-vechi`, `2.1-ground`, `2.1-referinta`, `2.1-sageata`, `2.1-polarizat`, `2.1-sarcina`, `2.2-ce`, `2.2-culori`, `2.2-exemplu`, `2.2-trei`, `2.2-oprit`, `2.2-ranire`, `2.2-degete`, `2.2-placa`, `2.2-defect`, `2.3-ce`, `2.3-farad`, `2.3-simbol`, `2.3-opune`, `2.3-ani`, `2.3-tensiune`, `2.3-strapuns`, `2.3-polaritate`, `2.3-electrolitic`, `2.3-invers`, `2.3-fara`, `2.3-defect`, `2.4-ce`, `2.4-henry`, `2.4-fir`, `2.4-simbol`, `2.4-miez`, `2.4-opune`, `2.4-salt`, `2.4-neon`, `2.4-aprins`, `2.4-curent`, `2.4-rezistenta`, `2.4-defect`, `2.4-miros`, `2.5-ce`, `2.5-direct`, `2.5-invers`, `2.5-anod`, `2.5-catod`, `2.5-vf`, `2.5-piv`, `2.5-test`, `2.5-functie`, `2.5-putin`, `2.5-sonda`, `2.5-led`, `2.5-ledsimbol`, `2.5-ledpicior`, `2.5-ledvf`, `2.5-rezistor`, `2.5-exemplu`, `2.5-ohmi`, `2.5-defect`, `2.6-drumuri`, `2.6-comutator`, `2.6-cutoff`, `2.6-sat`, `2.6-baza`, `2.6-avantaj`, `2.6-sageata`, `2.6-test`, `2.6-eb`, `2.6-pini`, `2.6-defect`, `2.7-ce`, `2.7-simbol`, `2.7-intrari`, `2.7-comparator`, `2.7-alarma`, `2.7-feedback`, `2.7-urmaritor`, `2.7-neinversor`, `2.7-multiplu`, `2.7-limita`, `2.7-test`, `2.7-pica`, `2.8-nivel`, `2.8-not`, `2.8-and`, `2.8-and0`, `2.8-or`, `2.8-nand`, `2.8-tabel`, `2.8-ttl`, `2.8-incert`, `2.8-cmos`, `2.8-amestec`, `2.8-marja`, `2.8-voltmetru`, `2.9-ce`, `2.9-tipuri`, `2.9-redresare`, `2.9-ripple`, `2.9-filtru`, `2.9-liniar`, `2.9-minim`, `2.9-switching`, `2.9-zgomot`, `2.9-eficienta`, `2.9-load`, `2.9-line`, `2.9-dc`, `2.9-ac`, `2.9-greu`
 
