@@ -153,6 +153,24 @@
     "checkedAt": "2026-12-28"
   },
   {
+    "id": "1.1-acdc",
+    "text": "Când cauți o tensiune periculoasă, măsori întotdeauna și pe AC (curent alternativ), și pe DC (curent continuu).",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Safe practices",
+    "quote": "Remember to always check for both AC and DC voltage when using a multimeter to check for the presence of hazardous voltage on a circuit.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.1-perechi",
+    "text": "Măsori între toate perechile de conductoare, dar și între fiecare conductor și pământ.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_3.html",
+    "section": "Vol. I, cap. 3, Safe practices",
+    "quote": "Make sure you check for voltage between all pair-combinations of conductors, including between the individual conductors and ground!",
+    "checkedAt": "2026-12-28"
+  },
+  {
     "id": "1.1-urgenta",
     "text": "Dacă cineva este inconștient sau prins de curent, primul lucru este să oprești alimentarea, de la întrerupător sau de la siguranța automată.",
     "sourceId": "LIEC",

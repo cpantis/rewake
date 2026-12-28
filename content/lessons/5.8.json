@@ -78,6 +78,10 @@
         {
           "type": "claim",
           "claimId": "5.8-d"
+        },
+        {
+          "type": "gap",
+          "topic": "ce înseamnă o notă D mare în PFMEA: defect ușor sau greu de prins"
         }
       ]
     },
@@ -89,6 +93,10 @@
         {
           "type": "claim",
           "claimId": "5.8-rpn"
+        },
+        {
+          "type": "gap",
+          "topic": "ce înseamnă o notă D mare în PFMEA: defect ușor sau greu de prins"
         }
       ],
       "more": [
@@ -165,7 +173,7 @@
         },
         {
           "type": "job",
-          "text": "Întreabă mentorul: ce tabele de notare folosiți pentru S, O și D și ce rol are testul la nota de detecție?"
+          "text": "Întreabă mentorul: ce tabele de notare folosiți pentru S, O și D? O notă D mare înseamnă un defect ușor sau greu de prins? Ce rol are testul la nota de detecție?"
         }
       ]
     },

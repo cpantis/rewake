@@ -9,6 +9,7 @@ Fiecare rând care începe cu „- ” apare în aplicație, pe ecranul Surse.
 - ICT și FCT comparate după cost, timp și acoperire, pe date actuale
 - 8D, pașii și ordinea lor
 - scalele de notare din PFMEA
+- ce înseamnă o notă D mare în PFMEA: defect ușor sau greu de prins
 - formula numărului de categorii distincte
 - cât de des se verifică un Golden Sample
 - tabelul complet al codului culorilor pentru rezistoare

@@ -11,6 +11,14 @@
         {
           "type": "claim",
           "claimId": "3.2-serie"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-opreste"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.5-scanteie"
         }
       ],
       "figure": {

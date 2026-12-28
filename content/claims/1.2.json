@@ -154,6 +154,24 @@
     "checkedAt": "2026-12-28"
   },
   {
+    "id": "1.2-short-cald",
+    "text": "Un scurtcircuit încălzește firele și descarcă bateria: curentul este foarte mare.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Vol. VI, cap. 2, Basic concepts and test equipment",
+    "quote": "they result in very high rates of electron flow, causing wires to heat up and battery power sources to deplete",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "1.2-short-sursa",
+    "text": "La o sursă destul de puternică, un scurtcircuit poate degaja căldură cât o explozie: strică echipamente și pune în pericol oamenii din apropiere.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_2.html",
+    "section": "Vol. VI, cap. 2, Basic concepts and test equipment",
+    "quote": "the power source is substantial enough, a short circuit may cause heat of explosive proportions to manifest, causing equipment damage and hazard to nearby personnel",
+    "checkedAt": "2026-12-28"
+  },
+  {
     "id": "1.2-short-pericol",
     "text": "La surse de tensiune mare, scurtcircuitele sunt periculoase: curenții mari pot degaja multă căldură.",
     "sourceId": "LIEC",

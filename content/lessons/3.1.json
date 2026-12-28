@@ -122,6 +122,14 @@
         {
           "type": "claim",
           "claimId": "3.1-mod"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-acdc"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-perechi"
         }
       ]
     },

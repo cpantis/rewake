@@ -136,19 +136,11 @@
     {
       "id": "1.2-k-open",
       "kind": "learn",
-      "title": "Open sau short",
+      "title": "Open: circuit întrerupt",
       "teaser": [
         {
           "type": "claim",
           "claimId": "1.2-open"
-        },
-        {
-          "type": "claim",
-          "claimId": "1.2-short"
-        },
-        {
-          "type": "claim",
-          "claimId": "1.2-short-pericol"
         }
       ],
       "figure": {
@@ -160,6 +152,29 @@
           "1.2-intrerupere"
         ]
       }
+    },
+    {
+      "id": "1.2-k-short",
+      "kind": "learn",
+      "title": "Short: scurtcircuit, pericol",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "1.2-short"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-short-cald"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-short-sursa"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.2-short-pericol"
+        }
+      ]
     },
     {
       "id": "1.2-q-rupt",

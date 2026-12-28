@@ -1,6 +1,18 @@
 # Audit al conținutului
 
-Auditor: Claude, 28 decembrie 2026, pe conținutul din `claude/serene-pasteur-krl6dx` (commit `96feb64`). Nimic nu a fost corectat. Singurul fișier scris este acesta.
+Auditor: Claude, 28 decembrie 2026, pe conținutul din `claude/serene-pasteur-krl6dx` (commit `96feb64`). În timpul auditului nu s-a corectat nimic. Verdictele și cifrele de mai jos descriu conținutul de atunci.
+
+## Corecturi făcute după audit
+
+La cererea proprietarului au fost corectate cele 5 probleme grave. Restul sunt neatinse.
+
+- **2.3**: card nou, „Montat invers, poate exploda”, cu `2.3-invers-6v` și `2.3-explodeaza`; întrebarea `2.3-q-invers` are alt răspuns corect.
+- **1.1 și 3.1**: `1.1-acdc` și `1.1-perechi`, la vedere pe cardurile `1.1-k-verifica` și `3.1-k-mod`.
+- **3.2**: `1.1-opreste` și `3.5-scanteie`, la vedere pe cardul `3.2-k-serie`.
+- **1.2**: card nou despre scurtcircuit, cu `1.2-short-cald` și `1.2-short-sursa`.
+- **5.8**: sensul notei D apare „Fără sursă verificată” pe cardurile `5.8-k-sod` și `5.8-k-rpn` și este în `gaps.md`.
+
+Cele 6 afirmații noi au fost scrise de același auditor, deci nu au trecut printr-un audit separat.
 
 ## Rezumat
 

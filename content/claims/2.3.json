@@ -99,6 +99,24 @@
     "checkedAt": "2026-12-28"
   },
   {
+    "id": "2.3-invers-6v",
+    "text": "Dacă greșești polaritatea unui condensator electrolitic, acesta cedează aproape sigur, chiar și la o sursă de numai 6 V.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_3.html",
+    "section": "Vol. VI, cap. 3, DC circuits",
+    "quote": "Failure to heed proper polarity will almost surely result in capacitor failure, even with a source voltage as low as 6 volts.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "2.3-explodeaza",
+    "text": "Când cedează, condensatoarele electrolitice explodează de obicei și împrăștie substanțe caustice.",
+    "sourceId": "LIEC",
+    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_3.html",
+    "section": "Vol. VI, cap. 3, DC circuits",
+    "quote": "When electrolytic capacitors fail, they typically explode, spewing caustic chemicals and emitting foul odors.",
+    "checkedAt": "2026-12-28"
+  },
+  {
     "id": "2.3-fara",
     "text": "Tipurile ceramic, mylar, folie de plastic și aer nu au polaritate.",
     "sourceId": "LIEC",

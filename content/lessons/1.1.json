@@ -175,6 +175,14 @@
         {
           "type": "claim",
           "claimId": "1.1-aparat"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-acdc"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-perechi"
         }
       ],
       "more": [
@@ -241,6 +249,14 @@
         {
           "type": "claim",
           "claimId": "1.1-aparat"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-acdc"
+        },
+        {
+          "type": "claim",
+          "claimId": "1.1-perechi"
         }
       ]
     },
