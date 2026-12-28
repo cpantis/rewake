@@ -2,21 +2,21 @@
 
 Auditor: Claude, 28 decembrie 2026, pe conținutul din `claude/serene-pasteur-krl6dx` (commit `96feb64`). Nimic nu a fost corectat. Singurul fișier scris este acesta.
 
-> **Audit în lucru.** Module terminate: 1. Restul sunt neauditate, nu „corecte”.
+> **Audit în lucru.** Module terminate: 1, 5. Restul sunt neauditate, nu „corecte”.
 
 ## Rezumat
 
 | Modul | Afirmații | SUSȚINUTĂ | PARȚIAL | NESUSȚINUTĂ | NEVERIFICAT |
 |---|---:|---:|---:|---:|---:|
 | 1. Electricitate și siguranță | 126 | 122 | 4 | 0 | 0 |
-| 5. Măsurare capabilă și risc | 117 | neauditat | | | |
+| 5. Măsurare capabilă și risc | 117 | 114 | 3 | 0 | 0 |
 | 4. Testare în producție | 82 | neauditat | | | |
 | 3. Măsurare și depanare | 92 | neauditat | | | |
 | 2. Electronică | 116 | neauditat | | | |
 | 6. Automatizarea testelor | 55 | neauditat | | | |
-| **Total auditat** | **126** | **122** | **4** | **0** | **0** |
+| **Total auditat** | **243** | **236** | **7** | **0** | **0** |
 
-În afara verdictelor pe afirmații: **4** probleme de siguranță și **5** alte probleme în texte, întrebări, cartonașe, scheme și ecrane (grave: 1, medii: 3, mici: 5).
+În afara verdictelor pe afirmații: **4** probleme de siguranță și **15** alte probleme în texte, întrebări, cartonașe, scheme și ecrane (grave: 2, medii: 5, mici: 12).
 
 Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de caractere dinainte și de după el, din textul brut descărcat, și am căutat separat în sursă când contextul nu ajungea. Rezultatul verificatorului automat nu a contat pentru niciun verdict.
 
@@ -53,6 +53,14 @@ Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de car
 | `1.2-la-fel` | PARȚIAL | „Single circuit” înseamnă aici circuit cu o singură buclă; sursa o spune explicit în rezumat: „In a single (one loop) circuit”. „Într-un singur circuit” se citește și ca „în orice circuit”, ceea ce este fals pentru ramuri în paralel și contrazice lecția 1.5. | „Într-un circuit cu o singură buclă, curentul este același în orice punct.” |
 | `1.6-semn` | PARȚIAL | Textul prezintă minus = iese ca regulă fixă. Sursa spune imediat după citat că alegerea semnului este complet arbitrară, cât timp ești consecvent. | „În exemplul din manual, minus arată că un curent iese. Ce sens primește minus alegi tu, dar păstrezi aceeași alegere peste tot.” |
 
+### Modulul 5. Măsurare capabilă și risc
+
+| id | verdict | motiv | corectura propusă |
+|---|---|---|---|
+| `5.7-ref` | PARȚIAL | Sursa vorbește doar despre „golden unit”. Expresia „Golden Sample” nu apare în niciun text descărcat, deci echivalarea ei cu „golden unit” nu are sursă. În plus, „unit” a devenit „placă”. | „Un golden unit este o unitate de referință pentru dezvoltarea și depanarea testelor.” Pentru „Golden Sample” caută o sursă sau trece echivalarea în `gaps.md`. |
+| `5.9-cheie` | PARȚIAL | Ghidul DoD pune piesele cu cheie la „ușurarea asamblării”, imediat după punctul despre Poka-Yoke, nu ca exemplu de Poka-Yoke. Textul o prezintă drept exemplu al definiției. | „Ghidul DoD recomandă piese cu cheie, care se montează doar într-o anumită poziție.” Legătura cu Poka-Yoke se face prin definiție, nu prin „Exemplu:”. |
+| `5.9-simetrie` | PARȚIAL | „Alt exemplu” o prezintă ca Poka-Yoke. În sursă este o recomandare separată, pentru inspecție mai ușoară, și are condiția „where possible”. O orientare uniformă nu face greșeala imposibilă. | „Unde se poate, componentele se orientează cu pinul 1 sau polaritatea în aceeași direcție, ca inspecția să fie mai ușoară.” |
+
 ## Alte probleme: texte, întrebări, cartonașe, scheme, ecrane
 
 ### Modulul 1. Electricitate și siguranță
@@ -65,16 +73,37 @@ Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de car
 | 1.5-q-paralel | mică | Răspunsul („Scade”) este corect, dar afirmația citată spune doar că totalul este sub fiecare rezistență. Nu spune direct ce se întâmplă când adaugi una. | arată în explicație și formula sau un exemplu calculat cu încă o ramură. |
 | 1.9-k-bratara, „La job” | mică | „Folosești doar brățara și punctul de legare indicate de angajator. Nu improvizezi unul.” este o regulă, nu o întrebare pentru mentor. | mută ideea într-un bloc de siguranță aprobat ca regulă a proiectului. |
 
+### Modulul 5. Măsurare capabilă și risc
+
+| unde | gravitate | problemă | corectura propusă |
+|---|---|---|---|
+| 5.8-k-sod, 5.8-k-rpn, 5.8-d | gravă | D este definit ca șansa ca defectul **să fie prins** (așa scrie în ghidul DoD), iar apoi intră direct în S × O × D. Citit așa, un defect ușor de prins ar mări RPN-ul, adică riscul. Nicio sursă descărcată nu spune sensul scalei de notare pentru D, iar cardul nu avertizează. | lângă `5.8-d`, vizibil: „Fără sursă verificată: dacă nota mare la D înseamnă ușor sau greu de prins. Întreabă mentorul înainte să calculezi.” Caută o sursă pentru sensul scalei. |
+| 5.1, obiectivul lecției | medie | „…strică **orice** decizie PASS sau FAIL” este absolut. Sursele spun că riscul crește și că nu te poți baza pe aparat, nu că orice decizie este greșită. | „…de ce un aparat nesigur poate duce la decizii PASS sau FAIL greșite.” |
+| 5.1-e-retest, rezolvarea | medie | O placă pică, apoi trece. Rezolvarea citează doar false reject și reparații inutile. Celălalt risc, false accept, lipsește, deși cerința întreabă „ce risc apare”. | adaugă `5.1-accept` și `5.1-client` în rezolvare. |
+| 5.10-dece.svg | mică | Schema arată trei întrebări „de ce?”, sub o metodă definită cu cinci și lângă un exemplu cu cinci. | desenează cinci pași sau scrie în schemă „variantă scurtată”. |
+| 5.6-lant.svg | mică | Verigile „etalon național”, „laborator”, „multimetrul de pe stand” nu apar în citat, care vorbește doar de o referință și un lanț neîntrerupt. NIST spune „typically national or international standards”. | marchează schema „Exemplu de lanț” sau leag-o de citatul despre etaloane naționale ori internaționale. |
+| 5.9-cheie.svg, descrierea | mică | Descrierea spune „Rotit, nu intră”, dar desenul nu arată conectorul rotit. | scoate propoziția sau desenează și varianta rotită. |
+| 5.9-e-idee | mică | Cerința întreabă „Care este mai puternică?”. Rezolvarea nu conține o afirmație care compară cele două soluții. | reformulează: „Care împiedică greșeala și care doar o semnalează?” |
+| 5.5-k-cifre, analogia | mică | „Un număr afișat cu multe zecimale nu este mai exact…” nu este o analogie, ci chiar afirmația tehnică, reformulată. | înlocuiește cu o comparație reală sau scoate blocul. |
+| 5.7-e-decizie | mică | Cerința cere ordinea verificărilor. Rezolvarea nu dă nicio ordine, iar sursa nu o susține. | cere doar o listă de cauze posibile. |
+| 5.12-q-gol | mică | „…iar media scade” este adevărat doar dacă media este pozitivă. Citatul spune doar că zerourile sunt incluse. | precizează în enunț „tensiuni pozitive”. |
+
 ## Întrebări marcate cu `doubt`
 
 - `1.9-q-latent`: **răspuns corect, se poate confirma**, cu o completare. „Poate avea un defect…” este compatibil cu ambele surse, fiindcă și ESDA spune „may be partially degraded”. Explicația nu arată însă controversa; adaugă `1.9-disputa` la explicație.
+- `5.2-q-reprod`: **răspuns corect, se poate confirma.** Ghidul DoD spune la pagina 78 „differing inspection technicians”, iar la pagina 118 leagă termenul direct de operatori. Niciuna dintre celelalte variante nu devine corectă în sensul NIST. Precizează în enunț „după ghidul DoD”.
 
 ## Calcule și scheme
 
 - Am recalculat independent toate cele 40 de exemple numerice din lecții, cu formule scrise separat din surse, fără `src/formulas.ts`. **Diferențe: 0.**
 - Modulul 1: am privit toate cele 11 scheme. Corespund textului și sursei, cu excepția `1.4-rezistoare.svg` (vezi mai sus).
+- Formulele Cg și Cgk (`5.3-cg`, `5.3-cgk`) sunt imagini la sursă. Am descărcat imaginile de la Minitab și le-am comparat vizual: sunt redate corect. Pagina JMP are aceeași structură.
+- `placi-simulate.csv`, recalculat: 100 de plăci, suma 504,734 V, media 5,04734 V, abaterea standard 0,1155 V. Standul B are 4 din cele 5 plăci FAIL. Rezolvarea din 5.12 este corectă.
+- Modulul 5: am privit toate cele 8 scheme. `5.2`, `5.3`, `5.4`, `5.5` și `5.11` corespund; observații la `5.6`, `5.9` și `5.10`.
 
 ## Afirmații SUSȚINUTE
 
 **Modulul 1** (122): `1.1-doua-puncte`, `1.1-pasare`, `1.1-curentul`, `1.1-tensiune-mare`, `1.1-bijuterii`, `1.1-30v`, `1.1-tresarire`, `1.1-umezeala`, `1.1-opreste`, `1.1-zes`, `1.1-toate`, `1.1-arc`, `1.1-lacat`, `1.1-eticheta`, `1.1-verifica`, `1.1-aparat`, `1.1-urgenta`, `1.1-nu-atinge`, `1.1-medic`, `1.2-circuit`, `1.2-intrerupere`, `1.2-curent`, `1.2-amper`, `1.2-tensiune`, `1.2-volti`, `1.2-ohmi`, `1.2-depinde`, `1.2-volt`, `1.2-relativa`, `1.2-ruptura`, `1.2-rezistenta`, `1.2-materiale`, `1.2-open`, `1.2-short`, `1.2-short-pericol`, `1.2-conventional`, `1.2-electroni`, `1.2-la-fel-de-bun`, `1.3-lege`, `1.3-curent`, `1.3-rezistenta`, `1.3-proportional`, `1.3-alta`, `1.3-triunghi`, `1.3-exemplu`, `1.3-kilo`, `1.3-filament`, `1.3-neliniar`, `1.4-ce`, `1.4-formula`, `1.4-impreuna`, `1.4-deschis`, `1.4-dublu`, `1.4-caldura`, `1.4-nominal`, `1.4-sfert`, `1.4-marime`, `1.4-exemplu`, `1.4-ars`, `1.5-serie`, `1.5-paralel`, `1.5-zigzag`, `1.5-dreptunghi`, `1.5-s-curent`, `1.5-s-total`, `1.5-s-tensiune`, `1.5-p-tensiune`, `1.5-p-curent`, `1.5-p-total`, `1.5-greseala`, `1.5-exemplu`, `1.6-kvl`, `1.6-algebrica`, `1.6-bucla`, `1.6-oriunde`, `1.6-orice`, `1.6-necunoscuta`, `1.6-kcl`, `1.6-tevi`, `1.7-ce`, `1.7-formula`, `1.7-mare`, `1.7-raport`, `1.7-pot`, `1.7-mijloc`, `1.7-invers`, `1.7-unu`, `1.7-masura`, `1.8-dc`, `1.8-ac`, `1.8-baterie`, `1.8-sinus`, `1.8-perioada`, `1.8-frecventa`, `1.8-invers`, `1.8-europa`, `1.8-varf`, `1.8-rms`, `1.8-sinusrms`, `1.8-forma`, `1.9-clanta`, `1.9-sarcina`, `1.9-esd`, `1.9-contact`, `1.9-semne`, `1.9-mers`, `1.9-mocheta`, `1.9-100v`, `1.9-atinge`, `1.9-catastrofal`, `1.9-detectat`, `1.9-latent`, `1.9-greu`, `1.9-disputa`, `1.9-nesimtit`, `1.9-luni`, `1.9-bratara`, `1.9-rezistor`, `1.9-incetineste`, `1.9-scaun`, `1.9-ambalaj`, `1.9-punga`
+
+**Modulul 5** (114): `5.1-variatie`, `5.1-cilindru`, `5.1-mica`, `5.1-reject`, `5.1-accept`, `5.1-rework`, `5.1-client`, `5.1-inceput`, `5.1-cerut`, `5.1-apoi`, `5.2-repet`, `5.2-reprod`, `5.2-zile`, `5.2-bias`, `5.2-biascauze`, `5.2-sistematic`, `5.2-drift`, `5.2-driftcum`, `5.2-luni`, `5.3-tip`, `5.3-cine`, `5.3-cg`, `5.3-k`, `5.3-l`, `5.3-s`, `5.3-cgk`, `5.3-lk`, `5.3-scade`, `5.3-prag`, `5.3-prag-jmp`, `5.4-ce`, `5.4-compara`, `5.4-sv10`, `5.4-sv30`, `5.4-svpeste`, `5.4-aiag`, `5.4-c1`, `5.4-c9`, `5.4-cpeste`, `5.4-coloana`, `5.4-varianta`, `5.4-random`, `5.4-oameni`, `5.4-wheeler`, `5.4-s1`, `5.4-s2`, `5.4-negativ`, `5.5-cinci`, `5.5-deosebi`, `5.5-rez`, `5.5-cifre`, `5.5-buna`, `5.5-slaba`, `5.5-inutil`, `5.5-laborator`, `5.6-def`, `5.6-ajuta`, `5.6-bias`, `5.6-mediu`, `5.6-interval`, `5.6-cerinte`, `5.6-stabil`, `5.6-lant`, `5.6-nuajunge`, `5.7-script`, `5.7-aproape`, `5.7-degradare`, `5.7-inlocuire`, `5.7-cum`, `5.7-neclar`, `5.8-fmea`, `5.8-devreme`, `5.8-pfmea`, `5.8-pas`, `5.8-sursemsa`, `5.8-s`, `5.8-o`, `5.8-d`, `5.8-rpn`, `5.8-prag`, `5.9-def`, `5.9-semnal`, `5.9-epa`, `5.9-error`, `5.9-mistake`, `5.9-sinonime`, `5.10-radacina`, `5.10-reactiv`, `5.10-proactiv`, `5.10-why`, `5.10-os`, `5.10-grup`, `5.10-pareto`, `5.10-masurare`, `5.11-capabil`, `5.11-cp`, `5.11-unu`, `5.11-centru`, `5.11-cpk`, `5.11-esantion`, `5.11-normal`, `5.11-proces`, `5.12-filtru`, `5.12-aditiv`, `5.12-amestec`, `5.12-pivot`, `5.12-cap`, `5.12-count`, `5.12-media`, `5.12-gol`, `5.12-abatere`, `5.12-stdevs`, `5.12-histo`, `5.12-meniu`
 
