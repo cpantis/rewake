@@ -27,30 +27,94 @@
     "checkedAt": "2026-12-28"
   },
   {
-    "id": "3.5-constant",
-    "text": "Unele surse se pot regla să dea un curent constant.",
-    "sourceId": "LIEC",
-    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_8.html",
-    "section": "DC metering circuits",
-    "quote": "adjust the power supply so that it supplies a constant current to the circuit",
+    "id": "3.5-cv",
+    "text": "În modul CV (constant voltage), sursa ține tensiunea constantă.",
+    "sourceId": "TEK-2260B",
+    "url": "https://download.tek.com/manual/077104603_Oct2024_2260B_User.pdf",
+    "section": "Constant current and constant voltage modes, pagina 37",
+    "quote": "When the power supply is operating in CV mode, a constant voltage is supplied to the load.",
     "checkedAt": "2026-12-28"
   },
   {
-    "id": "3.5-maxim",
-    "text": "Ideea de limitare se vede la dioda de curent constant: ține curentul sub un maxim.",
-    "sourceId": "LIEC",
-    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
-    "section": "Diodes and rectifiers",
-    "quote": "it regulates current through it to some maximum level",
+    "id": "3.5-variaza",
+    "text": "Curentul se schimbă odată cu sarcina.",
+    "sourceId": "TEK-2260B",
+    "url": "https://download.tek.com/manual/077104603_Oct2024_2260B_User.pdf",
+    "section": "Constant current and constant voltage modes, pagina 37",
+    "quote": "In CV mode, the current varies as the load varies.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.5-cc",
+    "text": "Dacă rezistența sarcinii este prea mică, sursa trece în CC (constant current) și ține curentul la limita setată.",
+    "sourceId": "TEK-2260B",
+    "url": "https://download.tek.com/manual/077104603_Oct2024_2260B_User.pdf",
+    "section": "Constant current and constant voltage modes, pagina 37",
+    "quote": "the load resistance is too low to maintain a constant voltage, the power supply switches to CC mode and maintains the set current limit",
     "checkedAt": "2026-12-28"
   },
   {
     "id": "3.5-scade",
-    "text": "Când circuitul cere mai mult curent, ea ia pe ea mai multă tensiune.",
-    "sourceId": "LIEC",
-    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Semi/SEMI_3.html",
-    "section": "Diodes and rectifiers",
-    "quote": "than its current-regulation point, it simply “fights back” by dropping more voltage",
+    "text": "În CC, tensiunea de la ieșire este mai mică decât cea setată.",
+    "sourceId": "TEK-2260B",
+    "url": "https://download.tek.com/manual/077104603_Oct2024_2260B_User.pdf",
+    "section": "Constant current and constant voltage modes, pagina 37",
+    "quote": "In CC mode, the current output is equal to ISET and the voltage output is less than VSET.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.5-trebuie",
+    "text": "La sursa din manual, setezi obligatoriu și o limită de curent când lucrezi în CV.",
+    "sourceId": "TEK-2260B",
+    "url": "https://download.tek.com/manual/077104603_Oct2024_2260B_User.pdf",
+    "section": "Set a current limit for operating in CV Mode, pagina 59",
+    "quote": "When the power supply is set to operate in constant voltage (CV) mode, you must set a current limit to determine the crossover point.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.5-prag",
+    "text": "Rezistența la care sursa schimbă modul este tensiunea setată împărțită la curentul setat.",
+    "sourceId": "TEK-2260B",
+    "url": "https://download.tek.com/manual/077104603_Oct2024_2260B_User.pdf",
+    "section": "Constant current and constant voltage modes, pagina 37",
+    "quote": "The RC is determined by VSET/ISET.",
+    "checkedAt": "2026-12-28",
+    "formula": "VSET/ISET"
+  },
+  {
+    "id": "3.5-sub",
+    "text": "Sub această rezistență, sursa lucrează în CC.",
+    "sourceId": "TEK-2260B",
+    "url": "https://download.tek.com/manual/077104603_Oct2024_2260B_User.pdf",
+    "section": "Constant current and constant voltage modes, pagina 37",
+    "quote": "when RL is less than RC, the power supply operates in CC mode",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.5-puls",
+    "text": "Dacă sarcina ia curent în impulsuri, vârfurile pot depăși limita și valoarea afișată.",
+    "sourceId": "TEK-2260B",
+    "url": "https://download.tek.com/manual/077104603_Oct2024_2260B_User.pdf",
+    "section": "Current peak and pulsed loads, pagina 39",
+    "quote": "a pulsed load may exceed the current limit and the indicated current on the power supply ammeter",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.5-ocp",
+    "text": "OCP (overcurrent protection) ferește sarcina de un curent prea mare.",
+    "sourceId": "TEK-2260B",
+    "url": "https://download.tek.com/manual/077104603_Oct2024_2260B_User.pdf",
+    "section": "Setting protection mode levels, pagina 57",
+    "quote": "Overcurrent protection (OCP): Prevents high current from damaging the load.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.5-ovp",
+    "text": "OVP (overvoltage protection) o ferește de o tensiune prea mare.",
+    "sourceId": "TEK-2260B",
+    "url": "https://download.tek.com/manual/077104603_Oct2024_2260B_User.pdf",
+    "section": "Setting protection mode levels, pagina 57",
+    "quote": "Overvoltage protection (OVP): Prevents a high voltage from damaging the load.",
     "checkedAt": "2026-12-28"
   },
   {
@@ -60,15 +124,6 @@
     "url": "https://ibiblio.org/kuphaldt/electricCircuits/Ref/REF_8.html",
     "section": "Troubleshooting",
     "quote": "Loads may be larger than expected, resulting in overloading and subsequent failure of power supplies.",
-    "checkedAt": "2026-12-28"
-  },
-  {
-    "id": "3.5-fuse",
-    "text": "O siguranță în serie protejează: orice întrerupere oprește curentul în tot circuitul serie.",
-    "sourceId": "LIEC",
-    "url": "https://ibiblio.org/kuphaldt/electricCircuits/DC/DC_11.html",
-    "section": "Batteries and power systems",
-    "quote": "any break in a series circuit stops current through all parts of the circuit",
     "checkedAt": "2026-12-28"
   }
 ]

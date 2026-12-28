@@ -824,5 +824,23 @@
       "words": 22468,
       "fetchedAt": "2026-12-28"
     }
+  ],
+  "TEK-2260B": [
+    {
+      "file": "01.txt",
+      "url": "https://download.tek.com/manual/077104603_Oct2024_2260B_User.pdf",
+      "sha256": "50edaadf896fa7f2b5aeb965114a04bdf885321f51801cd6312c68260b64c84f",
+      "words": 23025,
+      "fetchedAt": "2026-12-28"
+    }
+  ],
+  "TI-SCOPE": [
+    {
+      "file": "01.txt",
+      "url": "https://www.ti.com/lit/an/sbva094a/sbva094a.pdf",
+      "sha256": "e406adb2ddee7ebb96dd86440ada046f0899aeb9a7b838db0d835c54450b9d09",
+      "words": 4534,
+      "fetchedAt": "2026-12-28"
+    }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "3.4",
   "status": "draft",
-  "goal": "ce vezi pe ecranul unui osciloscop și cum afli frecvența unui semnal.",
+  "goal": "ce vezi pe ecranul unui osciloscop, ce reglezi și la ce ești atent când legi sonda.",
   "cards": [
     {
       "id": "3.4-k-ce",
@@ -71,47 +71,95 @@
       ]
     },
     {
-      "id": "3.4-q-axe",
+      "id": "3.4-q-perioada",
       "kind": "question",
-      "prompt": "Ce arată axa orizontală a ecranului?",
+      "prompt": "Știi perioada unui semnal. Cum afli frecvența?",
       "options": [
-        "Tensiunea",
-        "Timpul",
-        "Rezistența"
+        "O înmulțești cu tensiunea",
+        "O măsori pe verticală",
+        "Calculezi inversul perioadei"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": [
         {
           "type": "claim",
-          "claimId": "3.4-axe"
+          "claimId": "3.4-perioada"
         }
       ]
     },
     {
-      "id": "3.4-k-ac",
+      "id": "3.4-k-masa",
       "kind": "learn",
-      "title": "AC coupling: scoate partea continuă",
+      "title": "Clema de masă nu se pune oriunde",
       "teaser": [
         {
           "type": "claim",
-          "claimId": "3.4-ac"
+          "claimId": "3.4-masa"
+        },
+        {
+          "type": "safety",
+          "text": "La locul de muncă urmezi instruirea și procedurile angajatorului. Nu lucrezi pe un stand fără instruire și autorizare."
+        }
+      ]
+    },
+    {
+      "id": "3.4-k-scale",
+      "kind": "learn",
+      "title": "Mărești ce te interesează",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.4-timp"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.4-volti"
+        }
+      ]
+    },
+    {
+      "id": "3.4-k-trigger",
+      "kind": "learn",
+      "title": "Când începe captura",
+      "teaser": [
+        {
+          "type": "claim",
+          "claimId": "3.4-trigger"
         }
       ],
       "more": [
         {
           "type": "claim",
-          "claimId": "3.4-distors"
+          "claimId": "3.4-nivel"
+        },
+        {
+          "type": "analogy",
+          "text": "Ca un breakpoint condiționat: captura pornește când apare condiția aleasă."
         }
       ]
     },
     {
-      "id": "3.4-k-dc",
+      "id": "3.4-k-cuplaj",
       "kind": "learn",
-      "title": "DC coupling pentru semnale lente",
+      "title": "AC sau DC coupling?",
       "teaser": [
         {
           "type": "claim",
+          "claimId": "3.4-ac"
+        },
+        {
+          "type": "claim",
           "claimId": "3.4-dc"
+        }
+      ],
+      "more": [
+        {
+          "type": "claim",
+          "claimId": "3.4-mic"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.4-distors"
         }
       ]
     },
@@ -137,23 +185,35 @@
       ]
     },
     {
-      "id": "3.4-k-reglaje",
+      "id": "3.4-k-sonda",
       "kind": "learn",
-      "title": "Reglajele aparatului",
+      "title": "Sonda schimbă ce vezi",
       "teaser": [
         {
-          "type": "gap",
-          "topic": "reglajele osciloscopului: trigger, scale și sondă"
+          "type": "claim",
+          "claimId": "3.4-x10"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.4-x1"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.4-maxim"
         }
       ],
       "more": [
         {
           "type": "claim",
-          "claimId": "3.4-spectru"
+          "claimId": "3.4-fir"
+        },
+        {
+          "type": "claim",
+          "claimId": "3.4-banda"
         },
         {
           "type": "job",
-          "text": "Întreabă mentorul: ce semnale urmăriți cu osciloscopul, cum legați sonda și cine îmi arată reglajele aparatului?"
+          "text": "Întreabă mentorul: ce sonde folosiți, unde legați masa lor și cine îmi arată reglajele aparatului?"
         }
       ]
     },
@@ -161,7 +221,7 @@
       "id": "3.4-e-deseneaza",
       "kind": "exercise",
       "title": "Desenează ecranul",
-      "prompt": "Pe hârtie, desenează mai multe cicluri ale unei unde. Numește axele, marchează perioada și vârful. Scrie cum afli frecvența.",
+      "prompt": "Pe hârtie, desenează un semnal care urcă brusc de la minim la maxim. Numește axele și marchează nivelul de trigger. Apoi scrie ce reglezi dacă urcarea se vede prea înghesuită.",
       "solution": [
         {
           "type": "claim",
@@ -169,32 +229,28 @@
         },
         {
           "type": "claim",
-          "claimId": "1.8-perioada"
+          "claimId": "3.4-nivel"
         },
         {
           "type": "claim",
-          "claimId": "1.8-varf"
-        },
-        {
-          "type": "claim",
-          "claimId": "3.4-perioada"
+          "claimId": "3.4-timp"
         }
       ]
     },
     {
-      "id": "3.4-q-perioada",
+      "id": "3.4-q-nivel",
       "kind": "question",
-      "prompt": "Știi perioada unui semnal. Cum afli frecvența?",
+      "prompt": "Vrei să prinzi momentul în care un semnal urcă. Unde pui nivelul de trigger?",
       "options": [
-        "O înmulțești cu tensiunea",
-        "O măsori pe verticală",
-        "Calculezi inversul perioadei"
+        "Peste maxim",
+        "Cam la jumătate, între minim și maxim",
+        "Sub minim"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": [
         {
           "type": "claim",
-          "claimId": "3.4-perioada"
+          "claimId": "3.4-nivel"
         }
       ]
     }

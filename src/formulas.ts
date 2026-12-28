@@ -29,6 +29,8 @@ export const formulas: Record<string, Formula> = {
   '2.7-castig': { params: ['R1', 'R2'], compute: ({ R1, R2 }) => R2! / R1! + 1 },
   // Po: puterea de la ieșire; Pin: puterea de la intrare. Rezultat în procente.
   '2.9-eficienta': { params: ['Pin', 'Po'], compute: ({ Pin, Po }) => (100 * Po!) / Pin! },
+  // V: tensiunea setată; I: limita de curent setată.
+  '3.5-prag': { params: ['V', 'I'], compute: ({ V, I }) => V! / I! },
   // m: valoarea măsurată; ref: valoarea etalonului, folosită în locul valorii adevărate.
   '3.7-bias': { params: ['m', 'ref'], compute: ({ m, ref }) => m! - ref! },
   // g: factorul de guardband; L: toleranța față de nominal.

@@ -7,8 +7,6 @@ Fiecare rând care începe cu „- ” apare în aplicație, pe ecranul Surse.
 - flying probe
 - ce măsoară un FCT, pas cu pas
 - ICT și FCT comparate după cost, timp și acoperire, pe date actuale
-- reglajele osciloscopului: trigger, scale și sondă
-- limitarea curentului la o sursă de laborator
 - 8D, pașii și ordinea lor
 - scalele de notare din PFMEA
 - formula numărului de categorii distincte

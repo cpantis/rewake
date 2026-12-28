@@ -458,7 +458,7 @@
       "Limitarea curentului",
       "CV și CC"
     ],
-    "status": "propusă",
+    "status": "acceptată",
     "reason": "Explică trecerea dintre tensiune constantă și curent constant și setarea limitei de curent. Este manualul unei singure familii de surse."
   },
   {
@@ -473,7 +473,7 @@
       "Trigger",
       "Sondă"
     ],
-    "status": "propusă",
+    "status": "acceptată",
     "reason": "Pași de pornire și reglare a osciloscopului, alegerea sondei și a scării de timp. Scris pentru măsurarea regulatoarelor LDO, nu ca ghid general."
   }
 ]

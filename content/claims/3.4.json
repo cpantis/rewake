@@ -45,6 +45,15 @@
     "checkedAt": "2026-12-28"
   },
   {
+    "id": "3.4-mic",
+    "text": "Exemplu: un semnal de 10 mV peste o tensiune continuă de 10 V se vede greu pe „DC coupling”.",
+    "sourceId": "TI-SCOPE",
+    "url": "https://www.ti.com/lit/an/sbva094a/sbva094a.pdf",
+    "section": "1.1 Oscilloscope Basics, pagina 2",
+    "quote": "10mV AC signal superimposed on a 10V DC signal? If so, the 10mV signal can be difficult to view with DC coupling",
+    "checkedAt": "2026-12-28"
+  },
+  {
     "id": "3.4-distors",
     "text": "Pe „AC coupling”, un semnal dreptunghiular lent apare deformat.",
     "sourceId": "LIEC",
@@ -63,12 +72,93 @@
     "checkedAt": "2026-12-28"
   },
   {
-    "id": "3.4-spectru",
-    "text": "Afișarea în frecvență arată amplitudinea pentru fiecare frecvență.",
-    "sourceId": "LIEC",
-    "url": "https://ibiblio.org/kuphaldt/electricCircuits/Exper/EXP_4.html",
-    "section": "AC circuits",
-    "quote": "\"frequency-domain\" display, which plots amplitude (vertical) over frequency (horizontal)",
+    "id": "3.4-timp",
+    "text": "Scara de timp (seconds/div) mărește sau micșorează imaginea pe orizontală.",
+    "sourceId": "TI-SCOPE",
+    "url": "https://www.ti.com/lit/an/sbva094a/sbva094a.pdf",
+    "section": "1.1 Oscilloscope Basics, pagina 2",
+    "quote": "Adjust the horizontal time scale (seconds/div) to zoom in or zoom out on the time scale.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-volti",
+    "text": "Pe verticală reglezi, pentru fiecare canal, Volts/div și poziția (offset).",
+    "sourceId": "TI-SCOPE",
+    "url": "https://www.ti.com/lit/an/sbva094a/sbva094a.pdf",
+    "section": "1.1 Oscilloscope Basics, pagina 3",
+    "quote": "continue to adjust the vertical and horizontal scale, configure the Volts/div and the offset of each channel",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-trigger",
+    "text": "Alegi semnalul care declanșează captura. Reglajul se numește trigger.",
+    "sourceId": "TI-SCOPE",
+    "url": "https://www.ti.com/lit/an/sbva094a/sbva094a.pdf",
+    "section": "1.1 Oscilloscope Basics, pagina 2",
+    "quote": "Determine the signal that makes the most sense to trigger the oscilloscope capture.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-nivel",
+    "text": "Nivelul de declanșare se pune cam la jumătate, între minim și maxim.",
+    "sourceId": "TI-SCOPE",
+    "url": "https://www.ti.com/lit/an/sbva094a/sbva094a.pdf",
+    "section": "1.1 Oscilloscope Basics, pagina 3",
+    "quote": "at a voltage or current level that is roughly halfway between the minimum and maximum values",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-masa",
+    "text": "Canalele unui osciloscop modern au masa comună. Ai grijă să nu faci un scurtcircuit prin masa sondei.",
+    "sourceId": "TI-SCOPE",
+    "url": "https://www.ti.com/lit/an/sbva094a/sbva094a.pdf",
+    "section": "1.1 Oscilloscope Basics, pagina 3",
+    "quote": "All channels in a modern oscilloscope share a common ground. Special attention is needed to avoid short circuits through the oscilloscope probe ground.",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-fir",
+    "text": "Un drum lung prin clema de masă a sondei poate aduna zgomot.",
+    "sourceId": "TI-SCOPE",
+    "url": "https://www.ti.com/lit/an/sbva094a/sbva094a.pdf",
+    "section": "1.1 Oscilloscope Basics, pagina 2",
+    "quote": "Long return paths from the probe tip back and through the ground clip back to the probe can pick up additional noise",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-x10",
+    "text": "Sonda 10X împarte semnalul la 10.",
+    "sourceId": "TI-SCOPE",
+    "url": "https://www.ti.com/lit/an/sbva094a/sbva094a.pdf",
+    "section": "3.1 Choosing an Oscilloscope Probe, pagina 4",
+    "quote": "the probes divide the signal down by a factor of 10",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-x1",
+    "text": "Sonda 1X nu îl împarte.",
+    "sourceId": "TI-SCOPE",
+    "url": "https://www.ti.com/lit/an/sbva094a/sbva094a.pdf",
+    "section": "3.1 Choosing an Oscilloscope Probe, pagina 4",
+    "quote": "When using a 1X probe, remember that the voltage going into the oscilloscope channel is not divided down",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-maxim",
+    "text": "Atunci ai grijă să nu depășești tensiunea maximă a canalului.",
+    "sourceId": "TI-SCOPE",
+    "url": "https://www.ti.com/lit/an/sbva094a/sbva094a.pdf",
+    "section": "3.1 Choosing an Oscilloscope Probe, pagina 4",
+    "quote": "care must be taken to avoid exceeding the voltage rating of the oscilloscope channel",
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "3.4-banda",
+    "text": "Banda (bandwidth) osciloscopului și a sondelor trebuie să fie cel puțin cât a semnalului.",
+    "sourceId": "TI-SCOPE",
+    "url": "https://www.ti.com/lit/an/sbva094a/sbva094a.pdf",
+    "section": "3.1 Choosing an Oscilloscope Probe, pagina 4",
+    "quote": "The true bandwidth of the oscilloscope and the probes must be at least the bandwidth of the signal to be measured",
     "checkedAt": "2026-12-28"
   }
 ]

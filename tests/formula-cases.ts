@@ -166,6 +166,11 @@ export const formulaCases: Record<string, FormulaCase[]> = {
     { inputs: { SS: 9, n: 5 }, expected: 1.5 },
     { inputs: { SS: 0, n: 1 }, expected: NaN, limit: true },
   ],
+  '3.5-prag': [
+    { inputs: { V: 5, I: 0.2 }, expected: 25 },
+    { inputs: { V: 12, I: 1.5 }, expected: 8 },
+    { inputs: { V: 5, I: 0 }, expected: Infinity, limit: true },
+  ],
   '3.7-bias': [
     { inputs: { m: 5.03, ref: 5 }, expected: 0.03 },
     { inputs: { m: 4.9, ref: 5 }, expected: -0.1 },
