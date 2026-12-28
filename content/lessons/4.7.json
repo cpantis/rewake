@@ -67,7 +67,7 @@
     {
       "id": "4.7-q-spec",
       "kind": "question",
-      "prompt": "În specificație scrie doar „verifică tensiunea de ieșire”. Ce lipsește în primul rând?",
+      "prompt": "În specificație scrie doar „verifică tensiunea de ieșire”. Care dintre acestea ține de specificație și lipsește?",
       "options": [
         "Culoarea plăcii",
         "Ce valoare înseamnă PASS",
@@ -79,8 +79,7 @@
           "type": "claim",
           "claimId": "4.7-spec"
         }
-      ],
-      "doubt": "„În primul rând” este alegerea mea. Citatul spune doar că specificația descrie valoarea PASS."
+      ]
     },
     {
       "id": "4.7-k-conditii",

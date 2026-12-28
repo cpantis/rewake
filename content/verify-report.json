@@ -1,10 +1,6 @@
 {
-  "contentHash": "7bdbd8f965cfd495a5f5c7f0fc62ed9c0850c9641e4e0ed56e5ce50c012624d9",
+  "contentHash": "4933514b9f5d3eca7d28ae2af506c2d03de145981ee27ef8e7ebf58c66aee410",
   "claims": 603,
-  "waitingForHuman": [
-    "1.9-q-latent",
-    "4.7-q-spec",
-    "5.2-q-reprod"
-  ],
+  "waitingForHuman": [],
   "verifiedAt": "2026-12-28"
 }
