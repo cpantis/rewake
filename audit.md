@@ -2,7 +2,7 @@
 
 Auditor: Claude, 28 decembrie 2026, pe conținutul din `claude/serene-pasteur-krl6dx` (commit `96feb64`). Nimic nu a fost corectat. Singurul fișier scris este acesta.
 
-> **Audit în lucru.** Module terminate: 1, 5, 4, 3, 2. Restul sunt neauditate, nu „corecte”.
+> **Audit în lucru.** Module terminate: 1, 5, 4, 3, 2, 6. Restul sunt neauditate, nu „corecte”.
 
 ## Rezumat
 
@@ -13,10 +13,10 @@ Auditor: Claude, 28 decembrie 2026, pe conținutul din `claude/serene-pasteur-kr
 | 4. Testare în producție | 82 | 77 | 5 | 0 | 0 |
 | 3. Măsurare și depanare | 92 | 91 | 1 | 0 | 0 |
 | 2. Electronică | 116 | 111 | 5 | 0 | 0 |
-| 6. Automatizarea testelor | 55 | neauditat | | | |
-| **Total auditat** | **533** | **515** | **18** | **0** | **0** |
+| 6. Automatizarea testelor | 55 | 55 | 0 | 0 | 0 |
+| **Total auditat** | **588** | **570** | **18** | **0** | **0** |
 
-În afara verdictelor pe afirmații: **9** probleme de siguranță și **29** alte probleme în texte, întrebări, cartonașe, scheme și ecrane (grave: 5, medii: 9, mici: 24).
+În afara verdictelor pe afirmații: **10** probleme de siguranță și **35** alte probleme în texte, întrebări, cartonașe, scheme și ecrane (grave: 5, medii: 13, mici: 27).
 
 Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de caractere dinainte și de după el, din textul brut descărcat, și am căutat separat în sursă când contextul nu ajungea. Rezultatul verificatorului automat nu a contat pentru niciun verdict.
 
@@ -51,6 +51,8 @@ Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de car
    - Corectura propusă: adaugă `2.2-oprit` și `2.2-placa` la vedere pe ambele carduri.
 9. **2.4-k-salt, 2.4-e-neon** (medie). Exemplul arată că o baterie de 6 V și o bobină trec de 70 V. Lecția nu spune că vârful poate atinge și omul care ține firele, iar limita de 12 V a proiectului dă aici o siguranță falsă.
    - Corectura propusă: scrie la vedere „Doar pe hârtie: nu construi circuitul”. Riscul pentru om cere o afirmație cu sursă sau un subiect în `gaps.md`.
+10. **6.5-neintrat, 6.5-e-ordine, cardul „Atenție la pregătire”** (medie). Exercițiul pune „pornește alimentarea” în setup și „oprește alimentarea” în teardown. Tot lecția spune că, dacă pică setup-ul, teardown-ul este sărit. Urmarea nu este spusă: placa poate rămâne alimentată. La fel în `lab/placa.py`, unde `tearDown()` închide doar conexiunea, nu și sursa.
+   - Corectura propusă: spune urmarea la vedere și arată oprirea sursei în `tearDown()` al plug-ului. Adaugă că oprirea din program nu ține loc de siguranța standului: întrebare pentru mentor.
 
 ## Afirmații cu verdict PARȚIAL, NESUSȚINUTĂ sau NEVERIFICAT
 
@@ -96,6 +98,10 @@ Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de car
 | `2.3-leak` | PARȚIAL | Sursa vorbește despre un condensator lăsat neatins („left untouched”). „Își pierde sarcina **doar** treptat, prin scurgeri interne” nu este adevărat pentru unul legat la un circuit: aceeași pagină spune că dă curent circuitului. | „Un condensator lăsat neatins își pierde sarcina treptat, prin scurgeri interne.” |
 | `2.6-ce` | PARȚIAL | Sursa vorbește despre tranzistorul **bipolar**. Același manual descrie și tranzistoare cu efect de câmp (JFET, IGFET/MOSFET), comandate prin tensiune. Lecția 2.6 nu spune nicăieri „bipolar”, deci cititorul va aplica regula la orice tranzistor. `2.6-baza` are aceeași limită: JFET-ul conduce fără tensiune de comandă. | „Tranzistorul bipolar (bipolar junction transistor) lasă un curent mic să controleze un curent mai mare.” Adaugă pe primul card că există și tranzistoare comandate prin tensiune. |
 | `2.7-castig` | PARȚIAL | Formula este doar pentru amplificatorul neinversor cu reacție negativă. Textul („Rezistoarele dau câștigul”) nu spune nici condiția, nici care rezistor este R1 și care R2. Pentru amplificatorul inversor, sursa dă altă formulă, imediat după. | „La amplificatorul neinversor, câștigul în tensiune se află din cele două rezistoare ale divizorului.” Adaugă o schemă cu R1 și R2. |
+
+### Modulul 6. Automatizarea testelor
+
+Niciuna.
 
 ## Alte probleme: texte, întrebări, cartonașe, scheme, ecrane
 
@@ -153,6 +159,17 @@ Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de car
 | 2.2-k-ce, 2.3-k-ce, titlurile | mică | „O frână cu valoare cunoscută” și „Un mic rezervor” sunt analogii fără marcajul „Analogie”. | titluri descriptive: „Rezistență cu valoare cunoscută”, „Păstrează energie”. |
 | 2.2-q-placa | mică | Întrebarea spune că valoarea citită pare mai **mică**. Afirmația citată spune doar că legăturile în paralel „schimbă” valoarea. | adaugă la explicație `1.5-p-total` (paralelul este mai mic decât oricare rezistență). |
 
+### Modulul 6. Automatizarea testelor
+
+| unde | gravitate | problemă | corectura propusă |
+|---|---|---|---|
+| 6.7-k-fail, titlul „FAIL: valoarea există” | medie | Fals pentru OpenHTF. O măsurătoare rămasă fără valoare (UNSET) face faza și testul FAIL, în configurația implicită. Am văzut asta în codul bibliotecii instalate pentru laborator (`test_state.py`, opțiunea `allow_unset_measurements`); și textul brut descărcat o sugerează. | titlu: „FAIL: o măsurătoare nu a trecut”. Adaugă o afirmație despre UNSET, din `test_state.py`, după ce aprobi fișierul ca pagină de sursă. |
+| 6.4-k-unset, 6.4-q-unset | medie | Lecția se oprește la „apare UNSET”, iar varianta FAIL este notată greșită. La nivel de măsurătoare este corect, dar testul întreg iese FAIL. Varianta greșită este deci parțial adevărată. | întreabă explicit „Ce rezultat are **măsurătoarea**?” și spune în explicație ce se întâmplă cu testul. |
+| 6.7, obiectivul, 6.7-k-trei, 6.7-ramuri.svg, 6.7-e-clasifica | medie | Împărțirea „produs, stand, limită” și regulile „timeout la toate plăcile → standul”, „multe plăci bune aproape de limită → limita” nu au sursă. Schema trimite la `6.7-eroare`, care vorbește despre excepții. | adaugă o sursă sau marchează împărțirea ca alegere a proiectului și subiect în `gaps.md`. Leagă schema de afirmațiile potrivite. |
+| 6.5, obiectivul | mică | „Cum te asiguri că partea de încheiere rulează” promite mai mult decât sursa („to **better** guarantee”) și decât `6.5-neintrat`. | „…și când rulează partea de încheiere.” |
+| 6.2-k-scpi | mică | SCPI apare fără nicio explicație, deși regula proiectului cere una la prima apariție. | explică termenul dintr-o sursă sau adaugă subiectul în `gaps.md`. |
+| 6.7-repornire | mică | Sursa spune „you **may** have to restart it”. Textul spune „merg din nou doar după repornire”. Verdictul rămâne SUSȚINUTĂ, pentru că afirmația este limitată la „unele aparate”. | „…poate fi nevoie să le repornești.” |
+
 ## Întrebări marcate cu `doubt`
 
 - `1.9-q-latent`: **răspuns corect, se poate confirma**, cu o completare. „Poate avea un defect…” este compatibil cu ambele surse, fiindcă și ESDA spune „may be partially degraded”. Explicația nu arată însă controversa; adaugă `1.9-disputa` la explicație.
@@ -169,6 +186,8 @@ Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de car
 - Modulul 4: am privit toate cele 11 scheme. Corespund textului, cu observații la `4.3-cuie.svg` și la descrierea lui `4.6-tabel.svg`.
 - Modulul 3: am privit toate cele 7 scheme. Corespund textului și surselor.
 - Modulul 2: am privit toate cele 9 scheme. Corespund textului. LED-ul este desenat fără cercul pomenit în sursă, ceea ce nu schimbă sensul.
+- Modulul 6: am privit toate cele 7 scheme. Corespund textului; `6.7-ramuri.svg` nu are sursa potrivită.
+- Laboratorul: l-am rulat într-o copie separată. Rezultatele PASS, FAIL și ERROR sunt identice cu fișierele afișate în lecții, iar cele 5 teste trec.
 
 ## Afirmații SUSȚINUTE
 
@@ -181,4 +200,6 @@ Cum am lucrat: am citit fiecare citat împreună cu aproximativ 260–300 de car
 **Modulul 3** (91): `3.1-ce`, `3.1-paralel`, `3.1-com`, `3.1-rosu`, `3.1-mod`, `3.1-sus`, `3.1-jos`, `3.1-ol`, `3.1-auto`, `3.1-semn`, `3.1-varfuri`, `3.1-izolatie`, `3.1-loading`, `3.1-mare`, `3.2-serie`, `3.2-rupi`, `3.2-pericol`, `3.2-mufa`, `3.2-zero`, `3.2-scurt`, `3.2-uita`, `3.2-rezultat`, `3.2-bip`, `3.2-fuse`, `3.2-protejeaza`, `3.2-nimic`, `3.2-shunt`, `3.2-clamp`, `3.3-baterie`, `3.3-fals`, `3.3-mufa`, `3.3-cont`, `3.3-atinge`, `3.3-rupt`, `3.3-ol`, `3.3-fuse`, `3.3-comune`, `3.4-ce`, `3.4-axe`, `3.4-perioada`, `3.4-varf`, `3.4-ac`, `3.4-mic`, `3.4-distors`, `3.4-dc`, `3.4-timp`, `3.4-volti`, `3.4-trigger`, `3.4-nivel`, `3.4-masa`, `3.4-fir`, `3.4-x10`, `3.4-x1`, `3.4-maxim`, `3.5-regla`, `3.5-scurt`, `3.5-scanteie`, `3.5-cv`, `3.5-variaza`, `3.5-cc`, `3.5-scade`, `3.5-trebuie`, `3.5-prag`, `3.5-sub`, `3.5-puls`, `3.5-ocp`, `3.5-ovp`, `3.5-sarcina`, `3.6-mers`, `3.6-siguranta`, `3.6-schimbari`, `3.6-merge`, `3.6-ipoteze`, `3.6-sectiuni`, `3.6-conexiuni`, `3.6-noi`, `3.6-piesa`, `3.6-multe`, `3.6-swap`, `3.6-risc`, `3.7-bias`, `3.7-calibrare`, `3.7-mediu`, `3.7-factori`, `3.7-repet`, `3.7-scurt`, `3.7-cauze`, `3.7-medie`, `3.7-stabil`, `3.7-aparate`, `3.7-baterie`
 
 **Modulul 2** (111): `2.1-punct`, `2.1-vechi`, `2.1-ground`, `2.1-referinta`, `2.1-sageata`, `2.1-polarizat`, `2.1-sarcina`, `2.2-ce`, `2.2-culori`, `2.2-exemplu`, `2.2-trei`, `2.2-oprit`, `2.2-ranire`, `2.2-degete`, `2.2-placa`, `2.2-defect`, `2.3-ce`, `2.3-farad`, `2.3-simbol`, `2.3-opune`, `2.3-ani`, `2.3-tensiune`, `2.3-strapuns`, `2.3-polaritate`, `2.3-electrolitic`, `2.3-invers`, `2.3-fara`, `2.3-defect`, `2.4-ce`, `2.4-henry`, `2.4-fir`, `2.4-simbol`, `2.4-miez`, `2.4-opune`, `2.4-salt`, `2.4-neon`, `2.4-aprins`, `2.4-curent`, `2.4-rezistenta`, `2.4-defect`, `2.4-miros`, `2.5-ce`, `2.5-direct`, `2.5-invers`, `2.5-anod`, `2.5-catod`, `2.5-vf`, `2.5-piv`, `2.5-test`, `2.5-functie`, `2.5-putin`, `2.5-sonda`, `2.5-led`, `2.5-ledsimbol`, `2.5-ledpicior`, `2.5-ledvf`, `2.5-rezistor`, `2.5-exemplu`, `2.5-ohmi`, `2.5-defect`, `2.6-drumuri`, `2.6-comutator`, `2.6-cutoff`, `2.6-sat`, `2.6-baza`, `2.6-avantaj`, `2.6-sageata`, `2.6-test`, `2.6-eb`, `2.6-pini`, `2.6-defect`, `2.7-ce`, `2.7-simbol`, `2.7-intrari`, `2.7-comparator`, `2.7-alarma`, `2.7-feedback`, `2.7-urmaritor`, `2.7-neinversor`, `2.7-multiplu`, `2.7-limita`, `2.7-test`, `2.7-pica`, `2.8-nivel`, `2.8-not`, `2.8-and`, `2.8-and0`, `2.8-or`, `2.8-nand`, `2.8-tabel`, `2.8-ttl`, `2.8-incert`, `2.8-cmos`, `2.8-amestec`, `2.8-marja`, `2.8-voltmetru`, `2.9-ce`, `2.9-tipuri`, `2.9-redresare`, `2.9-ripple`, `2.9-filtru`, `2.9-liniar`, `2.9-minim`, `2.9-switching`, `2.9-zgomot`, `2.9-eficienta`, `2.9-load`, `2.9-line`, `2.9-dc`, `2.9-ac`, `2.9-greu`
+
+**Modulul 6** (55): `6.1-esenta`, `6.1-aparate`, `6.1-statie`, `6.1-openhtf`, `6.1-unde`, `6.1-face`, `6.1-run`, `6.1-reteta`, `6.2-lista`, `6.2-adresa`, `6.2-incepe`, `6.2-tipuri`, `6.2-idn`, `6.2-query`, `6.2-sfarsit`, `6.2-manual`, `6.2-timeout`, `6.2-scpi`, `6.3-simulat`, `6.3-sim`, `6.3-acelasi`, `6.3-yaml`, `6.3-dialog`, `6.3-mut`, `6.3-memorie`, `6.3-limite`, `6.3-aleator`, `6.4-masurare`, `6.4-auto`, `6.4-interval`, `6.4-minim`, `6.4-maxim`, `6.4-imediat`, `6.4-unset`, `6.5-faze`, `6.5-functii`, `6.5-ordine`, `6.5-plug`, `6.5-viata`, `6.5-grup`, `6.5-intrat`, `6.5-neintrat`, `6.6-dutid`, `6.6-cere`, `6.6-operator`, `6.6-program`, `6.6-json`, `6.6-record`, `6.6-camp`, `6.7-eroare`, `6.7-tace`, `6.7-lent`, `6.7-panou`, `6.7-repornire`, `6.7-repeta`
 
